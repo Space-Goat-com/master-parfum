@@ -1,0 +1,4868 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceLanguage": "fr",
+  "languages": [
+    "fr"
+  ],
+  "generatedFrom": "French print files, 31/07/2019 (BACK sides only; FACE sides not yet received)",
+  "levels": {
+    "l1": {
+      "order": 1,
+      "points": 1,
+      "name": {
+        "fr": "Amateur"
+      }
+    },
+    "l2": {
+      "order": 2,
+      "points": 2,
+      "name": {
+        "fr": "Connaisseur"
+      }
+    },
+    "l3": {
+      "order": 3,
+      "points": 3,
+      "name": {
+        "fr": "Expert"
+      }
+    }
+  },
+  "categories": {
+    "history": {
+      "order": 1,
+      "color": "#d65c92",
+      "printColor": "rose",
+      "name": {
+        "fr": "Histoire, littérature, mythologie, art"
+      }
+    },
+    "palette": {
+      "order": 2,
+      "color": "#499ec8",
+      "printColor": "bleu",
+      "name": {
+        "fr": "La palette olfactive"
+      }
+    },
+    "backstage": {
+      "order": 3,
+      "color": "#e5b83e",
+      "printColor": null,
+      "name": {
+        "fr": "Les coulisses du parfum"
+      }
+    },
+    "brands": {
+      "order": 4,
+      "color": "#86ad57",
+      "printColor": null,
+      "name": {
+        "fr": "Marques, parfums, astuces"
+      }
+    }
+  },
+  "facets": {
+    "citrus": {
+      "pen": 1,
+      "name": {
+        "fr": "Agrumes"
+      }
+    },
+    "green": {
+      "pen": 2,
+      "name": {
+        "fr": "Verte"
+      }
+    },
+    "aquatic": {
+      "pen": 3,
+      "name": {
+        "fr": "Aquatique"
+      }
+    },
+    "aromatic": {
+      "pen": 4,
+      "name": {
+        "fr": "Aromatique"
+      }
+    },
+    "spicy": {
+      "pen": 5,
+      "name": {
+        "fr": "Épicée"
+      }
+    },
+    "floral": {
+      "pen": 6,
+      "name": {
+        "fr": "Florale"
+      }
+    },
+    "fruity": {
+      "pen": 7,
+      "name": {
+        "fr": "Fruitée"
+      }
+    },
+    "woody": {
+      "pen": 8,
+      "name": {
+        "fr": "Boisée"
+      }
+    },
+    "mystic": {
+      "pen": 9,
+      "name": {
+        "fr": "Mystique"
+      }
+    },
+    "amber": {
+      "pen": 10,
+      "name": {
+        "fr": "Ambrée"
+      }
+    },
+    "gourmand": {
+      "pen": 11,
+      "name": {
+        "fr": "Gourmande"
+      }
+    },
+    "powdery": {
+      "pen": 12,
+      "name": {
+        "fr": "Poudrée"
+      }
+    }
+  },
+  "perfumeFamilies": {
+    "fresh": {
+      "name": {
+        "fr": "Frais"
+      }
+    },
+    "floral": {
+      "name": {
+        "fr": "Fleuri"
+      }
+    },
+    "woody": {
+      "name": {
+        "fr": "Boisé"
+      }
+    },
+    "gourmand": {
+      "name": {
+        "fr": "Gourmand"
+      }
+    },
+    "oriental": {
+      "name": {
+        "fr": "Oriental"
+      }
+    }
+  },
+  "cardTypes": {
+    "quiz": {
+      "deck": "pocket",
+      "name": {
+        "fr": "Quiz"
+      },
+      "description": {
+        "fr": "Question à choix multiples, vrai/faux ou ouverte, par catégorie et niveau."
+      }
+    },
+    "smell_challenge": {
+      "deck": "deluxe",
+      "name": {
+        "fr": "À vos nez ! Défi olfactif"
+      },
+      "requires": [
+        "scented_pens"
+      ]
+    },
+    "create_perfume": {
+      "deck": "deluxe",
+      "name": {
+        "fr": "Créez un parfum"
+      },
+      "requires": [
+        "scented_pens",
+        "blotter_paper"
+      ],
+      "instructions": {
+        "fr": "Aidez-vous du tableau p.22 et 23 du livret pour CRÉER UN PARFUM de la famille olfactive suivante : {family}.\n\nChoisir 3 crayons parfumés (facettes), chacun correspondant respectivement à la note de tête, la note de cœur (note dominante), et la note de fond de votre parfum. Sur un papier mouillette, tracer 4 lignes parfumées en suivant les pointillés. Comme il représente la note dominante, le crayon de la note de coeur devrait être utilisé deux fois (lignes 2 et 3).\n\nLIGNE 1 : NOTE DE TÊTE\nLIGNE 2 : NOTE DE CŒUR\nLIGNE 3 : NOTE DE CŒUR\nLIGNE 4 : NOTE DE FOND\n\nATTENTION : Ne pas écrire sur la même ligne avec 2 crayons différents ! Ventilez le papier mouillette pour sentir le parfum créé."
+      },
+      "answer": {
+        "fr": "Voir tableau CRÉEZ UN PARFUM. Plusieurs réponses sont parfois possibles."
+      },
+      "notes": "The answer table (booklet p.22-23) was not in the source files."
+    },
+    "mystery": {
+      "deck": "deluxe",
+      "name": {
+        "fr": "Carte mystère"
+      }
+    },
+    "anosmia": {
+      "deck": "deluxe",
+      "name": {
+        "fr": "Anosmie temporaire"
+      }
+    }
+  },
+  "flagDefinitions": {
+    "question_missing": "Question text and choices are printed on the FACE side, which was not in the source files. Only the answer is known.",
+    "question_from_prototype": "Question text and choices were taken from Master_Parfums_Prototype.html (possibly reworded). Check against the printed FACE card.",
+    "answer_missing": "No answer sheet for this item was in the source files.",
+    "content_missing": "The whole card text is on the FACE side, which was not in the source files.",
+    "format_unknown": "Answer printed without a/b/c letter: question may be open-ended or multiple choice. Confirm on the FACE card.",
+    "multiple_correct": "Card lists more than one correct answer.",
+    "needs_image": "Question relies on a photo printed on the card.",
+    "needs_booklet": "Card refers to pages of the printed booklet; the app must provide that content.",
+    "manual_fix": "Text needed a manual fix after extraction (layout, subscript or superscript). Wording unchanged.",
+    "source_typo": "Possible typo in the printed French text, kept verbatim.",
+    "duplicate_text": "Same text as another card in the printed deck.",
+    "card_number_provisional": "Printed card number unknown; id may change once FACE files are matched."
+  },
+  "items": {
+    "quiz-history-01-l1": {
+      "id": "quiz-history-01-l1",
+      "type": "quiz",
+      "category": "history",
+      "level": "l1",
+      "printedCard": "quiz-history-01",
+      "format": "multiple_choice",
+      "question": {
+        "fr": "Quel taureau bucolique de Disney préfère le parfum des fleurs aux combats de tauromachie ?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Coco"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Ferdinand"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Babe"
+          }
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "Ferdinand."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 1,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "question_from_prototype"
+      ]
+    },
+    "quiz-history-01-l2": {
+      "id": "quiz-history-01-l2",
+      "type": "quiz",
+      "category": "history",
+      "level": "l2",
+      "printedCard": "quiz-history-01",
+      "format": "multiple_choice",
+      "question": {
+        "fr": "Dans quelle région du monde fut créée la distillation à l’eau par l’alambic en -3500 avant JC ?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Asie"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Europe"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Proche-Orient"
+          }
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "Au Proche-Orient (Mésopotamie)."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 1,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "question_from_prototype"
+      ]
+    },
+    "quiz-history-01-l3": {
+      "id": "quiz-history-01-l3",
+      "type": "quiz",
+      "category": "history",
+      "level": "l3",
+      "printedCard": "quiz-history-01",
+      "format": "multiple_choice",
+      "question": {
+        "fr": "Au XIVème siècle, quelle ville du sud de la France se spécialise dans la production d’essences parfumées médicinales ?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Grasse"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Montpellier"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Marseille"
+          }
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "Montpellier."
+      },
+      "explanation": {
+        "fr": "Dont la faculté de pharmacie en faisait la renommée pour la création d’essences et d’onguents aux vertus médicinales."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 1,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "question_from_prototype"
+      ]
+    },
+    "quiz-history-02-l1": {
+      "id": "quiz-history-02-l1",
+      "type": "quiz",
+      "category": "history",
+      "level": "l1",
+      "printedCard": "quiz-history-02",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "Catherine de Médicis."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 2,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-02-l2": {
+      "id": "quiz-history-02-l2",
+      "type": "quiz",
+      "category": "history",
+      "level": "l2",
+      "printedCard": "quiz-history-02",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "Cacao et vanille."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 2,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-02-l3": {
+      "id": "quiz-history-02-l3",
+      "type": "quiz",
+      "category": "history",
+      "level": "l3",
+      "printedCard": "quiz-history-02",
+      "format": "true_false",
+      "question": {
+        "fr": null
+      },
+      "choices": [
+        {
+          "id": "true",
+          "text": {
+            "fr": "Vrai"
+          }
+        },
+        {
+          "id": "false",
+          "text": {
+            "fr": "Faux"
+          }
+        }
+      ],
+      "correct": [
+        "false"
+      ],
+      "answer": {
+        "fr": "Faux."
+      },
+      "explanation": {
+        "fr": "La puanteur était pour lui un manque de respect."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 2,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-03-l1": {
+      "id": "quiz-history-03-l1",
+      "type": "quiz",
+      "category": "history",
+      "level": "l1",
+      "printedCard": "quiz-history-03",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "La rose."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 3,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-03-l2": {
+      "id": "quiz-history-03-l2",
+      "type": "quiz",
+      "category": "history",
+      "level": "l2",
+      "printedCard": "quiz-history-03",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "Le vaporisateur."
+      },
+      "explanation": {
+        "fr": "Brillat-Savarin l’utilisa pour parfumer ses mets. L’invention fut réutilisée en 1882 par Léopold Franck et permit d’offrir un nouveau geste au parfumage. Son fils, Marcel Franck lui succède en 1907 et transforme le vaporisateur en objet d’art."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 3,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-03-l3": {
+      "id": "quiz-history-03-l3",
+      "type": "quiz",
+      "category": "history",
+      "level": "l3",
+      "printedCard": "quiz-history-03",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "Le Pays de Pount."
+      },
+      "explanation": {
+        "fr": "Sa localisation exacte est encore floue mais c’est ici que poussaient les précieux produits prisés des Égyptiens pendant l’Antiquité, la myrrhe et l’oliban."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 3,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-04-l1": {
+      "id": "quiz-history-04-l1",
+      "type": "quiz",
+      "category": "history",
+      "level": "l1",
+      "printedCard": "quiz-history-04",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "le sable chaud."
+      },
+      "explanation": {
+        "fr": "« Il était mince, il était beau, il sentait bon le sable chaud, mon légionnaire ! »"
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 4,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-04-l2": {
+      "id": "quiz-history-04-l2",
+      "type": "quiz",
+      "category": "history",
+      "level": "l2",
+      "printedCard": "quiz-history-04",
+      "format": "true_false",
+      "question": {
+        "fr": null
+      },
+      "choices": [
+        {
+          "id": "true",
+          "text": {
+            "fr": "Vrai"
+          }
+        },
+        {
+          "id": "false",
+          "text": {
+            "fr": "Faux"
+          }
+        }
+      ],
+      "correct": [
+        "true"
+      ],
+      "answer": {
+        "fr": "Vrai."
+      },
+      "explanation": {
+        "fr": "La force de son sillage atténuait l’odeur des cigarettes. Les femmes les en imprégnaient."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 4,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-04-l3": {
+      "id": "quiz-history-04-l3",
+      "type": "quiz",
+      "category": "history",
+      "level": "l3",
+      "printedCard": "quiz-history-04",
+      "format": "true_false",
+      "question": {
+        "fr": null
+      },
+      "choices": [
+        {
+          "id": "true",
+          "text": {
+            "fr": "Vrai"
+          }
+        },
+        {
+          "id": "false",
+          "text": {
+            "fr": "Faux"
+          }
+        }
+      ],
+      "correct": [
+        "true"
+      ],
+      "answer": {
+        "fr": "Vrai."
+      },
+      "explanation": {
+        "fr": "Pour Bouddha, le parfum est lié à la corruption terrestre."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 4,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-05-l1": {
+      "id": "quiz-history-05-l1",
+      "type": "quiz",
+      "category": "history",
+      "level": "l1",
+      "printedCard": "quiz-history-05",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "Des magnolias."
+      },
+      "explanation": {
+        "fr": "Dans « Magnolias for ever »."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 5,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-05-l2": {
+      "id": "quiz-history-05-l2",
+      "type": "quiz",
+      "category": "history",
+      "level": "l2",
+      "printedCard": "quiz-history-05",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "René le Florentin."
+      },
+      "explanation": {
+        "fr": "Que Catherine de Médicis ramena avec elle d’Italie quand elle vint en France épouser Henri II."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 5,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-05-l3": {
+      "id": "quiz-history-05-l3",
+      "type": "quiz",
+      "category": "history",
+      "level": "l3",
+      "printedCard": "quiz-history-05",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "a"
+      ],
+      "answer": {
+        "fr": "L’urateri."
+      },
+      "explanation": {
+        "fr": "Les femmes Peuls se parfument dans le but de séduire pour pouvoir procréer. A la ménopause, elles arrêtent de se parfumer, ne pouvant plus enfanter, elles n’ont plus besoin de séduire."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 5,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-06-l1": {
+      "id": "quiz-history-06-l1",
+      "type": "quiz",
+      "category": "history",
+      "level": "l1",
+      "printedCard": "quiz-history-06",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "Le lys."
+      },
+      "explanation": {
+        "fr": "Qui selon la légende, serait en fait à l’origine, un iris des marais (jaune)."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 6,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-06-l2": {
+      "id": "quiz-history-06-l2",
+      "type": "quiz",
+      "category": "history",
+      "level": "l2",
+      "printedCard": "quiz-history-06",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "a"
+      ],
+      "answer": {
+        "fr": "Pour cacher l’odeur des produits de tannerie."
+      },
+      "explanation": {
+        "fr": "La corporation des gantiers-parfumeurs gagne plus tard le monopole de la parfumerie face aux apothicaires qui ne pourront produire des essences qu’à des fins médicinales."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 6,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-06-l3": {
+      "id": "quiz-history-06-l3",
+      "type": "quiz",
+      "category": "history",
+      "level": "l3",
+      "printedCard": "quiz-history-06",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "a"
+      ],
+      "answer": {
+        "fr": "L’orientalisme."
+      },
+      "explanation": {
+        "fr": "Courant artistique exotique qui se reflète en parfumerie avec la création des premiers parfums orientaux aux notes chaudes et mystérieuses et aux noms évocateurs (Shalimar de Guerlain, Minaret et Nuit de Chine de Paul Poiret, Ambre Antique de Coty…)"
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 6,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-07-l1": {
+      "id": "quiz-history-07-l1",
+      "type": "quiz",
+      "category": "history",
+      "level": "l1",
+      "printedCard": "quiz-history-07",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "L’anis."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 7,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-07-l2": {
+      "id": "quiz-history-07-l2",
+      "type": "quiz",
+      "category": "history",
+      "level": "l2",
+      "printedCard": "quiz-history-07",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "Grasse."
+      },
+      "explanation": {
+        "fr": "Riche en sources naturelles et dotée d’un effet climatique favorable, la ville bénéficie d’un terroir idéal pour la plantation de fleurs à parfum. Au XVI ème siècle, c’est à Grasse que se développèrent les premiers gantiers-parfumeurs."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 7,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-07-l3": {
+      "id": "quiz-history-07-l3",
+      "type": "quiz",
+      "category": "history",
+      "level": "l3",
+      "printedCard": "quiz-history-07",
+      "format": "true_false",
+      "question": {
+        "fr": null
+      },
+      "choices": [
+        {
+          "id": "true",
+          "text": {
+            "fr": "Vrai"
+          }
+        },
+        {
+          "id": "false",
+          "text": {
+            "fr": "Faux"
+          }
+        }
+      ],
+      "correct": [
+        "true"
+      ],
+      "answer": {
+        "fr": "Vrai."
+      },
+      "explanation": {
+        "fr": "Les femmes du monarque confectionnaient chaque jour des parfums enivrants qu’elles lui présentaient pour qu’il fasse son choix nocturne."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 7,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-08-l1": {
+      "id": "quiz-history-08-l1",
+      "type": "quiz",
+      "category": "history",
+      "level": "l1",
+      "printedCard": "quiz-history-08",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "Le lys."
+      },
+      "explanation": {
+        "fr": "Le lys dans la vallée"
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 8,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-08-l2": {
+      "id": "quiz-history-08-l2",
+      "type": "quiz",
+      "category": "history",
+      "level": "l2",
+      "printedCard": "quiz-history-08",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "L’abeille."
+      },
+      "explanation": {
+        "fr": "En 1863, Pierre-François-Pascal Guerlain crée pour l’impératrice Eugénie à l’occasion de son mariage avec Napoléon III, l’Eau de Cologne Impériale, dont le flacon porte l’un des symboles de l’empereur, l’abeille, devenue emblème de la marque."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 8,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-08-l3": {
+      "id": "quiz-history-08-l3",
+      "type": "quiz",
+      "category": "history",
+      "level": "l3",
+      "printedCard": "quiz-history-08",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "Une petite sculpture en terre cuite parfumée à la forme d’oiseau, que l’on jetait dans le feu afin de parfumer et d’assainir l’air ambiant, à la Renaissance."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 8,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-09-l1": {
+      "id": "quiz-history-09-l1",
+      "type": "quiz",
+      "category": "history",
+      "level": "l1",
+      "printedCard": "quiz-history-09",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "Ils s’oignaient le corps de baumes et d’huiles parfumés aux herbes aromatiques : avant le combat afin d’assouplir leurs muscles et de faire glisser les adversaires, et après le combat pour détendre leur corps et le purifier dans les caldariums (bains chauds)."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 9,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-09-l2": {
+      "id": "quiz-history-09-l2",
+      "type": "quiz",
+      "category": "history",
+      "level": "l2",
+      "printedCard": "quiz-history-09",
+      "format": "true_false",
+      "question": {
+        "fr": null
+      },
+      "choices": [
+        {
+          "id": "true",
+          "text": {
+            "fr": "Vrai"
+          }
+        },
+        {
+          "id": "false",
+          "text": {
+            "fr": "Faux"
+          }
+        }
+      ],
+      "correct": [
+        "false"
+      ],
+      "answer": {
+        "fr": "Faux."
+      },
+      "explanation": {
+        "fr": "Les années 1980, célébrant le matérialisme et le culte du corps, sont imprégnées de fragrances puissantes et charnelles à la sensualité animale, pouvant parfois incommoder."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 9,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-09-l3": {
+      "id": "quiz-history-09-l3",
+      "type": "quiz",
+      "category": "history",
+      "level": "l3",
+      "printedCard": "quiz-history-09",
+      "format": null,
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": null,
+      "answer": {
+        "fr": "Le vinaigre des 4 voleurs."
+      },
+      "explanation": {
+        "fr": "Vinaigre d’ail, sauge, romarin, menthe, cannelle, muscade, camphre. Il est fort certain que le vinaigre en éloignant les moustiques, vecteurs des miasmes pestiférés, et en resserrant les pores fut réellement ce qui les protégea."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 9,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "format_unknown",
+        "question_missing"
+      ]
+    },
+    "quiz-history-10-l1": {
+      "id": "quiz-history-10-l1",
+      "type": "quiz",
+      "category": "history",
+      "level": "l1",
+      "printedCard": "quiz-history-10",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "L’hindouisme."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 10,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-10-l2": {
+      "id": "quiz-history-10-l2",
+      "type": "quiz",
+      "category": "history",
+      "level": "l2",
+      "printedCard": "quiz-history-10",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "Plus de 50 litres d’Eau de Cologne par mois."
+      },
+      "explanation": {
+        "fr": "Il se la faisait livrer dans des flacons de forme oblongue, « les rouleaux de l’empereur », qu’il glissait dans ses bottes. Il s’en frictionnait et en buvait avant les batailles afin de se dynamiser. Il en aspergeait aussi ses chevaux."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 10,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-history-10-l3": {
+      "id": "quiz-history-10-l3",
+      "type": "quiz",
+      "category": "history",
+      "level": "l3",
+      "printedCard": "quiz-history-10",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "Au XIXème siècle."
+      },
+      "explanation": {
+        "fr": "Avec les découvertes scientifiques de l’époque (travaux de Lavoisier, Pasteur), la toilette à l’eau redevient au goût du jour."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_ROSE_BACK.pdf",
+        "page": 10,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "manual_fix",
+        "question_missing"
+      ]
+    },
+    "quiz-palette-01-l1": {
+      "id": "quiz-palette-01-l1",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l1",
+      "printedCard": "quiz-palette-01",
+      "format": "multiple_choice",
+      "question": {
+        "fr": "C’est un champ de :"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Lavande"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Jasmin"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Narcisses"
+          }
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answer": {
+        "fr": "Lavande."
+      },
+      "explanation": {
+        "fr": "La lavande est une petite fleur aux notes aromatiques, aux connotations de propreté."
+      },
+      "media": {
+        "image": "media/quiz-palette-01-l1.png",
+        "credit": "© Albert Vieille SAS",
+        "note": "Photo d’un champ de lavande"
+      },
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 1,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "question_from_prototype"
+      ]
+    },
+    "quiz-palette-01-l2": {
+      "id": "quiz-palette-01-l2",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l2",
+      "printedCard": "quiz-palette-01",
+      "format": "multiple_choice",
+      "question": {
+        "fr": "Quelle matière première ne fait pas partie de la facette aromatique ?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Lavande"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Safran"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Thym"
+          }
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "Safran."
+      },
+      "explanation": {
+        "fr": "Si c’est une épice, le safran est plutôt utilisé en parfumerie pour apporter des notes cuirées."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 1,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "format_unknown",
+        "question_from_prototype"
+      ]
+    },
+    "quiz-palette-01-l3": {
+      "id": "quiz-palette-01-l3",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l3",
+      "printedCard": "quiz-palette-01",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "a",
+        "b"
+      ],
+      "answer": {
+        "fr": "Jasmin Grandiflorum (France, Egypte, Inde) et Jasmin Sambac (Chine, Inde)."
+      },
+      "explanation": {
+        "fr": "Jasmin Grandiflorum : aux notes lumineuses, charnelles, et animales. Jasmin Sambac : aux facettes solaires, suaves et orangées. En Inde, utilisé en guirlandes, il pare et parfume les cheveux des femmes."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 1,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "manual_fix",
+        "multiple_correct",
+        "question_missing"
+      ]
+    },
+    "quiz-palette-02-l1": {
+      "id": "quiz-palette-02-l1",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l1",
+      "printedCard": "quiz-palette-02",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "L’œillet."
+      },
+      "explanation": {
+        "fr": "L’œillet est une fleur dont le parfum épicé rappelle le clou de girofle du fait d’une molécule commune : l’eugénol."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 2,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-palette-02-l2": {
+      "id": "quiz-palette-02-l2",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l2",
+      "printedCard": "quiz-palette-02",
+      "format": null,
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": null,
+      "answer": {
+        "fr": "La fève tonka."
+      },
+      "explanation": {
+        "fr": "Graine du fruit d’un tek du Brésil. Ses notes tabacée, amandée et cacaotée réchauffent les parfums orientaux. Au Brésil, on l’appelle coumarou et l’un de ses principaux constituants, la coumarine, est, aussi utilisée en parfumerie pour ses notes amandées."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 2,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "format_unknown",
+        "question_missing"
+      ]
+    },
+    "quiz-palette-02-l3": {
+      "id": "quiz-palette-02-l3",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l3",
+      "printedCard": "quiz-palette-02",
+      "format": "multiple_choice",
+      "question": {
+        "fr": "La note caramel en parfumerie est permise par quelle note de synthèse ?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Indol"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Éthyl maltol"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Coumarine"
+          }
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "L’éthyl maltol."
+      },
+      "explanation": {
+        "fr": "Cette note est à l’origine des parfums gourmands qui ont vu le jour dans les années 1990."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 2,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "question_from_prototype"
+      ]
+    },
+    "quiz-palette-03-l1": {
+      "id": "quiz-palette-03-l1",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l1",
+      "printedCard": "quiz-palette-03",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "De la sauge sclarée."
+      },
+      "explanation": {
+        "fr": "La sauge sclarée est une plante aromatique aux notes légèrement musquées et de tabac."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 3,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-palette-03-l2": {
+      "id": "quiz-palette-03-l2",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l2",
+      "printedCard": "quiz-palette-03",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "La région de Mysore (Inde)."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 3,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-palette-03-l3": {
+      "id": "quiz-palette-03-l3",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l3",
+      "printedCard": "quiz-palette-03",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "Le bouleau."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 3,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-palette-04-l1": {
+      "id": "quiz-palette-04-l1",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l1",
+      "printedCard": "quiz-palette-04",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "Moka."
+      },
+      "explanation": {
+        "fr": "Mocha est le nom du port du Yémen d’où était exporté le café d’Éthiopie. C’est également un gâteau au café et parfois chocolat, et aussi une boisson à base de café, lait chaud, cacao et crème fouettée (mocaccino), alliance que l’on reproduit en parfumerie."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 4,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-palette-04-l2": {
+      "id": "quiz-palette-04-l2",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l2",
+      "printedCard": "quiz-palette-04",
+      "format": null,
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": null,
+      "answer": {
+        "fr": "La mandarine."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 4,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "format_unknown",
+        "question_missing"
+      ]
+    },
+    "quiz-palette-04-l3": {
+      "id": "quiz-palette-04-l3",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l3",
+      "printedCard": "quiz-palette-04",
+      "format": "true_false",
+      "question": {
+        "fr": null
+      },
+      "choices": [
+        {
+          "id": "true",
+          "text": {
+            "fr": "Vrai"
+          }
+        },
+        {
+          "id": "false",
+          "text": {
+            "fr": "Faux"
+          }
+        }
+      ],
+      "correct": [
+        "false"
+      ],
+      "answer": {
+        "fr": "Faux."
+      },
+      "explanation": {
+        "fr": "Ce sont des molécules de synthèse aux notes métalliques et propres, parfois savonneuses ou cireuses, découvertes en 1903. Elles apportèrent une fraîcheur inédite aux parfums floraux des garçonnes des Années folles."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 4,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-palette-05-l1": {
+      "id": "quiz-palette-05-l1",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l1",
+      "printedCard": "quiz-palette-05",
+      "format": null,
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": null,
+      "answer": {
+        "fr": "La violette."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 5,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "format_unknown",
+        "question_missing"
+      ]
+    },
+    "quiz-palette-05-l2": {
+      "id": "quiz-palette-05-l2",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l2",
+      "printedCard": "quiz-palette-05",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "Un rhizome d’iris."
+      },
+      "explanation": {
+        "fr": "Commumément appelé «l’or bleu», l’iris est l’une des matières les plus prestigieuses de la parfumerie. Il faut 6 ans pour extraire la noble absolue de son rhizome: 3 ans sous terre et 3 ans de séchage pour que se developpe l’irone, son principe odorant, boisé et poudré."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 5,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing",
+        "source_typo"
+      ],
+      "notes": "Typo in print: «Commumément» (commun­ément)"
+    },
+    "quiz-palette-05-l3": {
+      "id": "quiz-palette-05-l3",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l3",
+      "printedCard": "quiz-palette-05",
+      "format": "true_false",
+      "question": {
+        "fr": null
+      },
+      "choices": [
+        {
+          "id": "true",
+          "text": {
+            "fr": "Vrai"
+          }
+        },
+        {
+          "id": "false",
+          "text": {
+            "fr": "Faux"
+          }
+        }
+      ],
+      "correct": [
+        "true"
+      ],
+      "answer": {
+        "fr": "Vrai."
+      },
+      "explanation": {
+        "fr": "L’un des composants de base des parfums chyprés, la mousse de chêne aux notes riches et complexes de sous-bois, n’est malheureusement plus autorisée car répertoriée dans la liste des allergènes de la Commission Européenne."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 5,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-palette-06-l1": {
+      "id": "quiz-palette-06-l1",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l1",
+      "printedCard": "quiz-palette-06",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "La bergamote."
+      },
+      "explanation": {
+        "fr": "La bergamote parfume les fameuses Bergamotes de Nancy, petits bonbons carrés et plats, spécialités de cette ville de l’Est de la France."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 6,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-palette-06-l2": {
+      "id": "quiz-palette-06-l2",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l2",
+      "printedCard": "quiz-palette-06",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "Le jasmin sambac."
+      },
+      "explanation": {
+        "fr": "Originaire de Chine et d’Inde, ce jasmin est plus doux et moins animal que le jasmin grandiflorum."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 6,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-palette-06-l3": {
+      "id": "quiz-palette-06-l3",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l3",
+      "printedCard": "quiz-palette-06",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "Le oud."
+      },
+      "explanation": {
+        "fr": "Également appelé bois d’agar, bois d’aloès ou bois des dieux. Issu du bois d’Aquilaria qui n’est naturellement infecté par ce champignon que très sporadiquement, il l’est aujourd’hui artificiellement afin de faire face à la demande d’une tendance olfactive très actuelle."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 6,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-palette-07-l1": {
+      "id": "quiz-palette-07-l1",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l1",
+      "printedCard": "quiz-palette-07",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "La cardamome."
+      },
+      "explanation": {
+        "fr": "La cardamome est une plante herbacée à rhizome. Ce sont les graines de cardamome que l’on utilise en cuisine et en parfumerie. Son parfum est à la fois épicé et vif, aux notes vertes et agrumes."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 7,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-palette-07-l2": {
+      "id": "quiz-palette-07-l2",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l2",
+      "printedCard": "quiz-palette-07",
+      "format": null,
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": null,
+      "answer": {
+        "fr": "Le cassis."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 7,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "format_unknown",
+        "question_missing"
+      ]
+    },
+    "quiz-palette-07-l3": {
+      "id": "quiz-palette-07-l3",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l3",
+      "printedCard": "quiz-palette-07",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "a"
+      ],
+      "answer": {
+        "fr": "L’eugénol."
+      },
+      "explanation": {
+        "fr": "C’est une molécule aux notes médicinales, épicées et chaudes qui peut aussi rappeler le dentiste où on l’utilisait comme anesthésiant."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 7,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-palette-08-l1": {
+      "id": "quiz-palette-08-l1",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l1",
+      "printedCard": "quiz-palette-08",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "La baie de genièvre."
+      },
+      "explanation": {
+        "fr": "Le genévrier est un conifère dont les baies aux notes poivrées et résineuses utilisées en cuisine sont aussi la base du gin."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 8,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-palette-08-l2": {
+      "id": "quiz-palette-08-l2",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l2",
+      "printedCard": "quiz-palette-08",
+      "format": null,
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": null,
+      "answer": {
+        "fr": "Le patchouli."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 8,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "format_unknown",
+        "question_missing"
+      ]
+    },
+    "quiz-palette-08-l3": {
+      "id": "quiz-palette-08-l3",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l3",
+      "printedCard": "quiz-palette-08",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "L’indole."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 8,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-palette-09-l1": {
+      "id": "quiz-palette-09-l1",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l1",
+      "printedCard": "quiz-palette-09",
+      "format": null,
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": null,
+      "answer": {
+        "fr": "La menthe."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 9,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "format_unknown",
+        "question_missing"
+      ]
+    },
+    "quiz-palette-09-l2": {
+      "id": "quiz-palette-09-l2",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l2",
+      "printedCard": "quiz-palette-09",
+      "format": "true_false",
+      "question": {
+        "fr": null
+      },
+      "choices": [
+        {
+          "id": "true",
+          "text": {
+            "fr": "Vrai"
+          }
+        },
+        {
+          "id": "false",
+          "text": {
+            "fr": "Faux"
+          }
+        }
+      ],
+      "correct": [
+        "false"
+      ],
+      "answer": {
+        "fr": "Faux."
+      },
+      "explanation": {
+        "fr": "Le muguet fait partie de ces fleurs « muettes » dont on ne peut extraire aucune essence. Son parfum est donc reproduit en associant plusieurs matières premières naturelles ou de synthèse."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 9,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-palette-09-l3": {
+      "id": "quiz-palette-09-l3",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l3",
+      "printedCard": "quiz-palette-09",
+      "format": null,
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": null,
+      "answer": {
+        "fr": "L’oranger bigaradier (amer)."
+      },
+      "explanation": {
+        "fr": "Les rameaux et feuilles produisent de l’essence de petit grain, les fruits, du jus, leur zeste, de l’essence parfumée. De l’hydro-distillation des fleurs, on tire une essence (néroli) et de l’eau de fleur d’oranger. De leur extraction aux solvants volatils, on tire l’absolue de fleur d’oranger."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 9,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "format_unknown",
+        "question_missing"
+      ]
+    },
+    "quiz-palette-10-l1": {
+      "id": "quiz-palette-10-l1",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l1",
+      "printedCard": "quiz-palette-10",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "De l’Île de la Réunion."
+      },
+      "explanation": {
+        "fr": "Appelée Île Bourbon (du nom de la famille royale française : la France avait annexé l’île en 1642). La vanille Bourbon est un label créé en 1964. Il désigne la vanilla planifolia provenant des îles de l’océan indien. Madagascar en est le plus gros producteur mondial."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 10,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-palette-10-l2": {
+      "id": "quiz-palette-10-l2",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l2",
+      "printedCard": "quiz-palette-10",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "Les feuilles."
+      },
+      "explanation": {
+        "fr": "Pour leur note verte et fraîche. Les fleurs sont plutôt utilisées en confiserie."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 10,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-palette-10-l3": {
+      "id": "quiz-palette-10-l3",
+      "type": "quiz",
+      "category": "palette",
+      "level": "l3",
+      "printedCard": "quiz-palette-10",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "Le dihydromyrcénol."
+      },
+      "explanation": {
+        "fr": "Appelée communément DHMOL, cette molécule est venue renouveler les notes fraîches traditionnellement citriques ou aromatiques (lavande…) pour offrir à la parfumerie ses notes de linge propre typique des parfums dits « unisexes » des années 1990."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/JO_FRA_CARTES_BLEU_BACK.pdf",
+        "page": 10,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-01-l1": {
+      "id": "quiz-backstage-01-l1",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l1",
+      "printedCard": "quiz-backstage-01",
+      "format": "multiple_choice",
+      "question": {
+        "fr": "Comment appelle-t-on une hypersensibilité aux odeurs ?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Hyperosmie"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Megaodorat"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Superosmie"
+          }
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answer": {
+        "fr": "Hyperosmie."
+      },
+      "explanation": {
+        "fr": "Sensibilité accrue aux odeurs à la suite de bouleversements hormonaux (grossesse) ou d’un choc émotionnel. L’hyperosmie peut générer de l’anxiété."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 1,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "question_from_prototype"
+      ]
+    },
+    "quiz-backstage-01-l2": {
+      "id": "quiz-backstage-01-l2",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l2",
+      "printedCard": "quiz-backstage-01",
+      "format": "multiple_choice",
+      "question": {
+        "fr": "À quelle facette appartiennent le galbanum, la feuille de violette et le bourgeon de cassis ?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Hespéridée"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Verte"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Balsamique"
+          }
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "La facette verte."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 1,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "question_from_prototype"
+      ]
+    },
+    "quiz-backstage-01-l3": {
+      "id": "quiz-backstage-01-l3",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l3",
+      "printedCard": "quiz-backstage-01",
+      "format": "multiple_choice",
+      "question": {
+        "fr": "Qu’obtient-on avec une extraction au CO₂ ?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Une essence"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Une absolue"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Un extrait"
+          }
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "Un extrait."
+      },
+      "explanation": {
+        "fr": "Sous pression (70bars) et à 30ºC, le CO₂ devient dense comme un liquide mais fluide comme un gaz. Ce procédé permet d’obtenir des extraits d’une qualité et d’une pureté exceptionnelles. Après utilisation, le CO₂ est recyclé."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 1,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "manual_fix",
+        "question_from_prototype"
+      ]
+    },
+    "quiz-backstage-02-l1": {
+      "id": "quiz-backstage-02-l1",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l1",
+      "printedCard": "quiz-backstage-02",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "a"
+      ],
+      "answer": {
+        "fr": "Les mouillettes."
+      },
+      "explanation": {
+        "fr": "Aussi appelées “touches à parfum”."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 2,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-02-l2": {
+      "id": "quiz-backstage-02-l2",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l2",
+      "printedCard": "quiz-backstage-02",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "L’Osmothèque."
+      },
+      "explanation": {
+        "fr": "Située à Versailles et créée en 1990, elle protège le patrimoine mondial de la parfumerie et transmet le savoir de la profession de parfumeur. La collection de l’Osmothèque représente aujourd’hui plus de 4000 parfums, dont 800 disparus."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 2,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-02-l3": {
+      "id": "quiz-backstage-02-l3",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l3",
+      "printedCard": "quiz-backstage-02",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "L’expression."
+      },
+      "explanation": {
+        "fr": "Qui permet d’extraire l’huile essentielle des agrumes contenue dans leur zeste."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 2,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-03-l1": {
+      "id": "quiz-backstage-03-l1",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l1",
+      "printedCard": "quiz-backstage-03",
+      "format": "true_false",
+      "question": {
+        "fr": null
+      },
+      "choices": [
+        {
+          "id": "true",
+          "text": {
+            "fr": "Vrai"
+          }
+        },
+        {
+          "id": "false",
+          "text": {
+            "fr": "Faux"
+          }
+        }
+      ],
+      "correct": [
+        "true"
+      ],
+      "answer": {
+        "fr": "Vrai."
+      },
+      "explanation": {
+        "fr": "Une grande inspiration en conscience permet de percevoir près de 80% de ce qui nous entoure."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 3,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-03-l2": {
+      "id": "quiz-backstage-03-l2",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l2",
+      "printedCard": "quiz-backstage-03",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "Note de tête, note de cœur, note de fond."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 3,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-03-l3": {
+      "id": "quiz-backstage-03-l3",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l3",
+      "printedCard": "quiz-backstage-03",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "a"
+      ],
+      "answer": {
+        "fr": "Les cils olfactifs."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 3,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-04-l1": {
+      "id": "quiz-backstage-04-l1",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l1",
+      "printedCard": "quiz-backstage-04",
+      "format": "true_false",
+      "question": {
+        "fr": null
+      },
+      "choices": [
+        {
+          "id": "true",
+          "text": {
+            "fr": "Vrai"
+          }
+        },
+        {
+          "id": "false",
+          "text": {
+            "fr": "Faux"
+          }
+        }
+      ],
+      "correct": [
+        "true"
+      ],
+      "answer": {
+        "fr": "Vrai."
+      },
+      "explanation": {
+        "fr": "En bloquant le renouvellement de la muqueuse olfactive."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 4,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-04-l2": {
+      "id": "quiz-backstage-04-l2",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l2",
+      "printedCard": "quiz-backstage-04",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "a"
+      ],
+      "answer": {
+        "fr": "Toutes les 24 heures."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 4,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-04-l3": {
+      "id": "quiz-backstage-04-l3",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l3",
+      "printedCard": "quiz-backstage-04",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "Une pyramide."
+      },
+      "explanation": {
+        "fr": "Le haut de la pyramide représente les notes de tête (fugaces et fraîches), le centre, les notes des coeur (le corps du parfum, son sillage), et la base représente les notes de fond (qui donnent profondeur et persistance au parfum)."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 4,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-05-l1": {
+      "id": "quiz-backstage-05-l1",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l1",
+      "printedCard": "quiz-backstage-05",
+      "format": "true_false",
+      "question": {
+        "fr": null
+      },
+      "choices": [
+        {
+          "id": "true",
+          "text": {
+            "fr": "Vrai"
+          }
+        },
+        {
+          "id": "false",
+          "text": {
+            "fr": "Faux"
+          }
+        }
+      ],
+      "correct": [
+        "false"
+      ],
+      "answer": {
+        "fr": "Faux."
+      },
+      "explanation": {
+        "fr": "C’est une forme d’hallucination olfactive : on perçoit des odeurs qui n’existent pas. Peuvent être mises en cause certaines maladies (Parkinson, Alzheimer), et autres traumatismes crâniens, dépressions…"
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 5,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-05-l2": {
+      "id": "quiz-backstage-05-l2",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l2",
+      "printedCard": "quiz-backstage-05",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "Une concrète."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 5,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-05-l3": {
+      "id": "quiz-backstage-05-l3",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l3",
+      "printedCard": "quiz-backstage-05",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "En 1991."
+      },
+      "explanation": {
+        "fr": "Par Richard Axel et Linda Buck qui ont reçu en 2004 le prix Nobel de physiologie et médecine, pour leurs travaux sur ce sujet."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 5,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-06-l1": {
+      "id": "quiz-backstage-06-l1",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l1",
+      "printedCard": "quiz-backstage-06",
+      "format": "true_false",
+      "question": {
+        "fr": null
+      },
+      "choices": [
+        {
+          "id": "true",
+          "text": {
+            "fr": "Vrai"
+          }
+        },
+        {
+          "id": "false",
+          "text": {
+            "fr": "Faux"
+          }
+        }
+      ],
+      "correct": [
+        "false"
+      ],
+      "answer": {
+        "fr": "Faux."
+      },
+      "explanation": {
+        "fr": "Certaines personnes sont sensibles à une odeur à faible concentration tandis que d’autres auront besoin de se concentrer davantage pour la distinguer… et vice versa !"
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 6,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-06-l2": {
+      "id": "quiz-backstage-06-l2",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l2",
+      "printedCard": "quiz-backstage-06",
+      "format": "true_false",
+      "question": {
+        "fr": null
+      },
+      "choices": [
+        {
+          "id": "true",
+          "text": {
+            "fr": "Vrai"
+          }
+        },
+        {
+          "id": "false",
+          "text": {
+            "fr": "Faux"
+          }
+        }
+      ],
+      "correct": [
+        "false"
+      ],
+      "answer": {
+        "fr": "Faux."
+      },
+      "explanation": {
+        "fr": "Les molécules odorantes de ce que l’on mange ou boit passent par l’arrière-gorge, pour remonter dans le nez. C’est ce qui nous permet de sentir les arômes. Sans rétro-olfaction, on ne distingue que les saveurs (sucré, salé, amer, acide, umami)."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 6,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-06-l3": {
+      "id": "quiz-backstage-06-l3",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l3",
+      "printedCard": "quiz-backstage-06",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "La lame criblée."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 6,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-07-l1": {
+      "id": "quiz-backstage-07-l1",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l1",
+      "printedCard": "quiz-backstage-07",
+      "format": "true_false",
+      "question": {
+        "fr": null
+      },
+      "choices": [
+        {
+          "id": "true",
+          "text": {
+            "fr": "Vrai"
+          }
+        },
+        {
+          "id": "false",
+          "text": {
+            "fr": "Faux"
+          }
+        }
+      ],
+      "correct": [
+        "true"
+      ],
+      "answer": {
+        "fr": "Vrai."
+      },
+      "explanation": {
+        "fr": "Si on lave au savon un mamelon avant la tétée, le nouveau-né se tournera instinctivement vers le mamelon avec l’odeur naturelle de sa maman."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 7,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-07-l2": {
+      "id": "quiz-backstage-07-l2",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l2",
+      "printedCard": "quiz-backstage-07",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "a"
+      ],
+      "answer": {
+        "fr": "Tous les mois."
+      },
+      "explanation": {
+        "fr": null
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 7,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-07-l3": {
+      "id": "quiz-backstage-07-l3",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l3",
+      "printedCard": "quiz-backstage-07",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "5 000."
+      },
+      "explanation": {
+        "fr": "Environ 5 000 comprenant des matières naturelles et des matières de synthèse. Le parfumeur choisira sa collection comme un peintre sa palette, en fonction de son style et ses goûts. Certains parfumeurs préfèreront travailler avec une collection très réduite."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 7,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-08-l1": {
+      "id": "quiz-backstage-08-l1",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l1",
+      "printedCard": "quiz-backstage-08",
+      "format": "true_false",
+      "question": {
+        "fr": null
+      },
+      "choices": [
+        {
+          "id": "true",
+          "text": {
+            "fr": "Vrai"
+          }
+        },
+        {
+          "id": "false",
+          "text": {
+            "fr": "Faux"
+          }
+        }
+      ],
+      "correct": [
+        "false"
+      ],
+      "answer": {
+        "fr": "Faux."
+      },
+      "explanation": {
+        "fr": "Une aversion à une odeur, un arôme ou un parfum peut être stockée dans la mémoire olfactive. La prochaine fois qu’on s’y trouvera confronté, on s’en détournera."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 8,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-08-l2": {
+      "id": "quiz-backstage-08-l2",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l2",
+      "printedCard": "quiz-backstage-08",
+      "format": "true_false",
+      "question": {
+        "fr": null
+      },
+      "choices": [
+        {
+          "id": "true",
+          "text": {
+            "fr": "Vrai"
+          }
+        },
+        {
+          "id": "false",
+          "text": {
+            "fr": "Faux"
+          }
+        }
+      ],
+      "correct": [
+        "true"
+      ],
+      "answer": {
+        "fr": "Vrai."
+      },
+      "explanation": {
+        "fr": "Testez des vins à l’aveugle et essayez de dire s’il s’agit de vins blancs, rouges, ou rosés ! Comme dans les parfums, des molécules odorantes similaires peuvent induire en erreur (ex: cerise et amande)."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 8,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-08-l3": {
+      "id": "quiz-backstage-08-l3",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l3",
+      "printedCard": "quiz-backstage-08",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "Un brief."
+      },
+      "explanation": {
+        "fr": "Il s’agit d’une description succincte qui peut être accompagnée d’une vidéo évocatrice de l’atmosphère du parfum recherché. Ce brief sera aussi utilisé pour la création du flacon et de la publicité."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 8,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-09-l1": {
+      "id": "quiz-backstage-09-l1",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l1",
+      "printedCard": "quiz-backstage-09",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "b"
+      ],
+      "answer": {
+        "fr": "L’olfactothérapie."
+      },
+      "explanation": {
+        "fr": "L’aromathérapie soigne en utilisant les huiles essentielles par application, inhalation, ou ingestion. L’aromachologie décrit l’influence des odeurs sur le psychisme et par extension sur les humeurs, et les émotions (ex : la menthe stimule, la lavande calme…)."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 9,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-09-l2": {
+      "id": "quiz-backstage-09-l2",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l2",
+      "printedCard": "quiz-backstage-09",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "Les notes de fond."
+      },
+      "explanation": {
+        "fr": "Ces notes proviennent de matières chaudes comme les bois, les notes gourmandes, orientales et animales. Elles donnent de la persistance au parfum."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 9,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-09-l3": {
+      "id": "quiz-backstage-09-l3",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l3",
+      "printedCard": "quiz-backstage-09",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "Chyprée."
+      },
+      "explanation": {
+        "fr": "La famille chyprée dont le chef de file a été Chypre de Coty autour d’un accord glamour mêlant en tête de la bergamote, en cœur, rose, jasmin, et en fond, patchouli, mousse de chêne et ciste labdanum."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 9,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-10-l1": {
+      "id": "quiz-backstage-10-l1",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l1",
+      "printedCard": "quiz-backstage-10",
+      "format": "true_false",
+      "question": {
+        "fr": null
+      },
+      "choices": [
+        {
+          "id": "true",
+          "text": {
+            "fr": "Vrai"
+          }
+        },
+        {
+          "id": "false",
+          "text": {
+            "fr": "Faux"
+          }
+        }
+      ],
+      "correct": [
+        "false"
+      ],
+      "answer": {
+        "fr": "Faux."
+      },
+      "explanation": {
+        "fr": "Il s’agit d’un outil olfactif qui permet de détecter et d’identifier des odeurs déterminées et de les mémoriser sur une longue durée. On l’utilise en agronomie (aliments), défense (drogue, explosifs), environnement, médecine…"
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 10,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-10-l2": {
+      "id": "quiz-backstage-10-l2",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l2",
+      "printedCard": "quiz-backstage-10",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "a"
+      ],
+      "answer": {
+        "fr": "Un(e) évaluateur(trice)."
+      },
+      "explanation": {
+        "fr": "Son rôle est de déchiffrer un brief marketing et de l’interpréter dans un langage olfactif pour le parfumeur compositeur. Ils travaillent en binôme tout au long de la création du parfum."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 10,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-backstage-10-l3": {
+      "id": "quiz-backstage-10-l3",
+      "type": "quiz",
+      "category": "backstage",
+      "level": "l3",
+      "printedCard": "quiz-backstage-10",
+      "format": "multiple_choice",
+      "question": {
+        "fr": null
+      },
+      "choices": null,
+      "correct": [
+        "a"
+      ],
+      "answer": {
+        "fr": "Le vétiver."
+      },
+      "explanation": {
+        "fr": "Il fait partie de la famille boisée. Le yuzu est un petit citron japonais et la verveine une plante aromatique aux arômes citronnés."
+      },
+      "media": null,
+      "source": {
+        "file": "BACK/8REPONSES QUIZ COULISSES DU PARFUM.pdf",
+        "page": 10,
+        "side": "back"
+      },
+      "status": "answer_only",
+      "flags": [
+        "question_missing"
+      ]
+    },
+    "quiz-brands-proto-l1": {
+      "id": "quiz-brands-proto-l1",
+      "type": "quiz",
+      "category": "brands",
+      "level": "l1",
+      "printedCard": null,
+      "format": "true_false",
+      "question": {
+        "fr": "Il y a des parfums pour les blonds et des parfums pour les bruns et les roux."
+      },
+      "choices": [
+        {
+          "id": "true",
+          "text": {
+            "fr": "Vrai"
+          }
+        },
+        {
+          "id": "false",
+          "text": {
+            "fr": "Faux"
+          }
+        }
+      ],
+      "correct": [
+        "false"
+      ],
+      "answer": {
+        "fr": "Faux."
+      },
+      "explanation": {
+        "fr": "Le parfum s’adapte davantage aux goûts et à la personnalité."
+      },
+      "media": null,
+      "source": {
+        "file": "Master_Parfums_Prototype.html",
+        "page": null,
+        "side": null
+      },
+      "status": "playable",
+      "flags": [
+        "question_from_prototype",
+        "card_number_provisional"
+      ]
+    },
+    "quiz-brands-proto-l2": {
+      "id": "quiz-brands-proto-l2",
+      "type": "quiz",
+      "category": "brands",
+      "level": "l2",
+      "printedCard": null,
+      "format": "multiple_choice",
+      "question": {
+        "fr": "Quel parfum masculin de Christian Dior lancé en 1988 célèbre l’homme libre ?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "37,2°"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Terre"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Fahrenheit"
+          }
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "answer": {
+        "fr": "Fahrenheit."
+      },
+      "explanation": {
+        "fr": "Fahrenheit : une note de violette sur fond de bois et de cuir."
+      },
+      "media": null,
+      "source": {
+        "file": "Master_Parfums_Prototype.html",
+        "page": null,
+        "side": null
+      },
+      "status": "playable",
+      "flags": [
+        "question_from_prototype",
+        "card_number_provisional"
+      ]
+    },
+    "quiz-brands-proto-l3": {
+      "id": "quiz-brands-proto-l3",
+      "type": "quiz",
+      "category": "brands",
+      "level": "l3",
+      "printedCard": null,
+      "format": "multiple_choice",
+      "question": {
+        "fr": "Quel parfum évoque le flacon buste de Classique de Jean-Paul Gaultier ?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Shocking de Elsa Schiaparelli"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Poison de Christian Dior"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Femme de Rochas"
+          }
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answer": {
+        "fr": "Shocking de Elsa Schiaparelli."
+      },
+      "explanation": {
+        "fr": "Shocking de Elsa Schiaparelli (1937)."
+      },
+      "media": null,
+      "source": {
+        "file": "Master_Parfums_Prototype.html",
+        "page": null,
+        "side": null
+      },
+      "status": "playable",
+      "flags": [
+        "question_from_prototype",
+        "card_number_provisional"
+      ]
+    },
+    "smell-01": {
+      "id": "smell-01",
+      "type": "smell_challenge",
+      "challengeKind": "pick_pen",
+      "pens": [
+        7,
+        11
+      ],
+      "correctPens": [
+        7
+      ],
+      "expectedFacets": [
+        "fruity"
+      ],
+      "prompt": {
+        "fr": "Sentir les crayons parfumés 7 et 11. Laquelle de ces deux facettes olfactives contient de la fraise ?"
+      },
+      "answer": {
+        "fr": "7 (voir livret, p.30 pour en savoir plus sur cette facette)."
+      },
+      "bookletPages": [
+        30
+      ],
+      "source": {
+        "file": "BACK/2A VOS NEZ/JO_FRA_A_VOS_NEZ_BACK_OK.pdf",
+        "page": 1,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet"
+      ]
+    },
+    "smell-02": {
+      "id": "smell-02",
+      "type": "smell_challenge",
+      "challengeKind": "identify_facet_random",
+      "pens": null,
+      "correctPens": null,
+      "expectedFacets": null,
+      "prompt": {
+        "fr": "Choisir au hasard un crayon parfumé et en vous aidant du tableau DÉFIS (p.18 et 19 du livret), retrouvez-en la facette olfactive."
+      },
+      "answer": {
+        "fr": "voir tableau SOLUTIONS (p.20 et 21 du livret), puis, lire la page sur cette facette pour en savoir plus."
+      },
+      "bookletPages": [
+        18,
+        19,
+        20,
+        21
+      ],
+      "source": {
+        "file": "BACK/2A VOS NEZ/JO_FRA_A_VOS_NEZ_BACK_OK.pdf",
+        "page": 2,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet"
+      ]
+    },
+    "smell-03": {
+      "id": "smell-03",
+      "type": "smell_challenge",
+      "challengeKind": "pick_pen",
+      "pens": [
+        2,
+        8,
+        9
+      ],
+      "correctPens": [
+        8
+      ],
+      "expectedFacets": [
+        "woody"
+      ],
+      "prompt": {
+        "fr": "Sentir les crayons 2, 8 et 9. Laquelle de ses 3 facettes est la plus boisée ?"
+      },
+      "answer": {
+        "fr": "8 (voir livret, p.31 pour en savoir plus sur cette facette)."
+      },
+      "bookletPages": [
+        31
+      ],
+      "source": {
+        "file": "BACK/2A VOS NEZ/JO_FRA_A_VOS_NEZ_BACK_OK.pdf",
+        "page": 3,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet",
+        "source_typo"
+      ]
+    },
+    "smell-04": {
+      "id": "smell-04",
+      "type": "smell_challenge",
+      "challengeKind": "pick_pen",
+      "pens": [
+        1,
+        12
+      ],
+      "correctPens": [
+        12
+      ],
+      "expectedFacets": [
+        "powdery"
+      ],
+      "prompt": {
+        "fr": "Sentir les crayons 1 et 12. Laquelle de ces 2 facettes est la plus poudrée ?"
+      },
+      "answer": {
+        "fr": "12 (voir livret, p.35 pour en savoir plus sur cette facette)."
+      },
+      "bookletPages": [
+        35
+      ],
+      "source": {
+        "file": "BACK/2A VOS NEZ/JO_FRA_A_VOS_NEZ_BACK_OK.pdf",
+        "page": 4,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet"
+      ]
+    },
+    "smell-05": {
+      "id": "smell-05",
+      "type": "smell_challenge",
+      "challengeKind": "identify_facet_random",
+      "pens": null,
+      "correctPens": null,
+      "expectedFacets": null,
+      "prompt": {
+        "fr": "Choisir au hasard un crayon parfumé et en vous aidant du tableau DÉFIS (p.18 et 19 du livret), retrouvez-en la facette olfactive."
+      },
+      "answer": {
+        "fr": "voir tableau SOLUTIONS (p.20 et 21 du livret), puis, lire la page sur cette facette pour en savoir plus."
+      },
+      "bookletPages": [
+        18,
+        19,
+        20,
+        21
+      ],
+      "source": {
+        "file": "BACK/2A VOS NEZ/JO_FRA_A_VOS_NEZ_BACK_OK.pdf",
+        "page": 5,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet",
+        "duplicate_text"
+      ]
+    },
+    "smell-06": {
+      "id": "smell-06",
+      "type": "smell_challenge",
+      "challengeKind": "identify_facet",
+      "pens": [
+        3
+      ],
+      "correctPens": null,
+      "expectedFacets": [
+        "aquatic"
+      ],
+      "prompt": {
+        "fr": "Sentir le crayon 3 et en vous aidant du tableau DÉFIS (p.18 et 19 du livret), retrouvez-en la facette olfactive."
+      },
+      "answer": {
+        "fr": "voir tableau SOLUTIONS (p.20 et 21 du livret), puis, lire la page sur cette facette pour en savoir plus."
+      },
+      "bookletPages": [
+        18,
+        19,
+        20,
+        21
+      ],
+      "source": {
+        "file": "BACK/2A VOS NEZ/JO_FRA_A_VOS_NEZ_BACK_OK.pdf",
+        "page": 6,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet"
+      ]
+    },
+    "smell-07": {
+      "id": "smell-07",
+      "type": "smell_challenge",
+      "challengeKind": "name_note",
+      "pens": [
+        11
+      ],
+      "correctPens": null,
+      "expectedFacets": [
+        "gourmand"
+      ],
+      "prompt": {
+        "fr": "Choisir le crayon 11 et, sans vous aider des tableaux, retrouvez une note dominante (ingrédient) de cette facette."
+      },
+      "answer": {
+        "fr": "Caramel, sucre brûlé, barbe-à-papa, gâteau…"
+      },
+      "bookletPages": null,
+      "source": {
+        "file": "BACK/2A VOS NEZ/JO_FRA_A_VOS_NEZ_BACK_OK.pdf",
+        "page": 7,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": []
+    },
+    "smell-08": {
+      "id": "smell-08",
+      "type": "smell_challenge",
+      "challengeKind": "identify_facet",
+      "pens": [
+        9
+      ],
+      "correctPens": null,
+      "expectedFacets": [
+        "mystic"
+      ],
+      "prompt": {
+        "fr": "Sentir le crayon 9 et, en vous aidant du tableau DÉFIS (p.18 et 19 du livret), retrouvez-en la facette olfactive."
+      },
+      "answer": {
+        "fr": "voir tableau SOLUTIONS (p.20 et 21 du livret)."
+      },
+      "bookletPages": [
+        18,
+        19,
+        20,
+        21
+      ],
+      "source": {
+        "file": "BACK/2A VOS NEZ/JO_FRA_A_VOS_NEZ_BACK_OK.pdf",
+        "page": 8,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet"
+      ]
+    },
+    "smell-09": {
+      "id": "smell-09",
+      "type": "smell_challenge",
+      "challengeKind": "name_note",
+      "pens": [
+        6
+      ],
+      "correctPens": null,
+      "expectedFacets": [
+        "floral"
+      ],
+      "prompt": {
+        "fr": "Sentir le crayon 6 et, sans vous aider des tableaux, retrouvez une note dominante de cette facette."
+      },
+      "answer": {
+        "fr": "rose, pivoine, bouquet romantique, roseraie… (voir livret, p.29, pour en savoir plus sur cette facette)."
+      },
+      "bookletPages": [
+        29
+      ],
+      "source": {
+        "file": "BACK/2A VOS NEZ/JO_FRA_A_VOS_NEZ_BACK_OK.pdf",
+        "page": 9,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet"
+      ]
+    },
+    "smell-10": {
+      "id": "smell-10",
+      "type": "smell_challenge",
+      "challengeKind": "pick_pen",
+      "pens": [
+        10,
+        7
+      ],
+      "correctPens": [
+        10
+      ],
+      "expectedFacets": [
+        "amber"
+      ],
+      "prompt": {
+        "fr": "Sentir les crayons 10 et 7. Lequel serait le plus proche des notes typiques ambrées du Moyen-Orient ?"
+      },
+      "answer": {
+        "fr": "10 (voir livret, p.33, pour en savoir plus sur cette facette)."
+      },
+      "bookletPages": [
+        33
+      ],
+      "source": {
+        "file": "BACK/2A VOS NEZ/JO_FRA_A_VOS_NEZ_BACK_OK.pdf",
+        "page": 10,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet"
+      ]
+    },
+    "smell-11": {
+      "id": "smell-11",
+      "type": "smell_challenge",
+      "challengeKind": "pick_pen",
+      "pens": [
+        4,
+        8
+      ],
+      "correctPens": [
+        4
+      ],
+      "expectedFacets": [
+        "aromatic"
+      ],
+      "prompt": {
+        "fr": "Sentir les crayons 4 et 8. Lequel serait le plus proche des senteurs du jardin des simples médiéval ?"
+      },
+      "answer": {
+        "fr": "4 (voir livret, p.27, pour en savoir plus sur cette facette)."
+      },
+      "bookletPages": [
+        27
+      ],
+      "source": {
+        "file": "BACK/2A VOS NEZ/JO_FRA_A_VOS_NEZ_BACK_OK.pdf",
+        "page": 11,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet"
+      ]
+    },
+    "smell-12": {
+      "id": "smell-12",
+      "type": "smell_challenge",
+      "challengeKind": "pick_pen",
+      "pens": [
+        8,
+        3
+      ],
+      "correctPens": [
+        8
+      ],
+      "expectedFacets": [
+        "woody"
+      ],
+      "prompt": {
+        "fr": "Sentir les crayons 8 et 3. Lequel vous évoque l’odeur sèche et boisée du vétiver."
+      },
+      "answer": {
+        "fr": "8 (voir livret, p.31, pour en savoir plus sur cette facette)."
+      },
+      "bookletPages": [
+        31
+      ],
+      "source": {
+        "file": "BACK/2A VOS NEZ/JO_FRA_A_VOS_NEZ_BACK_OK.pdf",
+        "page": 12,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet"
+      ]
+    },
+    "smell-13": {
+      "id": "smell-13",
+      "type": "smell_challenge",
+      "challengeKind": "pick_pen",
+      "pens": [
+        10,
+        6,
+        1
+      ],
+      "correctPens": [
+        10,
+        1
+      ],
+      "expectedFacets": [
+        "amber",
+        "citrus"
+      ],
+      "prompt": {
+        "fr": "Afin de créer un oriental hespéridé (citrique), de ces 3 facettes quelles sont les 2 qu’il faudrait associer : 10, 6, 1 ?"
+      },
+      "answer": {
+        "fr": "10 et 1 (voir livret, p. 24 et 33 pour en savoir plus sur ces 2 facettes)."
+      },
+      "bookletPages": [
+        24,
+        33
+      ],
+      "source": {
+        "file": "BACK/2A VOS NEZ/JO_FRA_A_VOS_NEZ_BACK_OK.pdf",
+        "page": 13,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet"
+      ]
+    },
+    "smell-14": {
+      "id": "smell-14",
+      "type": "smell_challenge",
+      "challengeKind": "pick_pen",
+      "pens": [
+        9,
+        3,
+        6
+      ],
+      "correctPens": [
+        9
+      ],
+      "expectedFacets": [
+        "mystic"
+      ],
+      "prompt": {
+        "fr": "Dans quelle facette trouve-t-on un accord d’encens et de myrrhe : 9, 3 ou 6 ?"
+      },
+      "answer": {
+        "fr": "9 (voir livret, p.32, pour en savoir plus sur cette facette)."
+      },
+      "bookletPages": [
+        32
+      ],
+      "source": {
+        "file": "BACK/2A VOS NEZ/JO_FRA_A_VOS_NEZ_BACK_OK.pdf",
+        "page": 14,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet"
+      ]
+    },
+    "smell-15": {
+      "id": "smell-15",
+      "type": "smell_challenge",
+      "challengeKind": "pick_pen",
+      "pens": [
+        5,
+        3,
+        12
+      ],
+      "correctPens": [
+        3
+      ],
+      "expectedFacets": [
+        "aquatic"
+      ],
+      "prompt": {
+        "fr": "Quelle facette vous fait le plus penser à une promenade en bord de mer : 5, 3, ou 12 ?"
+      },
+      "answer": {
+        "fr": "3 (voir livret, p.26, pour en savoir plus sur cette facette)."
+      },
+      "bookletPages": [
+        26
+      ],
+      "source": {
+        "file": "BACK/2A VOS NEZ/JO_FRA_A_VOS_NEZ_BACK_OK.pdf",
+        "page": 15,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet"
+      ]
+    },
+    "smell-16": {
+      "id": "smell-16",
+      "type": "smell_challenge",
+      "challengeKind": "pick_pen",
+      "pens": [
+        2,
+        5
+      ],
+      "correctPens": [
+        2
+      ],
+      "expectedFacets": [
+        "green"
+      ],
+      "prompt": {
+        "fr": "Sentir les crayons 2 et 5. Lequel se rapproche le plus d’une note d’herbe coupée ?"
+      },
+      "answer": {
+        "fr": "2 (voir livret, p.25, pour en savoir plus sur cette facette)."
+      },
+      "bookletPages": [
+        25
+      ],
+      "source": {
+        "file": "BACK/2A VOS NEZ/JO_FRA_A_VOS_NEZ_BACK_OK.pdf",
+        "page": 16,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet"
+      ]
+    },
+    "smell-17": {
+      "id": "smell-17",
+      "type": "smell_challenge",
+      "challengeKind": "pick_pen",
+      "pens": [
+        5,
+        4,
+        3
+      ],
+      "correctPens": [
+        4,
+        3
+      ],
+      "expectedFacets": [
+        "aromatic",
+        "aquatic"
+      ],
+      "prompt": {
+        "fr": "Afin de créer un accord aromatique aquatique, de ces 3 facettes quelles sont les 2 qu’il faudrait associer : 5, 4, 3 ?"
+      },
+      "answer": {
+        "fr": "4 et 3 (voir livret, p.26 et 27, pour en savoir plus sur ces 2 facettes)."
+      },
+      "bookletPages": [
+        26,
+        27
+      ],
+      "source": {
+        "file": "BACK/2A VOS NEZ/JO_FRA_A_VOS_NEZ_BACK_OK.pdf",
+        "page": 17,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet"
+      ]
+    },
+    "smell-18": {
+      "id": "smell-18",
+      "type": "smell_challenge",
+      "challengeKind": "pick_pen",
+      "pens": [
+        2,
+        6,
+        12
+      ],
+      "correctPens": [
+        6,
+        12
+      ],
+      "expectedFacets": [
+        "floral",
+        "powdery"
+      ],
+      "prompt": {
+        "fr": "Afin de créer un accord fleuri poudré, de ces 3 facettes quelles sont les deux qu’il faudrait associer : 2, 6, 12 ?"
+      },
+      "answer": {
+        "fr": "6 et 12 (voir livret, p.29 et 35, pour en savoir plus sur ces 2 facettes)."
+      },
+      "bookletPages": [
+        29,
+        35
+      ],
+      "source": {
+        "file": "BACK/2A VOS NEZ/JO_FRA_A_VOS_NEZ_BACK_OK.pdf",
+        "page": 18,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet"
+      ]
+    },
+    "smell-19": {
+      "id": "smell-19",
+      "type": "smell_challenge",
+      "challengeKind": "pick_pen",
+      "pens": [
+        1,
+        7,
+        11
+      ],
+      "correctPens": [
+        1
+      ],
+      "expectedFacets": [
+        "citrus"
+      ],
+      "prompt": {
+        "fr": "Sentir les crayons 1, 7 et 11. Laquelle de ces facettes trouve-t-on en note de tête dans un parfum ?"
+      },
+      "answer": {
+        "fr": "1 (voir livret, p.24, pour en savoir plus sur cette facette et p.14 sur la note de tête)."
+      },
+      "bookletPages": [
+        14,
+        24
+      ],
+      "source": {
+        "file": "BACK/2A VOS NEZ/JO_FRA_A_VOS_NEZ_BACK_OK.pdf",
+        "page": 19,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet"
+      ]
+    },
+    "smell-20": {
+      "id": "smell-20",
+      "type": "smell_challenge",
+      "challengeKind": "pick_pen",
+      "pens": [
+        2,
+        6,
+        11
+      ],
+      "correctPens": [
+        6
+      ],
+      "expectedFacets": [
+        "floral"
+      ],
+      "prompt": {
+        "fr": "Sentir les crayons 2, 6 et 11. Laquelle de ces facettes trouve-t-on en note de cœur dans un parfum ?"
+      },
+      "answer": {
+        "fr": "6 (voir livret, p.29, pour en savoir plus sur cette facette et p.14 sur la note de coeur)."
+      },
+      "bookletPages": [
+        14,
+        29
+      ],
+      "source": {
+        "file": "BACK/2A VOS NEZ/JO_FRA_A_VOS_NEZ_BACK_OK.pdf",
+        "page": 20,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet"
+      ]
+    },
+    "smell-21": {
+      "id": "smell-21",
+      "type": "smell_challenge",
+      "challengeKind": "pick_pen",
+      "pens": [
+        3,
+        7,
+        11
+      ],
+      "correctPens": [
+        11
+      ],
+      "expectedFacets": [
+        "gourmand"
+      ],
+      "prompt": {
+        "fr": "Sentir les crayons 3, 7 et 11. Laquelle de ces facettes trouve-t-on en note de fond dans un parfum ?"
+      },
+      "answer": {
+        "fr": "11 (voir livret, p.34, pour en savoir plus sur cette facette et p.14 sur la note de fond)."
+      },
+      "bookletPages": [
+        14,
+        34
+      ],
+      "source": {
+        "file": "BACK/2A VOS NEZ/JO_FRA_A_VOS_NEZ_BACK_OK.pdf",
+        "page": 21,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet"
+      ]
+    },
+    "create-fresh-petillant": {
+      "id": "create-fresh-petillant",
+      "type": "create_perfume",
+      "family": "fresh",
+      "subFamily": {
+        "fr": "Pétillant"
+      },
+      "targetLabel": {
+        "fr": "FRAIS Pétillant"
+      },
+      "expectedPens": null,
+      "bookletPages": [
+        22,
+        23
+      ],
+      "source": {
+        "file": "BACK/4CREEZ UN PARFUM/JO_FRA_MASTER_BACK.pdf",
+        "page": 1,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet",
+        "answer_missing"
+      ]
+    },
+    "create-fresh-naturel": {
+      "id": "create-fresh-naturel",
+      "type": "create_perfume",
+      "family": "fresh",
+      "subFamily": {
+        "fr": "Naturel"
+      },
+      "targetLabel": {
+        "fr": "FRAIS Naturel"
+      },
+      "expectedPens": null,
+      "bookletPages": [
+        22,
+        23
+      ],
+      "source": {
+        "file": "BACK/4CREEZ UN PARFUM/JO_FRA_MASTER_BACK.pdf",
+        "page": 2,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet",
+        "answer_missing"
+      ]
+    },
+    "create-fresh-sport": {
+      "id": "create-fresh-sport",
+      "type": "create_perfume",
+      "family": "fresh",
+      "subFamily": {
+        "fr": "Sport"
+      },
+      "targetLabel": {
+        "fr": "FRAIS Sport"
+      },
+      "expectedPens": null,
+      "bookletPages": [
+        22,
+        23
+      ],
+      "source": {
+        "file": "BACK/4CREEZ UN PARFUM/JO_FRA_MASTER_BACK.pdf",
+        "page": 3,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet",
+        "answer_missing"
+      ]
+    },
+    "create-fresh-propre": {
+      "id": "create-fresh-propre",
+      "type": "create_perfume",
+      "family": "fresh",
+      "subFamily": {
+        "fr": "Propre"
+      },
+      "targetLabel": {
+        "fr": "FRAIS Propre"
+      },
+      "expectedPens": null,
+      "bookletPages": [
+        22,
+        23
+      ],
+      "source": {
+        "file": "BACK/4CREEZ UN PARFUM/JO_FRA_MASTER_BACK.pdf",
+        "page": 4,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet",
+        "answer_missing"
+      ]
+    },
+    "create-floral-frais": {
+      "id": "create-floral-frais",
+      "type": "create_perfume",
+      "family": "floral",
+      "subFamily": {
+        "fr": "Frais"
+      },
+      "targetLabel": {
+        "fr": "FLEURI Frais"
+      },
+      "expectedPens": null,
+      "bookletPages": [
+        22,
+        23
+      ],
+      "source": {
+        "file": "BACK/4CREEZ UN PARFUM/JO_FRA_MASTER_BACK.pdf",
+        "page": 5,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet",
+        "answer_missing"
+      ]
+    },
+    "create-floral-aquatique": {
+      "id": "create-floral-aquatique",
+      "type": "create_perfume",
+      "family": "floral",
+      "subFamily": {
+        "fr": "Aquatique"
+      },
+      "targetLabel": {
+        "fr": "FLEURI Aquatique"
+      },
+      "expectedPens": null,
+      "bookletPages": [
+        22,
+        23
+      ],
+      "source": {
+        "file": "BACK/4CREEZ UN PARFUM/JO_FRA_MASTER_BACK.pdf",
+        "page": 6,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet",
+        "answer_missing"
+      ]
+    },
+    "create-floral-fruite": {
+      "id": "create-floral-fruite",
+      "type": "create_perfume",
+      "family": "floral",
+      "subFamily": {
+        "fr": "Fruité"
+      },
+      "targetLabel": {
+        "fr": "FLEURI Fruité"
+      },
+      "expectedPens": null,
+      "bookletPages": [
+        22,
+        23
+      ],
+      "source": {
+        "file": "BACK/4CREEZ UN PARFUM/JO_FRA_MASTER_BACK.pdf",
+        "page": 7,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet",
+        "answer_missing"
+      ]
+    },
+    "create-floral-romantique": {
+      "id": "create-floral-romantique",
+      "type": "create_perfume",
+      "family": "floral",
+      "subFamily": {
+        "fr": "Romantique"
+      },
+      "targetLabel": {
+        "fr": "FLEURI Romantique"
+      },
+      "expectedPens": null,
+      "bookletPages": [
+        22,
+        23
+      ],
+      "source": {
+        "file": "BACK/4CREEZ UN PARFUM/JO_FRA_MASTER_BACK.pdf",
+        "page": 8,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet",
+        "answer_missing"
+      ]
+    },
+    "create-floral-sensuel": {
+      "id": "create-floral-sensuel",
+      "type": "create_perfume",
+      "family": "floral",
+      "subFamily": {
+        "fr": "Sensuel"
+      },
+      "targetLabel": {
+        "fr": "FLEURI Sensuel"
+      },
+      "expectedPens": null,
+      "bookletPages": [
+        22,
+        23
+      ],
+      "source": {
+        "file": "BACK/4CREEZ UN PARFUM/JO_FRA_MASTER_BACK.pdf",
+        "page": 9,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet",
+        "answer_missing"
+      ]
+    },
+    "create-woody-frais": {
+      "id": "create-woody-frais",
+      "type": "create_perfume",
+      "family": "woody",
+      "subFamily": {
+        "fr": "Frais"
+      },
+      "targetLabel": {
+        "fr": "BOISÉ Frais"
+      },
+      "expectedPens": null,
+      "bookletPages": [
+        22,
+        23
+      ],
+      "source": {
+        "file": "BACK/4CREEZ UN PARFUM/JO_FRA_MASTER_BACK.pdf",
+        "page": 10,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet",
+        "answer_missing"
+      ]
+    },
+    "create-woody-sec": {
+      "id": "create-woody-sec",
+      "type": "create_perfume",
+      "family": "woody",
+      "subFamily": {
+        "fr": "Sec"
+      },
+      "targetLabel": {
+        "fr": "BOISÉ Sec"
+      },
+      "expectedPens": null,
+      "bookletPages": [
+        22,
+        23
+      ],
+      "source": {
+        "file": "BACK/4CREEZ UN PARFUM/JO_FRA_MASTER_BACK.pdf",
+        "page": 11,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet",
+        "answer_missing"
+      ]
+    },
+    "create-woody-enveloppant": {
+      "id": "create-woody-enveloppant",
+      "type": "create_perfume",
+      "family": "woody",
+      "subFamily": {
+        "fr": "Enveloppant"
+      },
+      "targetLabel": {
+        "fr": "BOISÉ Enveloppant"
+      },
+      "expectedPens": null,
+      "bookletPages": [
+        22,
+        23
+      ],
+      "source": {
+        "file": "BACK/4CREEZ UN PARFUM/JO_FRA_MASTER_BACK.pdf",
+        "page": 12,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet",
+        "answer_missing"
+      ]
+    },
+    "create-gourmand-floral": {
+      "id": "create-gourmand-floral",
+      "type": "create_perfume",
+      "family": "gourmand",
+      "subFamily": {
+        "fr": "Floral"
+      },
+      "targetLabel": {
+        "fr": "GOURMAND Floral"
+      },
+      "expectedPens": null,
+      "bookletPages": [
+        22,
+        23
+      ],
+      "source": {
+        "file": "BACK/4CREEZ UN PARFUM/JO_FRA_MASTER_BACK.pdf",
+        "page": 13,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet",
+        "answer_missing"
+      ]
+    },
+    "create-gourmand-fruite": {
+      "id": "create-gourmand-fruite",
+      "type": "create_perfume",
+      "family": "gourmand",
+      "subFamily": {
+        "fr": "Fruité"
+      },
+      "targetLabel": {
+        "fr": "GOURMAND Fruité"
+      },
+      "expectedPens": null,
+      "bookletPages": [
+        22,
+        23
+      ],
+      "source": {
+        "file": "BACK/4CREEZ UN PARFUM/JO_FRA_MASTER_BACK.pdf",
+        "page": 14,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet",
+        "answer_missing"
+      ]
+    },
+    "create-gourmand-enveloppant": {
+      "id": "create-gourmand-enveloppant",
+      "type": "create_perfume",
+      "family": "gourmand",
+      "subFamily": {
+        "fr": "Enveloppant"
+      },
+      "targetLabel": {
+        "fr": "GOURMAND Enveloppant"
+      },
+      "expectedPens": null,
+      "bookletPages": [
+        22,
+        23
+      ],
+      "source": {
+        "file": "BACK/4CREEZ UN PARFUM/JO_FRA_MASTER_BACK.pdf",
+        "page": 15,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet",
+        "answer_missing"
+      ]
+    },
+    "create-oriental-frais": {
+      "id": "create-oriental-frais",
+      "type": "create_perfume",
+      "family": "oriental",
+      "subFamily": {
+        "fr": "Frais"
+      },
+      "targetLabel": {
+        "fr": "ORIENTAL Frais"
+      },
+      "expectedPens": null,
+      "bookletPages": [
+        22,
+        23
+      ],
+      "source": {
+        "file": "BACK/4CREEZ UN PARFUM/JO_FRA_MASTER_BACK.pdf",
+        "page": 16,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet",
+        "answer_missing"
+      ]
+    },
+    "create-oriental-floral": {
+      "id": "create-oriental-floral",
+      "type": "create_perfume",
+      "family": "oriental",
+      "subFamily": {
+        "fr": "Floral (floriental)"
+      },
+      "targetLabel": {
+        "fr": "ORIENTAL Floral (floriental)"
+      },
+      "expectedPens": null,
+      "bookletPages": [
+        22,
+        23
+      ],
+      "source": {
+        "file": "BACK/4CREEZ UN PARFUM/JO_FRA_MASTER_BACK.pdf",
+        "page": 17,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet",
+        "answer_missing"
+      ]
+    },
+    "create-oriental-gourmand": {
+      "id": "create-oriental-gourmand",
+      "type": "create_perfume",
+      "family": "oriental",
+      "subFamily": {
+        "fr": "Gourmand"
+      },
+      "targetLabel": {
+        "fr": "ORIENTAL Gourmand"
+      },
+      "expectedPens": null,
+      "bookletPages": [
+        22,
+        23
+      ],
+      "source": {
+        "file": "BACK/4CREEZ UN PARFUM/JO_FRA_MASTER_BACK.pdf",
+        "page": 18,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet",
+        "answer_missing"
+      ]
+    },
+    "create-oriental-enveloppant": {
+      "id": "create-oriental-enveloppant",
+      "type": "create_perfume",
+      "family": "oriental",
+      "subFamily": {
+        "fr": "Enveloppant"
+      },
+      "targetLabel": {
+        "fr": "ORIENTAL Enveloppant"
+      },
+      "expectedPens": null,
+      "bookletPages": [
+        22,
+        23
+      ],
+      "source": {
+        "file": "BACK/4CREEZ UN PARFUM/JO_FRA_MASTER_BACK.pdf",
+        "page": 19,
+        "side": "back"
+      },
+      "status": "playable",
+      "flags": [
+        "needs_booklet",
+        "answer_missing"
+      ]
+    },
+    "mystery-01": {
+      "id": "mystery-01",
+      "type": "mystery",
+      "text": {
+        "fr": null
+      },
+      "source": {
+        "file": "FACE/3MYSTERE/ (missing)",
+        "page": 1,
+        "side": "face"
+      },
+      "status": "missing",
+      "flags": [
+        "content_missing"
+      ]
+    },
+    "mystery-02": {
+      "id": "mystery-02",
+      "type": "mystery",
+      "text": {
+        "fr": null
+      },
+      "source": {
+        "file": "FACE/3MYSTERE/ (missing)",
+        "page": 2,
+        "side": "face"
+      },
+      "status": "missing",
+      "flags": [
+        "content_missing"
+      ]
+    },
+    "mystery-03": {
+      "id": "mystery-03",
+      "type": "mystery",
+      "text": {
+        "fr": null
+      },
+      "source": {
+        "file": "FACE/3MYSTERE/ (missing)",
+        "page": 3,
+        "side": "face"
+      },
+      "status": "missing",
+      "flags": [
+        "content_missing"
+      ]
+    },
+    "anosmia-01": {
+      "id": "anosmia-01",
+      "type": "anosmia",
+      "text": {
+        "fr": null
+      },
+      "source": {
+        "file": "FACE/5ANOSMIE TEMPORAIRE/ (missing)",
+        "page": 1,
+        "side": "face"
+      },
+      "status": "missing",
+      "flags": [
+        "content_missing"
+      ]
+    },
+    "anosmia-02": {
+      "id": "anosmia-02",
+      "type": "anosmia",
+      "text": {
+        "fr": null
+      },
+      "source": {
+        "file": "FACE/5ANOSMIE TEMPORAIRE/ (missing)",
+        "page": 2,
+        "side": "face"
+      },
+      "status": "missing",
+      "flags": [
+        "content_missing"
+      ]
+    },
+    "anosmia-03": {
+      "id": "anosmia-03",
+      "type": "anosmia",
+      "text": {
+        "fr": null
+      },
+      "source": {
+        "file": "FACE/5ANOSMIE TEMPORAIRE/ (missing)",
+        "page": 3,
+        "side": "face"
+      },
+      "status": "missing",
+      "flags": [
+        "content_missing"
+      ]
+    },
+    "anosmia-04": {
+      "id": "anosmia-04",
+      "type": "anosmia",
+      "text": {
+        "fr": null
+      },
+      "source": {
+        "file": "FACE/5ANOSMIE TEMPORAIRE/ (missing)",
+        "page": 4,
+        "side": "face"
+      },
+      "status": "missing",
+      "flags": [
+        "content_missing"
+      ]
+    }
+  }
+}

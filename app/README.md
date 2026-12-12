@@ -1,0 +1,104 @@
+# Master Parfum · pass and play web app (v0.1.0)
+
+One phone, several players or teams, passed around the table. Plain HTML, CSS and JavaScript: no framework, no build step, no server code.
+
+## Try it
+
+- **Quickest:** open `dist/master-parfum.html` in any browser (phone or computer). It is a single file with everything inside and works offline.
+- **From the folder:** serve the whole project folder over http (the app reads `../question-bank/`), for example `python3 -m http.server` at the project root, then open `http://localhost:8000/app/`. Opening `index.html` directly from disk will not work, because browsers block reading JSON files from `file://`.
+- Add `?lang=fr`, `?lang=en` or `?lang=es` to the URL to force a language. Otherwise the app uses the language saved on the phone, then the browser's language.
+
+## What a game looks like
+
+1. **Setup:** names of players or teams (1 to 12), a game mode, and a "I have the Deluxe box" switch.
+2. **Hand-off:** "Pass the phone to Ana". Nothing from the previous turn is visible until Ana taps "I'm Ana, let's go".
+3. **Board:** the 4 quiz categories (plus "À vos nez !" and "Create a perfume" with the Deluxe box), each with the player's gauge.
+4. **Level:** Amateur +1, Connoisseur +2, Expert +3 (the prototype's moods: "Même pas peur !", "Je gère !", "Chiche ?").
+5. **Card** with a timer, then the **answer** with the "Did you know?" fact.
+6. **End:** ranking, winner, play again with the same players.
+
+The game is saved on the phone after every step, so closing the browser or a phone call does not lose it ("Resume game" on the home screen).
+
+## Folder layout
+
+```
+app/
+  index.html               page shell, loads the scripts in order
+  app.config.json          the one place that lists every file and option (see below)
+  css/app.css              all styling
+  js/util.js               escaping and click binding
+  js/engine.js             game rules as a pure reducer: (state, action) → state. No DOM.
+  js/cardtypes.js          how each card type is displayed and checked
+  js/content.js            loads the bank, merges translations, picks the text language
+  js/ui.js                 screens, timer, saving
+  i18n/<lang>.json         interface strings (buttons, titles) per language
+  content/translations/<lang>.json   card text per language, layered over the question bank
+  rules/<mode>.json        one file per game mode
+  assets/                  logos and background from the prototype
+  tools/build_standalone.py  builds dist/master-parfum.html
+  dist/master-parfum.html  single-file build
+```
+
+Card content is **not** copied into the app. It comes from `../question-bank/question-bank.json` (see its README for the schema). Only cards with `status: "playable"` are dealt.
+
+## How to add things
+
+All of these are data changes. No JavaScript changes. After any of them, run `python3 app/tools/build_standalone.py` to refresh the single-file version.
+
+### A new language (for example German)
+
+1. Copy `i18n/en.json` to `i18n/de.json` and translate the values (keep the keys).
+2. Copy `content/translations/en.json` to `content/translations/de.json` and translate the values. Partial files are fine: anything missing falls back to English, then French, and shows a small "EN"/"FR" badge. The setup screen tells players how many cards are translated and lets them play only those.
+3. In `app.config.json`, add `{ "code": "de", "label": "Deutsch", "ui": "i18n/de.json" }` to `languages` and `"de": "content/translations/de.json"` to `content.translations`.
+4. Add a `"de"` entry to `name` and `description` in each `rules/*.json`.
+
+A translation file mirrors the bank but holds plain strings. Quiz choices are keyed by their id:
+
+```json
+{ "items": { "quiz-history-01-l1": {
+    "question": "…", "choices": { "a": "…", "b": "…", "c": "…" },
+    "answer": "…", "explanation": "…" } } }
+```
+
+Translators never touch the bank, ids or answers, so a translation cannot break which answer is right. The translations can also be written straight into the bank as `"de": "…"` keys; both ways work.
+
+### New questions
+
+Add items to `question-bank/question-bank.json` following its README. They are dealt as soon as `status` is `"playable"` and they have a question, choices and `correct`. When the card fronts (FACE PDFs) arrive, the 81 `answer_only` questions switch on by themselves.
+
+### A new game mode
+
+Copy a file in `rules/`, give it a new `id`, and list it in `app.config.json → rules`. The fields:
+
+| Field | Values |
+|---|---|
+| `players.min` / `max` | number of players or teams |
+| `players.shuffleOrder` | random order of play |
+| `turn.category` | `"choose"` or `"random"` |
+| `turn.level` | `"choose"` or `"random"` |
+| `turn.extraTurnOnCorrect`, `maxExtraTurns` | play again after a right answer, up to N times in a row |
+| `timer` | `null` (no timer), a number of seconds, or per level / card type: `{ "l1": 30, "smell_challenge": 60, "default": 45 }` |
+| `scoring.pointsByLevel` | `"fromContent"` (bank: 1/2/3) or `{ "l1": 1, "l2": 3, "l3": 5 }` |
+| `scoring.cardTypePoints` | points for Deluxe cards |
+| `scoring.wrong`, `scoring.timeout` | points for a wrong answer or a timeout (can be negative; scores never go below 0) |
+| `scoring.capPerTile` | maximum points per gauge; a full gauge is closed for that player |
+| `deck.whenEmpty` | `"reshuffle"` to deal cards again once all have been played |
+| `end` | `{ "type": "rounds", "rounds": 5 }`, `{ "type": "allCategoriesReach", "target": 10 }`, `{ "type": "totalReaches", "target": 30 }` or `{ "type": "none" }` |
+| `showScores` | `false` hides all scores (Discovery mode) |
+
+Modes shipped: **Classic** (choose, 30 s, 5 rounds), **Sprint** (random level, 15 s, 3 rounds), **Master Parfum** (trivia style: replay on a right answer, first to fill 4 gauges of 10 wins), **Discovery** (no timer, no score, end when you like).
+
+### A new card type
+
+Register it in a new script with `MP.cardTypes.register({ id, isPlayable, isTranslated, render, renderResult })` (see `js/cardtypes.js`), load the script in `index.html`, and add the type to `app.config.json → decks`. The engine does not change. The mystery and temporary anosmia cards will go here once their card faces arrive.
+
+## Current content limits
+
+- **12 quiz questions are playable** (one per category and level). With so few, questions repeat within a game: the app deals unplayed cards first and reshuffles when a category runs out. This fixes itself when the card fronts are added to the bank.
+- The English and Spanish card translations in `content/translations/` are **machine drafts** and need a native speaker's review before release. The UI strings in `i18n/` too.
+- Deluxe: 15 of the 21 smell challenges are checked by the app (pick the right pen). The other 6, and Create a perfume, are judged by the table, because their answers are in the booklet. Some cards still say "see booklet p.xx".
+- The lavender photo for `quiz-palette-01-l1` was taken from the prototype and saved as `question-bank/media/quiz-palette-01-l1.png`.
+
+## Later
+
+The engine state is plain JSON and every move is an action, so a "one phone per player" mode can be added by syncing actions between phones through a small server, without rewriting the rules.

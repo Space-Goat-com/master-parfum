@@ -1,0 +1,8 @@
+# Print source files stay out of the repository.
+AA_MASTER*/
+uploads/
+*.pdf
+Master_Parfums_Prototype.html
+app/dist/
+__pycache__/
+.DS_Store

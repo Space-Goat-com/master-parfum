@@ -1,0 +1,386 @@
+{
+  "_meta": {
+    "language": "es",
+    "status": "draft",
+    "translatedBy": "Machine translation (Claude), December 2026. Needs review by a native speaker before release.",
+    "baseBankVersion": "1.0.0"
+  },
+  "levels": {
+    "l1": {
+      "name": "Aficionado"
+    },
+    "l2": {
+      "name": "Conocedor"
+    },
+    "l3": {
+      "name": "Experto"
+    }
+  },
+  "categories": {
+    "history": {
+      "name": "Historia, literatura, mitología, arte"
+    },
+    "palette": {
+      "name": "La paleta olfativa"
+    },
+    "backstage": {
+      "name": "Entre bastidores del perfume"
+    },
+    "brands": {
+      "name": "Marcas, perfumes, trucos"
+    }
+  },
+  "facets": {
+    "citrus": {
+      "name": "Cítrica"
+    },
+    "green": {
+      "name": "Verde"
+    },
+    "aquatic": {
+      "name": "Acuática"
+    },
+    "aromatic": {
+      "name": "Aromática"
+    },
+    "spicy": {
+      "name": "Especiada"
+    },
+    "floral": {
+      "name": "Floral"
+    },
+    "fruity": {
+      "name": "Afrutada"
+    },
+    "woody": {
+      "name": "Amaderada"
+    },
+    "mystic": {
+      "name": "Mística"
+    },
+    "amber": {
+      "name": "Ámbar"
+    },
+    "gourmand": {
+      "name": "Gourmand"
+    },
+    "powdery": {
+      "name": "Empolvada"
+    }
+  },
+  "perfumeFamilies": {
+    "fresh": {
+      "name": "Fresco"
+    },
+    "floral": {
+      "name": "Floral"
+    },
+    "woody": {
+      "name": "Amaderado"
+    },
+    "gourmand": {
+      "name": "Gourmand"
+    },
+    "oriental": {
+      "name": "Oriental"
+    }
+  },
+  "cardTypes": {
+    "quiz": {
+      "name": "Quiz",
+      "description": "Pregunta de opción múltiple, verdadero/falso o abierta, por categoría y nivel."
+    },
+    "smell_challenge": {
+      "name": "À vos nez ! Reto olfativo"
+    },
+    "create_perfume": {
+      "name": "Crea un perfume",
+      "instructions": "Con ayuda de la tabla de las p.22–23 del folleto, CREA UN PERFUME de la siguiente familia olfativa: {family}.\n\nElige 3 rotuladores perfumados (facetas), uno para la nota de salida, otro para la nota de corazón (nota dominante) y otro para la nota de fondo de tu perfume. En una tira de papel secante, traza 4 líneas perfumadas siguiendo los puntos. Como es la nota dominante, el rotulador de la nota de corazón debe usarse dos veces (líneas 2 y 3).\n\nLÍNEA 1: NOTA DE SALIDA\nLÍNEA 2: NOTA DE CORAZÓN\nLÍNEA 3: NOTA DE CORAZÓN\nLÍNEA 4: NOTA DE FONDO\n\nATENCIÓN: ¡no escribas en la misma línea con 2 rotuladores distintos! Agita la tira para oler el perfume que has creado.",
+      "answer": "Ver la tabla CREA UN PERFUME del folleto. A veces hay varias respuestas posibles."
+    },
+    "mystery": {
+      "name": "Carta misterio"
+    },
+    "anosmia": {
+      "name": "Anosmia temporal"
+    }
+  },
+  "items": {
+    "quiz-history-01-l1": {
+      "question": "¿Qué toro bucólico de Disney prefiere el perfume de las flores a las corridas de toros?",
+      "choices": {
+        "a": "Coco",
+        "b": "Ferdinando",
+        "c": "Babe"
+      },
+      "answer": "Ferdinando."
+    },
+    "quiz-history-01-l2": {
+      "question": "¿En qué región del mundo se inventó la destilación al agua con alambique, hacia el 3500 a. C.?",
+      "choices": {
+        "a": "Asia",
+        "b": "Europa",
+        "c": "Oriente Próximo"
+      },
+      "answer": "En Oriente Próximo (Mesopotamia)."
+    },
+    "quiz-history-01-l3": {
+      "question": "En el siglo XIV, ¿qué ciudad del sur de Francia se especializa en la producción de esencias perfumadas medicinales?",
+      "choices": {
+        "a": "Grasse",
+        "b": "Montpellier",
+        "c": "Marsella"
+      },
+      "answer": "Montpellier.",
+      "explanation": "Su facultad de farmacia era famosa por crear esencias y ungüentos con virtudes medicinales."
+    },
+    "quiz-palette-01-l1": {
+      "question": "Esto es un campo de:",
+      "choices": {
+        "a": "Lavanda",
+        "b": "Jazmín",
+        "c": "Narcisos"
+      },
+      "answer": "Lavanda.",
+      "explanation": "La lavanda es una pequeña flor de notas aromáticas, con connotaciones de limpieza."
+    },
+    "quiz-palette-01-l2": {
+      "question": "¿Qué materia prima no forma parte de la faceta aromática?",
+      "choices": {
+        "a": "Lavanda",
+        "b": "Azafrán",
+        "c": "Tomillo"
+      },
+      "answer": "Azafrán.",
+      "explanation": "Aunque es una especia, en perfumería el azafrán se usa sobre todo para aportar notas de cuero."
+    },
+    "quiz-palette-02-l3": {
+      "question": "¿Qué nota de síntesis hace posible la nota de caramelo en perfumería?",
+      "choices": {
+        "a": "Indol",
+        "b": "Etil maltol",
+        "c": "Cumarina"
+      },
+      "answer": "El etil maltol.",
+      "explanation": "Esta nota está en el origen de los perfumes gourmand que aparecieron en los años 90."
+    },
+    "quiz-backstage-01-l1": {
+      "question": "¿Cómo se llama la hipersensibilidad a los olores?",
+      "choices": {
+        "a": "Hiperosmia",
+        "b": "Megaolfato",
+        "c": "Superosmia"
+      },
+      "answer": "Hiperosmia.",
+      "explanation": "Mayor sensibilidad a los olores tras cambios hormonales (embarazo) o un choque emocional. La hiperosmia puede generar ansiedad."
+    },
+    "quiz-backstage-01-l2": {
+      "question": "¿A qué faceta pertenecen el gálbano, la hoja de violeta y el brote de grosella negra?",
+      "choices": {
+        "a": "Hesperidada",
+        "b": "Verde",
+        "c": "Balsámica"
+      },
+      "answer": "La faceta verde."
+    },
+    "quiz-backstage-01-l3": {
+      "question": "¿Qué se obtiene con una extracción con CO₂?",
+      "choices": {
+        "a": "Una esencia",
+        "b": "Un absoluto",
+        "c": "Un extracto"
+      },
+      "answer": "Un extracto.",
+      "explanation": "Bajo presión (70 bar) y a 30 °C, el CO₂ se vuelve denso como un líquido pero fluido como un gas. Este proceso da extractos de una calidad y pureza excepcionales. Después se recicla el CO₂."
+    },
+    "quiz-brands-proto-l1": {
+      "question": "Hay perfumes para rubios y perfumes para morenos y pelirrojos.",
+      "choices": {
+        "true": "Verdadero",
+        "false": "Falso"
+      },
+      "answer": "Falso.",
+      "explanation": "El perfume depende más de los gustos y de la personalidad."
+    },
+    "quiz-brands-proto-l2": {
+      "question": "¿Qué perfume masculino de Christian Dior, lanzado en 1988, celebra al hombre libre?",
+      "choices": {
+        "a": "37,2°",
+        "b": "Terre",
+        "c": "Fahrenheit"
+      },
+      "answer": "Fahrenheit.",
+      "explanation": "Fahrenheit: una nota de violeta sobre un fondo de madera y cuero."
+    },
+    "quiz-brands-proto-l3": {
+      "question": "¿Qué perfume evoca el frasco en forma de busto de Classique de Jean-Paul Gaultier?",
+      "choices": {
+        "a": "Shocking de Elsa Schiaparelli",
+        "b": "Poison de Christian Dior",
+        "c": "Femme de Rochas"
+      },
+      "answer": "Shocking de Elsa Schiaparelli.",
+      "explanation": "Shocking de Elsa Schiaparelli (1937)."
+    },
+    "smell-01": {
+      "prompt": "Huele los rotuladores perfumados 7 y 11. ¿Cuál de estas dos facetas olfativas contiene fresa?",
+      "answer": "7 (ver folleto, p.30, para saber más sobre esta faceta)."
+    },
+    "smell-02": {
+      "prompt": "Elige un rotulador perfumado al azar y, con ayuda de la tabla RETOS (p.18–19 del folleto), descubre su faceta olfativa.",
+      "answer": "Ver la tabla SOLUCIONES (p.20–21 del folleto) y leer la página de esa faceta para saber más."
+    },
+    "smell-03": {
+      "prompt": "Huele los rotuladores 2, 8 y 9. ¿Cuál de estas 3 facetas es la más amaderada?",
+      "answer": "8 (ver folleto, p.31, para saber más sobre esta faceta)."
+    },
+    "smell-04": {
+      "prompt": "Huele los rotuladores 1 y 12. ¿Cuál de estas 2 facetas es la más empolvada?",
+      "answer": "12 (ver folleto, p.35, para saber más sobre esta faceta)."
+    },
+    "smell-05": {
+      "prompt": "Elige un rotulador perfumado al azar y, con ayuda de la tabla RETOS (p.18–19 del folleto), descubre su faceta olfativa.",
+      "answer": "Ver la tabla SOLUCIONES (p.20–21 del folleto) y leer la página de esa faceta para saber más."
+    },
+    "smell-06": {
+      "prompt": "Huele el rotulador 3 y, con ayuda de la tabla RETOS (p.18–19 del folleto), descubre su faceta olfativa.",
+      "answer": "Ver la tabla SOLUCIONES (p.20–21 del folleto) y leer la página de esa faceta para saber más."
+    },
+    "smell-07": {
+      "prompt": "Coge el rotulador 11 y, sin ayuda de las tablas, nombra una nota dominante (ingrediente) de esta faceta.",
+      "answer": "Caramelo, azúcar quemado, algodón de azúcar, pastel…"
+    },
+    "smell-08": {
+      "prompt": "Huele el rotulador 9 y, con ayuda de la tabla RETOS (p.18–19 del folleto), descubre su faceta olfativa.",
+      "answer": "Ver la tabla SOLUCIONES (p.20–21 del folleto)."
+    },
+    "smell-09": {
+      "prompt": "Huele el rotulador 6 y, sin ayuda de las tablas, nombra una nota dominante de esta faceta.",
+      "answer": "Rosa, peonía, ramo romántico, rosaleda… (ver folleto, p.29, para saber más sobre esta faceta)."
+    },
+    "smell-10": {
+      "prompt": "Huele los rotuladores 10 y 7. ¿Cuál se acerca más a las notas ámbar típicas de Oriente Medio?",
+      "answer": "10 (ver folleto, p.33, para saber más sobre esta faceta)."
+    },
+    "smell-11": {
+      "prompt": "Huele los rotuladores 4 y 8. ¿Cuál se acerca más a los aromas de un huerto medieval de plantas medicinales?",
+      "answer": "4 (ver folleto, p.27, para saber más sobre esta faceta)."
+    },
+    "smell-12": {
+      "prompt": "Huele los rotuladores 8 y 3. ¿Cuál te recuerda el olor seco y amaderado del vetiver?",
+      "answer": "8 (ver folleto, p.31, para saber más sobre esta faceta)."
+    },
+    "smell-13": {
+      "prompt": "Para crear un oriental hesperidado (cítrico), ¿qué 2 de estas 3 facetas habría que combinar: 10, 6, 1?",
+      "answer": "10 y 1 (ver folleto, p.24 y 33, para saber más sobre estas 2 facetas)."
+    },
+    "smell-14": {
+      "prompt": "¿En qué faceta hay un acorde de incienso y mirra: 9, 3 o 6?",
+      "answer": "9 (ver folleto, p.32, para saber más sobre esta faceta)."
+    },
+    "smell-15": {
+      "prompt": "¿Qué faceta te recuerda más a un paseo junto al mar: 5, 3 o 12?",
+      "answer": "3 (ver folleto, p.26, para saber más sobre esta faceta)."
+    },
+    "smell-16": {
+      "prompt": "Huele los rotuladores 2 y 5. ¿Cuál se acerca más a una nota de hierba cortada?",
+      "answer": "2 (ver folleto, p.25, para saber más sobre esta faceta)."
+    },
+    "smell-17": {
+      "prompt": "Para crear un acorde aromático acuático, ¿qué 2 de estas 3 facetas habría que combinar: 5, 4, 3?",
+      "answer": "4 y 3 (ver folleto, p.26 y 27, para saber más sobre estas 2 facetas)."
+    },
+    "smell-18": {
+      "prompt": "Para crear un acorde floral empolvado, ¿qué 2 de estas 3 facetas habría que combinar: 2, 6, 12?",
+      "answer": "6 y 12 (ver folleto, p.29 y 35, para saber más sobre estas 2 facetas)."
+    },
+    "smell-19": {
+      "prompt": "Huele los rotuladores 1, 7 y 11. ¿Cuál de estas facetas se encuentra en la nota de salida de un perfume?",
+      "answer": "1 (ver folleto, p.24, para saber más sobre esta faceta, y p.14 sobre la nota de salida)."
+    },
+    "smell-20": {
+      "prompt": "Huele los rotuladores 2, 6 y 11. ¿Cuál de estas facetas se encuentra en la nota de corazón de un perfume?",
+      "answer": "6 (ver folleto, p.29, para saber más sobre esta faceta, y p.14 sobre la nota de corazón)."
+    },
+    "smell-21": {
+      "prompt": "Huele los rotuladores 3, 7 y 11. ¿Cuál de estas facetas se encuentra en la nota de fondo de un perfume?",
+      "answer": "11 (ver folleto, p.34, para saber más sobre esta faceta, y p.14 sobre la nota de fondo)."
+    },
+    "create-fresh-petillant": {
+      "subFamily": "Chispeante",
+      "targetLabel": "FRESCO Chispeante"
+    },
+    "create-fresh-naturel": {
+      "subFamily": "Natural",
+      "targetLabel": "FRESCO Natural"
+    },
+    "create-fresh-sport": {
+      "subFamily": "Deportivo",
+      "targetLabel": "FRESCO Deportivo"
+    },
+    "create-fresh-propre": {
+      "subFamily": "Limpio",
+      "targetLabel": "FRESCO Limpio"
+    },
+    "create-floral-frais": {
+      "subFamily": "Fresco",
+      "targetLabel": "FLORAL Fresco"
+    },
+    "create-floral-aquatique": {
+      "subFamily": "Acuático",
+      "targetLabel": "FLORAL Acuático"
+    },
+    "create-floral-fruite": {
+      "subFamily": "Afrutado",
+      "targetLabel": "FLORAL Afrutado"
+    },
+    "create-floral-romantique": {
+      "subFamily": "Romántico",
+      "targetLabel": "FLORAL Romántico"
+    },
+    "create-floral-sensuel": {
+      "subFamily": "Sensual",
+      "targetLabel": "FLORAL Sensual"
+    },
+    "create-woody-frais": {
+      "subFamily": "Fresco",
+      "targetLabel": "AMADERADO Fresco"
+    },
+    "create-woody-sec": {
+      "subFamily": "Seco",
+      "targetLabel": "AMADERADO Seco"
+    },
+    "create-woody-enveloppant": {
+      "subFamily": "Envolvente",
+      "targetLabel": "AMADERADO Envolvente"
+    },
+    "create-gourmand-floral": {
+      "subFamily": "Floral",
+      "targetLabel": "GOURMAND Floral"
+    },
+    "create-gourmand-fruite": {
+      "subFamily": "Afrutado",
+      "targetLabel": "GOURMAND Afrutado"
+    },
+    "create-gourmand-enveloppant": {
+      "subFamily": "Envolvente",
+      "targetLabel": "GOURMAND Envolvente"
+    },
+    "create-oriental-frais": {
+      "subFamily": "Fresco",
+      "targetLabel": "ORIENTAL Fresco"
+    },
+    "create-oriental-floral": {
+      "subFamily": "Floral (floriental)",
+      "targetLabel": "ORIENTAL Floral (floriental)"
+    },
+    "create-oriental-gourmand": {
+      "subFamily": "Gourmand",
+      "targetLabel": "ORIENTAL Gourmand"
+    },
+    "create-oriental-enveloppant": {
+      "subFamily": "Envolvente",
+      "targetLabel": "ORIENTAL Envolvente"
+    }
+  }
+}

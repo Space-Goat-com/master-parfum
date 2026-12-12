@@ -1,0 +1,386 @@
+{
+  "_meta": {
+    "language": "en",
+    "status": "draft",
+    "translatedBy": "Machine translation (Claude), December 2026. Needs review by a native speaker before release.",
+    "baseBankVersion": "1.0.0"
+  },
+  "levels": {
+    "l1": {
+      "name": "Amateur"
+    },
+    "l2": {
+      "name": "Connoisseur"
+    },
+    "l3": {
+      "name": "Expert"
+    }
+  },
+  "categories": {
+    "history": {
+      "name": "History, literature, mythology, art"
+    },
+    "palette": {
+      "name": "The olfactory palette"
+    },
+    "backstage": {
+      "name": "Behind the scenes of perfume"
+    },
+    "brands": {
+      "name": "Brands, perfumes, tips"
+    }
+  },
+  "facets": {
+    "citrus": {
+      "name": "Citrus"
+    },
+    "green": {
+      "name": "Green"
+    },
+    "aquatic": {
+      "name": "Aquatic"
+    },
+    "aromatic": {
+      "name": "Aromatic"
+    },
+    "spicy": {
+      "name": "Spicy"
+    },
+    "floral": {
+      "name": "Floral"
+    },
+    "fruity": {
+      "name": "Fruity"
+    },
+    "woody": {
+      "name": "Woody"
+    },
+    "mystic": {
+      "name": "Mystic"
+    },
+    "amber": {
+      "name": "Amber"
+    },
+    "gourmand": {
+      "name": "Gourmand"
+    },
+    "powdery": {
+      "name": "Powdery"
+    }
+  },
+  "perfumeFamilies": {
+    "fresh": {
+      "name": "Fresh"
+    },
+    "floral": {
+      "name": "Floral"
+    },
+    "woody": {
+      "name": "Woody"
+    },
+    "gourmand": {
+      "name": "Gourmand"
+    },
+    "oriental": {
+      "name": "Oriental"
+    }
+  },
+  "cardTypes": {
+    "quiz": {
+      "name": "Quiz",
+      "description": "Multiple choice, true/false or open question, by category and level."
+    },
+    "smell_challenge": {
+      "name": "À vos nez ! Smell challenge"
+    },
+    "create_perfume": {
+      "name": "Create a perfume",
+      "instructions": "Use the table on p.22–23 of the booklet to CREATE A PERFUME of the following olfactory family: {family}.\n\nChoose 3 scented pens (facets), one each for the top note, the heart note (dominant note) and the base note of your perfume. On a blotter, draw 4 scented lines along the dotted lines. As it is the dominant note, the heart-note pen should be used twice (lines 2 and 3).\n\nLINE 1: TOP NOTE\nLINE 2: HEART NOTE\nLINE 3: HEART NOTE\nLINE 4: BASE NOTE\n\nCAREFUL: never draw on the same line with 2 different pens! Wave the blotter to smell the perfume you created.",
+      "answer": "See the CREATE A PERFUME table in the booklet. Several answers are sometimes possible."
+    },
+    "mystery": {
+      "name": "Mystery card"
+    },
+    "anosmia": {
+      "name": "Temporary anosmia"
+    }
+  },
+  "items": {
+    "quiz-history-01-l1": {
+      "question": "Which pastoral Disney bull prefers the scent of flowers to bullfighting?",
+      "choices": {
+        "a": "Coco",
+        "b": "Ferdinand",
+        "c": "Babe"
+      },
+      "answer": "Ferdinand."
+    },
+    "quiz-history-01-l2": {
+      "question": "In which region of the world was water distillation with an alembic invented, around 3500 BC?",
+      "choices": {
+        "a": "Asia",
+        "b": "Europe",
+        "c": "Near East"
+      },
+      "answer": "In the Near East (Mesopotamia)."
+    },
+    "quiz-history-01-l3": {
+      "question": "In the 14th century, which town in the south of France specialised in producing scented medicinal essences?",
+      "choices": {
+        "a": "Grasse",
+        "b": "Montpellier",
+        "c": "Marseille"
+      },
+      "answer": "Montpellier.",
+      "explanation": "Its faculty of pharmacy was renowned for creating essences and ointments with medicinal virtues."
+    },
+    "quiz-palette-01-l1": {
+      "question": "This is a field of:",
+      "choices": {
+        "a": "Lavender",
+        "b": "Jasmine",
+        "c": "Daffodils"
+      },
+      "answer": "Lavender.",
+      "explanation": "Lavender is a small flower with aromatic notes and connotations of cleanliness."
+    },
+    "quiz-palette-01-l2": {
+      "question": "Which raw material is not part of the aromatic facet?",
+      "choices": {
+        "a": "Lavender",
+        "b": "Saffron",
+        "c": "Thyme"
+      },
+      "answer": "Saffron.",
+      "explanation": "Although it is a spice, saffron is mostly used in perfumery to bring leathery notes."
+    },
+    "quiz-palette-02-l3": {
+      "question": "Which synthetic note makes the caramel note possible in perfumery?",
+      "choices": {
+        "a": "Indole",
+        "b": "Ethyl maltol",
+        "c": "Coumarin"
+      },
+      "answer": "Ethyl maltol.",
+      "explanation": "This note is behind the gourmand perfumes that appeared in the 1990s."
+    },
+    "quiz-backstage-01-l1": {
+      "question": "What do we call hypersensitivity to smells?",
+      "choices": {
+        "a": "Hyperosmia",
+        "b": "Mega-smell",
+        "c": "Superosmia"
+      },
+      "answer": "Hyperosmia.",
+      "explanation": "Heightened sensitivity to smells after hormonal upheaval (pregnancy) or an emotional shock. Hyperosmia can cause anxiety."
+    },
+    "quiz-backstage-01-l2": {
+      "question": "Which facet do galbanum, violet leaf and blackcurrant bud belong to?",
+      "choices": {
+        "a": "Hesperidic",
+        "b": "Green",
+        "c": "Balsamic"
+      },
+      "answer": "The green facet."
+    },
+    "quiz-backstage-01-l3": {
+      "question": "What do you get from CO₂ extraction?",
+      "choices": {
+        "a": "An essence",
+        "b": "An absolute",
+        "c": "An extract"
+      },
+      "answer": "An extract.",
+      "explanation": "Under pressure (70 bar) and at 30 °C, CO₂ becomes as dense as a liquid but as fluid as a gas. This process gives extracts of exceptional quality and purity. After use, the CO₂ is recycled."
+    },
+    "quiz-brands-proto-l1": {
+      "question": "There are perfumes for blondes and perfumes for brunettes and redheads.",
+      "choices": {
+        "true": "True",
+        "false": "False"
+      },
+      "answer": "False.",
+      "explanation": "Perfume is more about taste and personality."
+    },
+    "quiz-brands-proto-l2": {
+      "question": "Which men's fragrance launched by Christian Dior in 1988 celebrates the free man?",
+      "choices": {
+        "a": "37.2°",
+        "b": "Terre",
+        "c": "Fahrenheit"
+      },
+      "answer": "Fahrenheit.",
+      "explanation": "Fahrenheit: a violet note over a base of wood and leather."
+    },
+    "quiz-brands-proto-l3": {
+      "question": "Which perfume does the bust-shaped bottle of Jean-Paul Gaultier's Classique recall?",
+      "choices": {
+        "a": "Shocking by Elsa Schiaparelli",
+        "b": "Poison by Christian Dior",
+        "c": "Femme by Rochas"
+      },
+      "answer": "Shocking by Elsa Schiaparelli.",
+      "explanation": "Shocking by Elsa Schiaparelli (1937)."
+    },
+    "smell-01": {
+      "prompt": "Smell scented pens 7 and 11. Which of these two olfactory facets contains strawberry?",
+      "answer": "7 (see booklet p.30 to learn more about this facet)."
+    },
+    "smell-02": {
+      "prompt": "Pick a scented pen at random and, using the CHALLENGES table (booklet p.18–19), find its olfactory facet.",
+      "answer": "See the SOLUTIONS table (booklet p.20–21), then read the page about this facet to learn more."
+    },
+    "smell-03": {
+      "prompt": "Smell pens 2, 8 and 9. Which of these 3 facets is the woodiest?",
+      "answer": "8 (see booklet p.31 to learn more about this facet)."
+    },
+    "smell-04": {
+      "prompt": "Smell pens 1 and 12. Which of these 2 facets is the most powdery?",
+      "answer": "12 (see booklet p.35 to learn more about this facet)."
+    },
+    "smell-05": {
+      "prompt": "Pick a scented pen at random and, using the CHALLENGES table (booklet p.18–19), find its olfactory facet.",
+      "answer": "See the SOLUTIONS table (booklet p.20–21), then read the page about this facet to learn more."
+    },
+    "smell-06": {
+      "prompt": "Smell pen 3 and, using the CHALLENGES table (booklet p.18–19), find its olfactory facet.",
+      "answer": "See the SOLUTIONS table (booklet p.20–21), then read the page about this facet to learn more."
+    },
+    "smell-07": {
+      "prompt": "Take pen 11 and, without using the tables, name a dominant note (ingredient) of this facet.",
+      "answer": "Caramel, burnt sugar, candyfloss, cake…"
+    },
+    "smell-08": {
+      "prompt": "Smell pen 9 and, using the CHALLENGES table (booklet p.18–19), find its olfactory facet.",
+      "answer": "See the SOLUTIONS table (booklet p.20–21)."
+    },
+    "smell-09": {
+      "prompt": "Smell pen 6 and, without using the tables, name a dominant note of this facet.",
+      "answer": "Rose, peony, romantic bouquet, rose garden… (see booklet p.29 to learn more about this facet)."
+    },
+    "smell-10": {
+      "prompt": "Smell pens 10 and 7. Which one is closest to the typical amber notes of the Middle East?",
+      "answer": "10 (see booklet p.33 to learn more about this facet)."
+    },
+    "smell-11": {
+      "prompt": "Smell pens 4 and 8. Which one is closest to the scents of a medieval herb garden?",
+      "answer": "4 (see booklet p.27 to learn more about this facet)."
+    },
+    "smell-12": {
+      "prompt": "Smell pens 8 and 3. Which one reminds you of the dry, woody smell of vetiver?",
+      "answer": "8 (see booklet p.31 to learn more about this facet)."
+    },
+    "smell-13": {
+      "prompt": "To create a hesperidic (citrus) oriental, which 2 of these 3 facets should be combined: 10, 6, 1?",
+      "answer": "10 and 1 (see booklet p.24 and 33 to learn more about these 2 facets)."
+    },
+    "smell-14": {
+      "prompt": "Which facet holds an accord of incense and myrrh: 9, 3 or 6?",
+      "answer": "9 (see booklet p.32 to learn more about this facet)."
+    },
+    "smell-15": {
+      "prompt": "Which facet most reminds you of a walk by the sea: 5, 3 or 12?",
+      "answer": "3 (see booklet p.26 to learn more about this facet)."
+    },
+    "smell-16": {
+      "prompt": "Smell pens 2 and 5. Which one is closest to a cut-grass note?",
+      "answer": "2 (see booklet p.25 to learn more about this facet)."
+    },
+    "smell-17": {
+      "prompt": "To create an aromatic aquatic accord, which 2 of these 3 facets should be combined: 5, 4, 3?",
+      "answer": "4 and 3 (see booklet p.26 and 27 to learn more about these 2 facets)."
+    },
+    "smell-18": {
+      "prompt": "To create a powdery floral accord, which 2 of these 3 facets should be combined: 2, 6, 12?",
+      "answer": "6 and 12 (see booklet p.29 and 35 to learn more about these 2 facets)."
+    },
+    "smell-19": {
+      "prompt": "Smell pens 1, 7 and 11. Which of these facets is found as a top note in a perfume?",
+      "answer": "1 (see booklet p.24 to learn more about this facet, and p.14 about top notes)."
+    },
+    "smell-20": {
+      "prompt": "Smell pens 2, 6 and 11. Which of these facets is found as a heart note in a perfume?",
+      "answer": "6 (see booklet p.29 to learn more about this facet, and p.14 about heart notes)."
+    },
+    "smell-21": {
+      "prompt": "Smell pens 3, 7 and 11. Which of these facets is found as a base note in a perfume?",
+      "answer": "11 (see booklet p.34 to learn more about this facet, and p.14 about base notes)."
+    },
+    "create-fresh-petillant": {
+      "subFamily": "Sparkling",
+      "targetLabel": "FRESH Sparkling"
+    },
+    "create-fresh-naturel": {
+      "subFamily": "Natural",
+      "targetLabel": "FRESH Natural"
+    },
+    "create-fresh-sport": {
+      "subFamily": "Sport",
+      "targetLabel": "FRESH Sport"
+    },
+    "create-fresh-propre": {
+      "subFamily": "Clean",
+      "targetLabel": "FRESH Clean"
+    },
+    "create-floral-frais": {
+      "subFamily": "Fresh",
+      "targetLabel": "FLORAL Fresh"
+    },
+    "create-floral-aquatique": {
+      "subFamily": "Aquatic",
+      "targetLabel": "FLORAL Aquatic"
+    },
+    "create-floral-fruite": {
+      "subFamily": "Fruity",
+      "targetLabel": "FLORAL Fruity"
+    },
+    "create-floral-romantique": {
+      "subFamily": "Romantic",
+      "targetLabel": "FLORAL Romantic"
+    },
+    "create-floral-sensuel": {
+      "subFamily": "Sensual",
+      "targetLabel": "FLORAL Sensual"
+    },
+    "create-woody-frais": {
+      "subFamily": "Fresh",
+      "targetLabel": "WOODY Fresh"
+    },
+    "create-woody-sec": {
+      "subFamily": "Dry",
+      "targetLabel": "WOODY Dry"
+    },
+    "create-woody-enveloppant": {
+      "subFamily": "Enveloping",
+      "targetLabel": "WOODY Enveloping"
+    },
+    "create-gourmand-floral": {
+      "subFamily": "Floral",
+      "targetLabel": "GOURMAND Floral"
+    },
+    "create-gourmand-fruite": {
+      "subFamily": "Fruity",
+      "targetLabel": "GOURMAND Fruity"
+    },
+    "create-gourmand-enveloppant": {
+      "subFamily": "Enveloping",
+      "targetLabel": "GOURMAND Enveloping"
+    },
+    "create-oriental-frais": {
+      "subFamily": "Fresh",
+      "targetLabel": "ORIENTAL Fresh"
+    },
+    "create-oriental-floral": {
+      "subFamily": "Floral (floriental)",
+      "targetLabel": "ORIENTAL Floral (floriental)"
+    },
+    "create-oriental-gourmand": {
+      "subFamily": "Gourmand",
+      "targetLabel": "ORIENTAL Gourmand"
+    },
+    "create-oriental-enveloppant": {
+      "subFamily": "Enveloping",
+      "targetLabel": "ORIENTAL Enveloping"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "master",
+  "order": 3,
+  "name": {
+    "fr": "Master Parfum",
+    "en": "Master Parfum",
+    "es": "Master Parfum"
+  },
+  "description": {
+    "fr": "Comme au Trivial : une bonne réponse fait rejouer. Le premier à remplir ses 4 jauges (10 points chacune) devient Master Parfum.",
+    "en": "Trivia style: a right answer earns another turn. The first to fill all 4 gauges (10 points each) becomes Master Parfum.",
+    "es": "Como en el Trivial: acertar da otro turno. El primero en llenar sus 4 barras (10 puntos cada una) se convierte en Master Parfum."
+  },
+  "players": {
+    "min": 1,
+    "max": 12,
+    "shuffleOrder": true
+  },
+  "turn": {
+    "category": "choose",
+    "level": "choose",
+    "extraTurnOnCorrect": true,
+    "maxExtraTurns": 2
+  },
+  "timer": {
+    "default": 30,
+    "smell_challenge": 60,
+    "create_perfume": 180
+  },
+  "scoring": {
+    "pointsByLevel": "fromContent",
+    "cardTypePoints": {
+      "smell_challenge": 2,
+      "create_perfume": 3
+    },
+    "wrong": 0,
+    "timeout": 0,
+    "capPerTile": 10
+  },
+  "deck": {
+    "whenEmpty": "reshuffle"
+  },
+  "end": {
+    "type": "allCategoriesReach",
+    "target": 10
+  },
+  "showScores": true
+}

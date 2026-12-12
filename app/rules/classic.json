@@ -1,0 +1,51 @@
+{
+  "id": "classic",
+  "order": 1,
+  "name": {
+    "fr": "Classique",
+    "en": "Classic",
+    "es": "Clásico"
+  },
+  "description": {
+    "fr": "Chacun choisit sa catégorie et son niveau. 5 tours, le plus haut score gagne.",
+    "en": "Everyone picks a category and a level. 5 rounds, highest score wins.",
+    "es": "Cada uno elige categoría y nivel. 5 rondas, gana la puntuación más alta."
+  },
+  "players": {
+    "min": 1,
+    "max": 12,
+    "shuffleOrder": true
+  },
+  "turn": {
+    "category": "choose",
+    "level": "choose",
+    "extraTurnOnCorrect": false,
+    "maxExtraTurns": 0
+  },
+  "timer": {
+    "l1": 30,
+    "l2": 30,
+    "l3": 30,
+    "smell_challenge": 60,
+    "create_perfume": 180,
+    "default": 45
+  },
+  "scoring": {
+    "pointsByLevel": "fromContent",
+    "cardTypePoints": {
+      "smell_challenge": 2,
+      "create_perfume": 3
+    },
+    "wrong": 0,
+    "timeout": 0,
+    "capPerTile": null
+  },
+  "deck": {
+    "whenEmpty": "reshuffle"
+  },
+  "end": {
+    "type": "rounds",
+    "rounds": 5
+  },
+  "showScores": true
+}

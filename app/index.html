@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#292525">
+  <title>Master Parfum</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="app" class="app"><p class="booting">…</p></div>
+  <!-- Load order matters: util → engine → card types → content → ui. -->
+  <script src="js/util.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/cardtypes.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/ui.js"></script>
+  <script>MP.app.start('app.config.json');</script>
+</body>
+</html>
