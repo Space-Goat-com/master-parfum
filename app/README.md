@@ -1,4 +1,4 @@
-# Master Parfum · pass and play web app (v0.1.0)
+# Master Parfum · pass and play web app (v0.2.0)
 
 One phone, several players or teams, passed around the table. Plain HTML, CSS and JavaScript: no framework, no build step, no server code.
 
@@ -6,7 +6,7 @@ One phone, several players or teams, passed around the table. Plain HTML, CSS an
 
 - **Quickest:** open `dist/master-parfum.html` in any browser (phone or computer). It is a single file with everything inside and works offline.
 - **From the folder:** serve the whole project folder over http (the app reads `../question-bank/`), for example `python3 -m http.server` at the project root, then open `http://localhost:8000/app/`. Opening `index.html` directly from disk will not work, because browsers block reading JSON files from `file://`.
-- Add `?lang=fr`, `?lang=en` or `?lang=es` to the URL to force a language. Otherwise the app uses the language saved on the phone, then the browser's language.
+- Languages: French, English, Spanish, Italian, German. Add `?lang=it` (or `fr`, `en`, `es`, `de`) to the URL to force one. Otherwise the app uses the language saved on the phone, then the browser's language.
 
 ## What a game looks like
 
@@ -14,7 +14,7 @@ One phone, several players or teams, passed around the table. Plain HTML, CSS an
 2. **Hand-off:** "Pass the phone to Ana". Nothing from the previous turn is visible until Ana taps "I'm Ana, let's go".
 3. **Board:** the 4 quiz categories (plus "À vos nez !" and "Create a perfume" with the Deluxe box), each with the player's gauge.
 4. **Level:** Amateur +1, Connoisseur +2, Expert +3 (the prototype's moods: "Même pas peur !", "Je gère !", "Chiche ?").
-5. **Card** with a timer, then the **answer** with the "Did you know?" fact.
+5. **Card** with a timer. The player taps a choice (and can change their mind), then **Validate**. The result says right or wrong, marks the right answer and shows the “Did you know?” fact from the printed answer card. Open questions (riddles such as “Je suis…”, or “name this perfume”) are answered out loud: **Show the answer**, then the table taps Right or Wrong.
 6. **End:** ranking, winner, play again with the same players.
 
 The game is saved on the phone after every step, so closing the browser or a phone call does not lose it ("Resume game" on the home screen).
@@ -35,15 +35,16 @@ app/
   content/translations/<lang>.json   card text per language, layered over the question bank
   rules/<mode>.json        one file per game mode
   assets/                  logos and background from the prototype
-  tools/build_standalone.py  builds dist/master-parfum.html
-  dist/master-parfum.html  single-file build
+  tools/build_standalone.py  builds dist/master-parfum.html and dist/back-office.html
+  dist/master-parfum.html  single-file build of the game
+  dist/back-office.html    single-file build of the back-office (../admin/)
 ```
 
 Card content is **not** copied into the app. It comes from `../question-bank/question-bank.json` (see its README for the schema). Only cards with `status: "playable"` are dealt.
 
 ## How to add things
 
-All of these are data changes. No JavaScript changes. After any of them, run `python3 app/tools/build_standalone.py` to refresh the single-file version.
+The easiest way is the back-office (`../admin/`, see its README): it edits questions, answers and translations and exports the files below. By hand, all of these are data changes. No JavaScript changes. After any of them, run `python3 app/tools/build_standalone.py` to refresh the single-file version.
 
 ### A new language (for example German)
 
@@ -64,7 +65,7 @@ Translators never touch the bank, ids or answers, so a translation cannot break 
 
 ### New questions
 
-Add items to `question-bank/question-bank.json` following its README. They are dealt as soon as `status` is `"playable"` and they have a question, choices and `correct`. When the card fronts (FACE PDFs) arrive, the 81 `answer_only` questions switch on by themselves.
+Add items to `question-bank/question-bank.json` following its README (or use the back-office). They are dealt as soon as `status` is `"playable"` and they have a question plus either choices and `correct`, or `format: "open"` and an `answer`. Quiz formats: `multiple_choice` (2 or more choices; several may be correct), `true_false`, `yes_no`, `open`. An optional `hint` is shown under the question.
 
 ### A new game mode
 
@@ -94,10 +95,10 @@ Register it in a new script with `MP.cardTypes.register({ id, isPlayable, isTran
 
 ## Current content limits
 
-- **12 quiz questions are playable** (one per category and level). With so few, questions repeat within a game: the app deals unplayed cards first and reshuffles when a category runs out. This fixes itself when the card fronts are added to the bank.
-- The English and Spanish card translations in `content/translations/` are **machine drafts** and need a native speaker's review before release. The UI strings in `i18n/` too.
-- Deluxe: 15 of the 21 smell challenges are checked by the app (pick the right pen). The other 6, and Create a perfume, are judged by the table, because their answers are in the booklet. Some cards still say "see booklet p.xx".
-- The lavender photo for `quiz-palette-01-l1` was taken from the prototype and saved as `question-bank/media/quiz-palette-01-l1.png`.
+- **120 quiz questions are playable**: 4 categories × 10 printed cards × 3 levels, with the questions from the card fronts and the answers and fun facts from the answer cards.
+- The English, Spanish, Italian and German texts (cards and interface) are **machine drafts** and need a native speaker's review before release. The back-office is the place to do it.
+- Deluxe: 15 of the 21 smell challenges are checked by the app (pick the right pen). The other 6, and Create a perfume, are judged by the table, because their answers are in the booklet. Some cards still say "see booklet p.xx". The mystery and temporary anosmia cards are still missing their card faces.
+- Card photos are cropped from the print files into `question-bank/media/`.
 
 ## Later
 

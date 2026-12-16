@@ -10,7 +10,21 @@
 (function (MP) {
   'use strict';
 
+  /*
+   * Preview mode (?preview=1): the back-office stores its unsaved draft in
+   * localStorage under "masterparfum.preview" ({ files: { path: json } }).
+   * Those files win over the real ones, so an editor can test changes in the
+   * game before exporting them.
+   */
+  var PREVIEW = (function () {
+    if (!/[?&]preview=1\b/.test(location.search)) return null;
+    try { return JSON.parse(localStorage.getItem('masterparfum.preview') || 'null'); } catch (e) { return null; }
+  })();
+
   function getJSON(path) {
+    if (PREVIEW && PREVIEW.files && PREVIEW.files[path] !== undefined) {
+      return Promise.resolve(JSON.parse(JSON.stringify(PREVIEW.files[path])));
+    }
     if (window.MP_BUNDLE && window.MP_BUNDLE.files) {
       var f = window.MP_BUNDLE.files[path];
       if (f === undefined) return Promise.reject(new Error('Not in bundle: ' + path));
@@ -152,6 +166,7 @@
 
   Content.prototype.mediaUrl = function (path) {
     if (!path) return null;
+    if (/^(data:|https?:)/.test(path)) return path; // image stored inline by the back-office
     var full = this.config.content.mediaBase + path;
     if (window.MP_BUNDLE && window.MP_BUNDLE.media && window.MP_BUNDLE.media[full]) return window.MP_BUNDLE.media[full];
     return full;
@@ -224,5 +239,5 @@
     return { total: total, done: done };
   };
 
-  MP.content = { load: load, mergeOverlay: mergeOverlay, makeLocalizer: makeLocalizer };
+  MP.content = { load: load, mergeOverlay: mergeOverlay, makeLocalizer: makeLocalizer, isLocalized: isLocalized, preview: !!PREVIEW };
 })(window.MP = window.MP || {});

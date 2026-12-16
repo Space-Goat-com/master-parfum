@@ -159,3 +159,12 @@ main { flex: 1; }
 
 @media (prefers-reduced-motion: reduce) { .timer i { transition: none; } }
 @media (max-width: 360px) { .tiles { grid-template-columns: 1fr; } .logo img { height: 52px; } }
+
+/* Quiz hint (for example "S_A_ _M_R") and open-question answer */
+.q-hint { font-weight: 600; letter-spacing: .04em; }
+.fact .answer { font-weight: 700; font-size: 1.1em; }
+.btn.choice.selected { border-color: var(--ink); background: var(--ink); color: #fff; }
+.btn.choice.selected .letter { background: #fff; color: var(--ink); }
+.btn.validate { margin-top: 14px; width: 100%; }
+.btn.validate:disabled { opacity: .45; }
+[hidden] { display: none !important; }

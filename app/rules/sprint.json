@@ -4,12 +4,16 @@
   "name": {
     "fr": "Sprint",
     "en": "Sprint",
-    "es": "Sprint"
+    "es": "Sprint",
+    "it": "Sprint",
+    "de": "Sprint"
   },
   "description": {
     "fr": "Catégorie au choix, niveau tiré au hasard, 15 secondes pour répondre. 3 tours.",
     "en": "Pick a category, the level is drawn at random, 15 seconds to answer. 3 rounds.",
-    "es": "Elige categoría, el nivel se sortea, 15 segundos para responder. 3 rondas."
+    "es": "Elige categoría, el nivel se sortea, 15 segundos para responder. 3 rondas.",
+    "it": "Categoria a scelta, livello estratto a sorte, 15 secondi per rispondere. 3 turni.",
+    "de": "Kategorie frei wählbar, Stufe wird ausgelost, 15 Sekunden zum Antworten. 3 Runden."
   },
   "players": {
     "min": 1,

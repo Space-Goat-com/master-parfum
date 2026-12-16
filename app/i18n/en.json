@@ -58,6 +58,7 @@
   "createKicker": "Create a perfume",
   "pickPens": "Choose {n} pens, then confirm.",
   "pen": "Pen",
+  "validate": "Validate",
   "confirm": "Confirm",
   "sayAnswer": "Answer out loud, then reveal the solution.",
   "showAnswer": "Show the answer",

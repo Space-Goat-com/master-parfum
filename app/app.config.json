@@ -1,18 +1,44 @@
 {
-  "appVersion": "0.1.0",
+  "appVersion": "0.2.0",
   "content": {
     "bank": "../question-bank/question-bank.json",
     "mediaBase": "../question-bank/",
     "translations": {
       "en": "content/translations/en.json",
-      "es": "content/translations/es.json"
+      "es": "content/translations/es.json",
+      "it": "content/translations/it.json",
+      "de": "content/translations/de.json"
     },
-    "fallbackLanguages": ["en"]
+    "fallbackLanguages": [
+      "en"
+    ]
   },
   "languages": [
-    { "code": "fr", "label": "Français", "ui": "i18n/fr.json" },
-    { "code": "en", "label": "English", "ui": "i18n/en.json" },
-    { "code": "es", "label": "Español", "ui": "i18n/es.json" }
+    {
+      "code": "fr",
+      "label": "Français",
+      "ui": "i18n/fr.json"
+    },
+    {
+      "code": "en",
+      "label": "English",
+      "ui": "i18n/en.json"
+    },
+    {
+      "code": "es",
+      "label": "Español",
+      "ui": "i18n/es.json"
+    },
+    {
+      "code": "it",
+      "label": "Italiano",
+      "ui": "i18n/it.json"
+    },
+    {
+      "code": "de",
+      "label": "Deutsch",
+      "ui": "i18n/de.json"
+    }
   ],
   "uiFallbackLanguage": "en",
   "rules": [
@@ -22,17 +48,39 @@
     "rules/discovery.json"
   ],
   "decks": {
-    "pocket": { "cardTypes": ["quiz"] },
-    "deluxe": { "cardTypes": ["smell_challenge", "create_perfume"] }
+    "pocket": {
+      "cardTypes": [
+        "quiz"
+      ]
+    },
+    "deluxe": {
+      "cardTypes": [
+        "smell_challenge",
+        "create_perfume"
+      ]
+    }
   },
   "cardTypeTiles": {
-    "smell_challenge": { "color": "#7b5ea7" },
-    "create_perfume": { "color": "#3b3330" }
+    "smell_challenge": {
+      "color": "#7b5ea7"
+    },
+    "create_perfume": {
+      "color": "#3b3330"
+    }
   },
   "facetColors": {
-    "citrus": "#f2c230", "green": "#7fb24a", "aquatic": "#4fb3c9", "aromatic": "#8a9bd1",
-    "spicy": "#d4622b", "floral": "#e58bb3", "fruity": "#e2434f", "woody": "#8b6243",
-    "mystic": "#6b4c8a", "amber": "#c98a2c", "gourmand": "#a8673e", "powdery": "#d9b8d0"
+    "citrus": "#f2c230",
+    "green": "#7fb24a",
+    "aquatic": "#4fb3c9",
+    "aromatic": "#8a9bd1",
+    "spicy": "#d4622b",
+    "floral": "#e58bb3",
+    "fruity": "#e2434f",
+    "woody": "#8b6243",
+    "mystic": "#6b4c8a",
+    "amber": "#c98a2c",
+    "gourmand": "#a8673e",
+    "powdery": "#d9b8d0"
   },
   "storageKey": "masterparfum.v1"
 }

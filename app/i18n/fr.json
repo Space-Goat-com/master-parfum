@@ -58,6 +58,7 @@
   "createKicker": "Créez un parfum",
   "pickPens": "Choisissez {n} crayons, puis validez.",
   "pen": "Crayon",
+  "validate": "Valider",
   "confirm": "Valider",
   "sayAnswer": "Répondez à voix haute, puis affichez la solution.",
   "showAnswer": "Voir la réponse",

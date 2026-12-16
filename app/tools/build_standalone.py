@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Build a single-file version of the app (dist/master-parfum.html).
+"""Build single-file versions of the game and of the back-office.
+
+    dist/master-parfum.html   the game
+    dist/back-office.html     the content editor (admin/), with the same data built in
+
 
 The normal app reads its JSON files over http. This script packs every file
 listed in app.config.json (question bank, translations, UI strings, rules),
@@ -19,6 +23,8 @@ from pathlib import Path
 
 APP = Path(__file__).resolve().parent.parent
 OUT = APP / "dist" / "master-parfum.html"
+ADMIN = APP.parent / "admin"
+ADMIN_OUT = APP / "dist" / "back-office.html"
 
 
 def data_uri(path: Path) -> str:
@@ -75,6 +81,20 @@ def main() -> int:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(html, encoding="utf-8")
     print(f"wrote {OUT.relative_to(APP.parent)} ({OUT.stat().st_size // 1024} KB, {len(files)} data files, {len(media)} media)")
+
+    # Back-office: same data; its "Preview in game" opens the game file next to it.
+    if (ADMIN / "index.html").exists():
+        page = (ADMIN / "index.html").read_text(encoding="utf-8")
+        page = page.replace('<link rel="stylesheet" href="admin.css">',
+                            "<style>\n" + (ADMIN / "admin.css").read_text(encoding="utf-8") + "\n</style>")
+        admin_js = ((APP / "js" / "content.js").read_text(encoding="utf-8") + "\n" +
+                    (ADMIN / "admin.js").read_text(encoding="utf-8")).replace("</script", "<\\/script")
+        page = page.replace('<script src="../app/js/content.js"></script>\n', "")
+        page = page.replace('<script src="admin.js"></script>',
+                            "<script>window.MP_ADMIN_BUNDLE = " + bundle + ";</script>\n<script>\n" + admin_js + "\n</script>")
+        page = page.replace("previewUrl: '../app/index.html?preview=1'", "previewUrl: 'master-parfum.html?preview=1'")
+        ADMIN_OUT.write_text(page, encoding="utf-8")
+        print(f"wrote {ADMIN_OUT.relative_to(APP.parent)} ({ADMIN_OUT.stat().st_size // 1024} KB)")
     return 0
 
 

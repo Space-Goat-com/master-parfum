@@ -1,23 +1,47 @@
 {
   "id": "discovery",
   "order": 4,
-  "name": { "fr": "Découverte", "en": "Discovery", "es": "Descubrimiento" },
+  "name": {
+    "fr": "Découverte",
+    "en": "Discovery",
+    "es": "Descubrimiento",
+    "it": "Scoperta",
+    "de": "Entdeckung"
+  },
   "description": {
     "fr": "Sans chrono ni score : on joue pour apprendre, à son rythme. Idéal en formation.",
     "en": "No timer, no score: play to learn at your own pace. Great for training sessions.",
-    "es": "Sin cronómetro ni puntos: juega para aprender a tu ritmo. Ideal para formaciones."
+    "es": "Sin cronómetro ni puntos: juega para aprender a tu ritmo. Ideal para formaciones.",
+    "it": "Niente timer né punteggio: si gioca per imparare, al proprio ritmo. Ideale per la formazione.",
+    "de": "Ohne Timer und ohne Punkte: Spielen, um im eigenen Tempo zu lernen. Ideal für Schulungen."
   },
-  "players": { "min": 1, "max": 30, "shuffleOrder": false },
-  "turn": { "category": "choose", "level": "choose", "extraTurnOnCorrect": false, "maxExtraTurns": 0 },
+  "players": {
+    "min": 1,
+    "max": 30,
+    "shuffleOrder": false
+  },
+  "turn": {
+    "category": "choose",
+    "level": "choose",
+    "extraTurnOnCorrect": false,
+    "maxExtraTurns": 0
+  },
   "timer": null,
   "scoring": {
     "pointsByLevel": "fromContent",
-    "cardTypePoints": { "smell_challenge": 2, "create_perfume": 3 },
+    "cardTypePoints": {
+      "smell_challenge": 2,
+      "create_perfume": 3
+    },
     "wrong": 0,
     "timeout": 0,
     "capPerTile": null
   },
-  "deck": { "whenEmpty": "reshuffle" },
-  "end": { "type": "none" },
+  "deck": {
+    "whenEmpty": "reshuffle"
+  },
+  "end": {
+    "type": "none"
+  },
   "showScores": false
 }

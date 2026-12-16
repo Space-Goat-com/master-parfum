@@ -4,12 +4,16 @@
   "name": {
     "fr": "Classique",
     "en": "Classic",
-    "es": "Clásico"
+    "es": "Clásico",
+    "it": "Classica",
+    "de": "Klassisch"
   },
   "description": {
     "fr": "Chacun choisit sa catégorie et son niveau. 5 tours, le plus haut score gagne.",
     "en": "Everyone picks a category and a level. 5 rounds, highest score wins.",
-    "es": "Cada uno elige categoría y nivel. 5 rondas, gana la puntuación más alta."
+    "es": "Cada uno elige categoría y nivel. 5 rondas, gana la puntuación más alta.",
+    "it": "Ognuno sceglie categoria e livello. 5 turni, vince il punteggio più alto.",
+    "de": "Jeder wählt Kategorie und Stufe. 5 Runden, die höchste Punktzahl gewinnt."
   },
   "players": {
     "min": 1,
