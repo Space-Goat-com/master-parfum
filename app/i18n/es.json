@@ -58,6 +58,7 @@
   "createKicker": "Crea un perfume",
   "pickPens": "Elige {n} rotuladores y confirma.",
   "pen": "Rotulador",
+  "validate": "Validar",
   "confirm": "Confirmar",
   "sayAnswer": "Responde en voz alta y luego muestra la solución.",
   "showAnswer": "Ver la respuesta",

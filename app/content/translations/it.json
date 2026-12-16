@@ -1,0 +1,1371 @@
+{
+  "_meta": {
+    "language": "it",
+    "status": "draft",
+    "translatedBy": "Machine translation (Claude), December 2026. Needs review by a native speaker before release.",
+    "baseBankVersion": "1.1.0"
+  },
+  "levels": {
+    "l1": {
+      "name": "Amatore"
+    },
+    "l2": {
+      "name": "Intenditore"
+    },
+    "l3": {
+      "name": "Esperto"
+    }
+  },
+  "categories": {
+    "history": {
+      "name": "Storia, letteratura, mitologia, arte"
+    },
+    "palette": {
+      "name": "La tavolozza olfattiva"
+    },
+    "backstage": {
+      "name": "Il dietro le quinte del profumo"
+    },
+    "brands": {
+      "name": "Marchi, profumi, consigli"
+    }
+  },
+  "facets": {
+    "citrus": {
+      "name": "Agrumi"
+    },
+    "green": {
+      "name": "Verde"
+    },
+    "aquatic": {
+      "name": "Acquatica"
+    },
+    "aromatic": {
+      "name": "Aromatica"
+    },
+    "spicy": {
+      "name": "Speziata"
+    },
+    "floral": {
+      "name": "Floreale"
+    },
+    "fruity": {
+      "name": "Fruttata"
+    },
+    "woody": {
+      "name": "Legnosa"
+    },
+    "mystic": {
+      "name": "Mistica"
+    },
+    "amber": {
+      "name": "Ambrata"
+    },
+    "gourmand": {
+      "name": "Gourmand"
+    },
+    "powdery": {
+      "name": "Cipriata"
+    }
+  },
+  "perfumeFamilies": {
+    "fresh": {
+      "name": "Fresco"
+    },
+    "floral": {
+      "name": "Floreale"
+    },
+    "woody": {
+      "name": "Legnoso"
+    },
+    "gourmand": {
+      "name": "Gourmand"
+    },
+    "oriental": {
+      "name": "Orientale"
+    }
+  },
+  "cardTypes": {
+    "quiz": {
+      "name": "Quiz",
+      "description": "Domanda a scelta multipla, vero/falso o aperta, per categoria e livello."
+    },
+    "smell_challenge": {
+      "name": "À vos nez ! Sfida olfattiva"
+    },
+    "create_perfume": {
+      "name": "Crea un profumo",
+      "instructions": "Aiutati con la tabella alle pagine 22–23 del libretto per CREARE UN PROFUMO della seguente famiglia olfattiva: {family}.\n\nScegli 3 penne profumate (sfaccettature), una per la nota di testa, una per la nota di cuore (nota dominante) e una per la nota di fondo del tuo profumo. Su una mouillette (striscia di carta), traccia 4 linee profumate seguendo i puntini. Poiché rappresenta la nota dominante, la penna della nota di cuore va usata due volte (linee 2 e 3).\n\nLINEA 1: NOTA DI TESTA\nLINEA 2: NOTA DI CUORE\nLINEA 3: NOTA DI CUORE\nLINEA 4: NOTA DI FONDO\n\nATTENZIONE: non scrivere mai sulla stessa linea con 2 penne diverse! Sventola la mouillette per sentire il profumo che hai creato.",
+      "answer": "Vedi la tabella CREA UN PROFUMO nel libretto. A volte sono possibili più risposte."
+    },
+    "mystery": {
+      "name": "Carta mistero"
+    },
+    "anosmia": {
+      "name": "Anosmia temporanea"
+    }
+  },
+  "items": {
+    "quiz-history-01-l1": {
+      "question": "Quale toro bucolico della Disney preferisce il profumo dei fiori alle corride?",
+      "choices": {
+        "a": "Coco",
+        "b": "Ferdinando",
+        "c": "Babe"
+      },
+      "answer": "Ferdinando."
+    },
+    "quiz-history-01-l2": {
+      "question": "In quale regione del mondo fu inventata la distillazione ad acqua con l'alambicco, intorno al 3500 a.C.?",
+      "choices": {
+        "a": "In Asia",
+        "b": "In Europa",
+        "c": "Nel Vicino Oriente"
+      },
+      "answer": "Nel Vicino Oriente (Mesopotamia)."
+    },
+    "quiz-history-01-l3": {
+      "question": "Nel XIV secolo, quale città del sud della Francia si specializza nella produzione di essenze profumate medicinali?",
+      "choices": {
+        "a": "Grasse",
+        "b": "Montpellier",
+        "c": "Marsiglia"
+      },
+      "answer": "Montpellier.",
+      "explanation": "La sua facoltà di farmacia la rese celebre per la creazione di essenze e unguenti dalle virtù medicinali."
+    },
+    "quiz-history-02-l1": {
+      "question": "Nel Rinascimento, chi portò dall'Italia in Francia la moda dei guanti profumati?",
+      "choices": {
+        "a": "Napoleone",
+        "b": "Caterina de' Medici",
+        "c": "Luigi XVI"
+      },
+      "answer": "Caterina de' Medici."
+    },
+    "quiz-history-02-l2": {
+      "question": "Quali nuovi ingredienti riportano dalle Americhe i grandi esploratori del Rinascimento?",
+      "choices": {
+        "a": "Cardamomo e zafferano",
+        "b": "Gelsomino e sandalo",
+        "c": "Cacao e vaniglia"
+      },
+      "answer": "Cacao e vaniglia."
+    },
+    "quiz-history-02-l3": {
+      "question": "Il profeta Maometto condannò il profumo nell'Islam.",
+      "choices": {
+        "true": "Vero",
+        "false": "Falso"
+      },
+      "answer": "Falso.",
+      "explanation": "Per lui, il cattivo odore era una mancanza di rispetto."
+    },
+    "quiz-history-03-l1": {
+      "question": "Di quale fiore vuole diventare amico il Piccolo Principe di Saint-Exupéry?",
+      "choices": {
+        "a": "La margherita",
+        "b": "La rosa",
+        "c": "L'iris"
+      },
+      "answer": "La rosa."
+    },
+    "quiz-history-03-l2": {
+      "question": "Che cosa inventò il celebre scrittore gastronomico Brillat-Savarin?",
+      "choices": {
+        "a": "L'eau de toilette",
+        "b": "L'estratto di patata",
+        "c": "Il vaporizzatore"
+      },
+      "answer": "Il vaporizzatore.",
+      "explanation": "Brillat-Savarin lo usava per profumare i suoi piatti. L'invenzione fu ripresa nel 1882 da Léopold Franck e offrì un nuovo gesto per profumarsi. Suo figlio Marcel Franck gli succedette nel 1907 e trasformò il vaporizzatore in un oggetto d'arte."
+    },
+    "quiz-history-03-l3": {
+      "question": "Come si chiamava la misteriosa regione del Vicino Oriente dove l'«ânti» (mirra) era molto ambito?",
+      "choices": {
+        "a": "Karnataka",
+        "b": "Myrrland",
+        "c": "La terra di Punt"
+      },
+      "answer": "La terra di Punt.",
+      "explanation": "La sua posizione esatta è ancora incerta, ma qui crescevano i preziosi prodotti amati dagli Egizi nell'Antichità: la mirra e l'olibano."
+    },
+    "quiz-history-04-l1": {
+      "question": "Nella sua canzone Mon légionnaire, Édith Piaf ricorda che lui profumava di…",
+      "choices": {
+        "a": "cioccolato",
+        "b": "lokum alla rosa",
+        "c": "sabbia calda"
+      },
+      "answer": "sabbia calda.",
+      "explanation": "«Era magro, era bello, profumava di sabbia calda, il mio legionario!»"
+    },
+    "quiz-history-04-l2": {
+      "question": "Negli anni '20, Habanita di Molinard era chiamato «il profumo per sigarette».",
+      "choices": {
+        "true": "Vero",
+        "false": "Falso"
+      },
+      "answer": "Vero.",
+      "explanation": "La forza della sua scia attenuava l'odore delle sigarette. Le donne ve le impregnavano."
+    },
+    "quiz-history-04-l3": {
+      "question": "Buddha è insensibile ai profumi.",
+      "choices": {
+        "true": "Vero",
+        "false": "Falso"
+      },
+      "answer": "Vero.",
+      "explanation": "Per Buddha, il profumo è legato alla corruzione terrena."
+    },
+    "quiz-history-05-l1": {
+      "question": "Quale fiore bianco vede a migliaia Claude François?",
+      "choices": {
+        "a": "Camelie",
+        "b": "Magnolie",
+        "c": "Ortensie"
+      },
+      "answer": "Magnolie.",
+      "explanation": "In «Magnolias for ever»."
+    },
+    "quiz-history-05-l2": {
+      "question": "Come si chiamava il profumiere di Caterina de' Medici, celebre per i suoi profumi quanto per i suoi veleni?",
+      "choices": {
+        "a": "Jean-Louis Fargeon",
+        "b": "Renato il Fiorentino",
+        "c": "Battista l'alchimista"
+      },
+      "answer": "Renato il Fiorentino.",
+      "explanation": "Caterina de' Medici lo portò con sé dall'Italia quando venne in Francia a sposare Enrico II."
+    },
+    "quiz-history-05-l3": {
+      "question": "In Africa, quale miscela di una ventina di incensi le donne Peul usano solo in presenza del marito?",
+      "choices": {
+        "a": "L'urateri",
+        "b": "Il kyphi",
+        "c": "Il tiaré"
+      },
+      "answer": "L'urateri.",
+      "explanation": "Le donne Peul si profumano per sedurre e poter procreare. In menopausa smettono di profumarsi: non potendo più avere figli, non hanno più bisogno di sedurre."
+    },
+    "quiz-history-06-l1": {
+      "question": "Quale fiore bianco dalle note soavi e intense rappresenta la regalità in Francia?",
+      "choices": {
+        "a": "La tuberosa",
+        "b": "La rosa",
+        "c": "Il giglio"
+      },
+      "answer": "Il giglio.",
+      "explanation": "Secondo la leggenda, in origine sarebbe stato un iris di palude (giallo)."
+    },
+    "quiz-history-06-l2": {
+      "question": "Perché nel Rinascimento si profumavano i guanti?",
+      "choices": {
+        "a": "Per coprire l'odore dei prodotti della concia",
+        "b": "Per ammorbidire il cuoio",
+        "c": "Per pura civetteria"
+      },
+      "answer": "Per coprire l'odore dei prodotti della concia.",
+      "explanation": "La corporazione dei guantai-profumieri ottenne in seguito il monopolio della profumeria rispetto agli speziali, che potevano produrre essenze solo a scopo medicinale."
+    },
+    "quiz-history-06-l3": {
+      "question": "Quale corrente, intrisa di viaggi ed esotismo, segna l'inizio del XX secolo in profumeria?",
+      "choices": {
+        "a": "L'orientalismo",
+        "b": "Il femminismo",
+        "c": "Il romanticismo"
+      },
+      "answer": "L'orientalismo.",
+      "explanation": "Corrente artistica esotica che si riflette in profumeria con la creazione dei primi profumi orientali, dalle note calde e misteriose e dai nomi evocativi (Shalimar di Guerlain, Minaret e Nuit de Chine di Paul Poiret, Ambre Antique di Coty…)."
+    },
+    "quiz-history-07-l1": {
+      "question": "Profumavo i lecca-lecca di Annie in una canzone di Serge Gainsbourg cantata da France Gall. Sono…",
+      "choices": {
+        "a": "La fragola",
+        "b": "La liquirizia",
+        "c": "L'anice"
+      },
+      "answer": "L'anice."
+    },
+    "quiz-history-07-l2": {
+      "question": "Quale città del sud della Francia è chiamata la «capitale mondiale del profumo»?",
+      "choices": {
+        "a": "Biarritz",
+        "b": "Nîmes",
+        "c": "Grasse"
+      },
+      "answer": "Grasse.",
+      "explanation": "Ricca di sorgenti naturali e favorita dal clima, la città ha un terreno ideale per coltivare i fiori da profumo. Nel XVI secolo, a Grasse nacquero i primi guantai-profumieri."
+    },
+    "quiz-history-07-l3": {
+      "question": "Il Kamasutra racconta che i monarchi indiani dell'epoca sceglievano ogni giorno la donna con cui passare la notte in base al suo profumo.",
+      "choices": {
+        "true": "Vero",
+        "false": "Falso"
+      },
+      "answer": "Vero.",
+      "explanation": "Le mogli del monarca preparavano ogni giorno profumi inebrianti che gli presentavano perché facesse la sua scelta notturna."
+    },
+    "quiz-history-08-l1": {
+      "question": "Honoré de Balzac celebra questo bel fiore bianco dai lunghi pistilli arancioni e dal profumo intenso nel titolo di uno dei suoi romanzi:",
+      "choices": {
+        "a": "La datura",
+        "b": "Il giglio",
+        "c": "L'amarillide"
+      },
+      "answer": "Il giglio.",
+      "explanation": "Il giglio nella valle (Le lys dans la vallée)."
+    },
+    "quiz-history-08-l2": {
+      "question": "Quale insetto è l'emblema storico della maison Guerlain?",
+      "choices": {
+        "a": "La farfalla",
+        "b": "L'ape",
+        "c": "Lo scarabeo"
+      },
+      "answer": "L'ape.",
+      "explanation": "Nel 1863 Pierre-François-Pascal Guerlain creò per l'imperatrice Eugenia, in occasione delle nozze con Napoleone III, l'Eau de Cologne Impériale, il cui flacone porta uno dei simboli dell'imperatore, l'ape, divenuta emblema della maison."
+    },
+    "quiz-history-08-l3": {
+      "question": "Che cos'è un «uccellino di Cipro» (oiselet de Chypre)?",
+      "choices": {
+        "a": "Un uccellino dal battito d'ali profumato",
+        "b": "Un flacone di profumo in porcellana",
+        "c": "Una piccola scultura in terracotta profumata"
+      },
+      "answer": "Una piccola scultura in terracotta profumata a forma di uccello, che nel Rinascimento si gettava nel fuoco per profumare e purificare l'aria."
+    },
+    "quiz-history-09-l1": {
+      "question": "Nell'antica Grecia, che cosa facevano gli atleti prima e dopo i combattimenti?",
+      "choices": {
+        "a": "Si strofinavano il corpo con rami di alloro",
+        "b": "Si ungevano il corpo con balsami e oli profumati",
+        "c": "Facevano un bagno di petali di rosa"
+      },
+      "answer": "Si ungevano il corpo con balsami e oli profumati alle erbe aromatiche: prima del combattimento per sciogliere i muscoli e far scivolare gli avversari, dopo per rilassare il corpo e purificarlo nei calidari (bagni caldi)."
+    },
+    "quiz-history-09-l2": {
+      "question": "Negli anni '80 i profumi diventano naturali e trasparenti, in linea con l'immagine di equilibrio e serenità dell'epoca.",
+      "choices": {
+        "true": "Vero",
+        "false": "Falso"
+      },
+      "answer": "Falso.",
+      "explanation": "Gli anni '80, che celebrano il materialismo e il culto del corpo, sono impregnati di fragranze potenti e carnali dalla sensualità animale, a volte persino fastidiose."
+    },
+    "quiz-history-09-l3": {
+      "question": "Durante la grande peste del 1720 immunizzai 4 ladri che ne approfittarono per saccheggiare la città. Il mio successo fu tale che in seguito mi si usò in frizione per lavarsi e profumarsi. Entrai nella farmacopea francese nel 1748 e fui venduto in farmacia. Sono…",
+      "answer": "L'aceto dei 4 ladroni.",
+      "explanation": "Aceto con aglio, salvia, rosmarino, menta, cannella, noce moscata e canfora. Molto probabilmente l'aceto, tenendo lontane le zanzare, portatrici della peste, e chiudendo i pori, li protesse davvero."
+    },
+    "quiz-history-10-l1": {
+      "question": "Quale religione associa i profumi agli dei e al loro culto con offerte di ghirlande di fiori, bastoncini d'incenso al sandalo ed essenze profumate?",
+      "choices": {
+        "a": "Il buddismo",
+        "b": "L'induismo",
+        "c": "L'islam"
+      },
+      "answer": "L'induismo."
+    },
+    "quiz-history-10-l2": {
+      "question": "Si dice che Napoleone I usasse:",
+      "choices": {
+        "a": "2 litri di essenza di patchouli al giorno",
+        "b": "Più di 50 litri di acqua di Colonia al mese",
+        "c": "10 litri di acqua di rosmarino al giorno"
+      },
+      "answer": "Più di 50 litri di acqua di Colonia al mese.",
+      "explanation": "Se la faceva consegnare in flaconi allungati, «i rotoli dell'imperatore», che infilava negli stivali. Se ne frizionava e la beveva prima delle battaglie per darsi energia. Ne spruzzava anche i cavalli."
+    },
+    "quiz-history-10-l3": {
+      "question": "In quale epoca i primi gabinetti da toeletta entrano nelle case dei più agiati?",
+      "choices": {
+        "a": "Nel Medioevo",
+        "b": "Nel Rinascimento",
+        "c": "Nel XIX secolo"
+      },
+      "answer": "Nel XIX secolo.",
+      "explanation": "Con le scoperte scientifiche dell'epoca (i lavori di Lavoisier e Pasteur), lavarsi con l'acqua torna di moda."
+    },
+    "quiz-palette-01-l1": {
+      "question": "Questo è un campo di:",
+      "choices": {
+        "a": "Lavanda",
+        "b": "Gelsomino",
+        "c": "Narcisi"
+      },
+      "answer": "Lavanda.",
+      "explanation": "La lavanda è un piccolo fiore dalle note aromatiche, che evoca la pulizia."
+    },
+    "quiz-palette-01-l2": {
+      "question": "Quale materia prima non fa parte della sfaccettatura olfattiva aromatica?",
+      "choices": {
+        "a": "Lavanda",
+        "b": "Salvia sclarea",
+        "c": "Menta",
+        "d": "Zafferano",
+        "e": "Rosmarino",
+        "f": "Timo",
+        "g": "Alloro"
+      },
+      "answer": "Zafferano.",
+      "explanation": "Pur essendo una spezia, lo zafferano è usato in profumeria soprattutto per dare note di cuoio."
+    },
+    "quiz-palette-01-l3": {
+      "question": "Di questi due tipi di gelsomino, qual è il gelsomino Sambac e quale il gelsomino Grandiflorum?",
+      "choices": {
+        "a": "a. Grandiflorum, b. Sambac",
+        "b": "a. Sambac, b. Grandiflorum"
+      },
+      "answer": "a. Gelsomino Grandiflorum (Francia, Egitto, India), b. Gelsomino Sambac (Cina, India).",
+      "explanation": "Gelsomino Grandiflorum: note luminose, carnali e animali. Gelsomino Sambac: sfaccettature solari, soavi e aranciate. In India si usa nelle ghirlande per ornare e profumare i capelli delle donne."
+    },
+    "quiz-palette-02-l1": {
+      "question": "Quale fiore non si usa nella pasticceria araba?",
+      "choices": {
+        "a": "La rosa",
+        "b": "Il fiore d'arancio",
+        "c": "Il garofano"
+      },
+      "answer": "Il garofano.",
+      "explanation": "Il profumo speziato del garofano ricorda il chiodo di garofano perché hanno una molecola in comune: l'eugenolo."
+    },
+    "quiz-palette-02-l2": {
+      "question": "Che cos'è?",
+      "answer": "La fava tonka.",
+      "explanation": "Seme del frutto di un teak del Brasile. Le sue note di tabacco, mandorla e cacao riscaldano i profumi orientali. In Brasile si chiama cumaru e uno dei suoi componenti principali, la cumarina, è usato anche in profumeria per le sue note di mandorla.",
+      "hint": "INDIZIO: Si usa in profumeria e in cucina."
+    },
+    "quiz-palette-02-l3": {
+      "question": "La nota «caramello» in profumeria si ottiene con una nota di sintesi chiamata:",
+      "choices": {
+        "a": "L'indolo",
+        "b": "L'etil maltolo",
+        "c": "La cumarina"
+      },
+      "answer": "L'etil maltolo.",
+      "explanation": "Questa nota è all'origine dei profumi gourmand nati negli anni '90."
+    },
+    "quiz-palette-03-l1": {
+      "question": "Quale erba aromatica è questa?",
+      "choices": {
+        "a": "Menta",
+        "b": "Salvia sclarea",
+        "c": "Patchouli"
+      },
+      "answer": "Salvia sclarea.",
+      "explanation": "La salvia sclarea è una pianta aromatica dalle note leggermente muschiate e di tabacco."
+    },
+    "quiz-palette-03-l2": {
+      "question": "Quale regione produce il legno di sandalo di migliore qualità, che è anche il più caro?",
+      "choices": {
+        "a": "La regione di Grasse (Francia)",
+        "b": "La regione di Mysore (India)",
+        "c": "La regione di Bahia (Brasile)"
+      },
+      "answer": "La regione di Mysore (India)."
+    },
+    "quiz-palette-03-l3": {
+      "question": "Quale legno, di cui si usa la nota «cuoio», serviva a conciare gli stivali dei soldati russi?",
+      "choices": {
+        "a": "Il cedro",
+        "b": "La betulla",
+        "c": "Il sandalo"
+      },
+      "answer": "La betulla."
+    },
+    "quiz-palette-04-l1": {
+      "question": "Accordo gourmand tostato che unisce cacao e caffè:",
+      "choices": {
+        "a": "Cocoa",
+        "b": "Café crème",
+        "c": "Moka"
+      },
+      "answer": "Moka.",
+      "explanation": "Moka è il nome del porto dello Yemen da cui si esportava il caffè d'Etiopia. È anche un dolce al caffè (a volte al cioccolato) e una bevanda a base di caffè, latte caldo, cacao e panna montata (mocaccino), alleanza riprodotta in profumeria."
+    },
+    "quiz-palette-04-l2": {
+      "question": "Originario della Cina, sono un piccolo agrume il cui nome deriva dal colore dell'abito degli alti funzionari degli imperatori cinesi. Mi si usa nei profumi per la mia nota agrumata acidula e zuccherina. Sono…",
+      "answer": "Il mandarino."
+    },
+    "quiz-palette-04-l3": {
+      "question": "Le aldeidi sono piccoli semi del fiore di ibisco.",
+      "choices": {
+        "true": "Vero",
+        "false": "Falso"
+      },
+      "answer": "Falso.",
+      "explanation": "Sono molecole di sintesi dalle note metalliche e pulite, a volte saponose o cerose, scoperte nel 1903. Portarono una freschezza inedita ai profumi floreali delle garçonnes degli anni ruggenti."
+    },
+    "quiz-palette-05-l1": {
+      "question": "Sono un piccolo fiore viola dal profumo cipriato e fruttato di lampone, specialità di Tourrettes-sur-Loup. In profumeria si usano le mie foglie dalle note verdi. Luis Mariano mi paragonava all'amore. Sono…",
+      "answer": "La violetta."
+    },
+    "quiz-palette-05-l2": {
+      "question": "Che cos'è?",
+      "choices": {
+        "a": "Zenzero",
+        "b": "Un rizoma di iris",
+        "c": "Patchouli"
+      },
+      "answer": "Un rizoma di iris.",
+      "explanation": "Chiamato comunemente «l'oro blu», l'iris è una delle materie più prestigiose della profumeria. Servono 6 anni per ottenere il nobile assoluto dal suo rizoma: 3 anni sotto terra e 3 anni di essiccazione perché si sviluppi l'irone, il suo principio odoroso, legnoso e cipriato."
+    },
+    "quiz-palette-05-l3": {
+      "question": "Il muschio di quercia è un lichene, incrocio tra un'alga e un fungo.",
+      "choices": {
+        "true": "Vero",
+        "false": "Falso"
+      },
+      "answer": "Vero.",
+      "explanation": "Componente di base dei profumi chypre, il muschio di quercia, dalle note ricche e complesse di sottobosco, oggi è limitato perché figura nell'elenco degli allergeni della Commissione europea."
+    },
+    "quiz-palette-06-l1": {
+      "question": "Qual è l'aroma delle celebri caramelle di Nancy?",
+      "choices": {
+        "a": "L'anice",
+        "b": "Il bergamotto",
+        "c": "L'angelica"
+      },
+      "answer": "Il bergamotto.",
+      "explanation": "Il bergamotto profuma le famose Bergamotes de Nancy, caramelle quadrate e piatte, specialità di questa città della Francia orientale."
+    },
+    "quiz-palette-06-l2": {
+      "question": "Quale tipo di gelsomino si usa per profumare il tè?",
+      "choices": {
+        "a": "Il gelsomino grandiflorum",
+        "b": "Il gelsomino lilla",
+        "c": "Il gelsomino sambac"
+      },
+      "answer": "Il gelsomino sambac.",
+      "explanation": "Originario di Cina e India, questo gelsomino è più dolce e meno animale del gelsomino grandiflorum."
+    },
+    "quiz-palette-06-l3": {
+      "question": "Materia prima molto costosa ricavata dalla resina di un legno infettato da un fungo, le cui note animali e affumicate sono molto apprezzate in Medio Oriente.",
+      "choices": {
+        "a": "Il cedro",
+        "b": "L'oud",
+        "c": "Il muschio"
+      },
+      "answer": "L'oud.",
+      "explanation": "Chiamato anche legno di agar, legno di aloe o legno degli dei. Proviene dal legno di Aquilaria, che in natura viene infettato da questo fungo solo di rado; oggi lo si infetta artificialmente per rispondere alla domanda di una tendenza olfattiva molto attuale."
+    },
+    "quiz-palette-07-l1": {
+      "question": "Quale spezia profuma il caffè arabo?",
+      "choices": {
+        "a": "Il cumino",
+        "b": "Lo zenzero",
+        "c": "Il cardamomo"
+      },
+      "answer": "Il cardamomo.",
+      "explanation": "Il cardamomo è una pianta erbacea con rizoma. I suoi semi si usano in cucina e in profumeria. Il suo profumo è speziato e vivace, con note verdi e agrumate."
+    },
+    "quiz-palette-07-l2": {
+      "question": "Sono una piccola bacca nera, frutto di un arbusto di cui in profumeria si usano le gemme per la loro nota verde e vivace. In Borgogna mi trasformano in un liquore da aggiungere al vino bianco aligoté per fare il kir. Sono…",
+      "answer": "Il ribes nero (cassis)."
+    },
+    "quiz-palette-07-l3": {
+      "question": "Quale molecola si trova sia nella rosa, sia nel garofano, sia nel chiodo di garofano?",
+      "choices": {
+        "a": "L'eugenolo",
+        "b": "L'indolo",
+        "c": "La formaldeide"
+      },
+      "answer": "L'eugenolo.",
+      "explanation": "È una molecola dalle note medicinali, speziate e calde che può ricordare anche il dentista, dove era usata come anestetico."
+    },
+    "quiz-palette-08-l1": {
+      "question": "Quale materia aromatica si usa per produrre il gin?",
+      "choices": {
+        "a": "Il pepe",
+        "b": "La bacca di ginepro",
+        "c": "L'anice stellato"
+      },
+      "answer": "La bacca di ginepro.",
+      "explanation": "Il ginepro è una conifera le cui bacche dalle note pepate e resinose si usano in cucina e sono anche la base del gin."
+    },
+    "quiz-palette-08-l2": {
+      "question": "Nel XIX secolo, gli scialli di cachemire che arrivavano dall'India in nave venivano avvolti nelle mie foglie secche per tenere lontane le tarme. Divenni così il profumo tipico delle cocottes, le cortigiane dell'epoca, a cui si regalavano questi scialli. Più tardi fui il profumo simbolo degli hippy. Sono…",
+      "answer": "Il patchouli."
+    },
+    "quiz-palette-08-l3": {
+      "question": "Quale molecola dalle note molto animali si trova nei fiori bianchi come il gelsomino o la tuberosa?",
+      "choices": {
+        "a": "La cumarina",
+        "b": "L'indolo",
+        "c": "Il calone"
+      },
+      "answer": "L'indolo."
+    },
+    "quiz-palette-09-l1": {
+      "question": "Erba aromatica dalle note verdi e rinfrescanti e dalle virtù stimolanti. Mi si trova soprattutto nei profumi maschili. Sono l'ingrediente principale del tabbouleh, profumo il tè marocchino e il mojito e rinfresco l'alito nei dentifrici. Sono…",
+      "answer": "La menta."
+    },
+    "quiz-palette-09-l2": {
+      "question": "Si estrae una bellissima essenza di mughetto grazie all'idrodistillazione.",
+      "choices": {
+        "true": "Vero",
+        "false": "Falso"
+      },
+      "answer": "Falso.",
+      "explanation": "Il mughetto è uno di quei fiori «muti» da cui non si può estrarre alcuna essenza. Il suo profumo si riproduce combinando diverse materie prime naturali o di sintesi."
+    },
+    "quiz-palette-09-l3": {
+      "question": "Sono un piccolo albero che produce agrumi. Si dice che di me non si butta via niente! I rami, i frutti, i fiori, le foglie. Sono…",
+      "answer": "L'arancio amaro.",
+      "explanation": "Da rami e foglie si ottiene l'essenza di petitgrain; dai frutti il succo e dalla loro scorza un'essenza profumata. Dall'idrodistillazione dei fiori si ricava un'essenza (neroli) e l'acqua di fiori d'arancio. Dall'estrazione con solventi volatili, l'assoluto di fiori d'arancio."
+    },
+    "quiz-palette-10-l1": {
+      "question": "Da dove proviene la vaniglia Bourbon?",
+      "choices": {
+        "a": "Da Haiti",
+        "b": "Dall'isola della Riunione",
+        "c": "Dalla Spagna"
+      },
+      "answer": "Dall'isola della Riunione.",
+      "explanation": "Era chiamata isola Bourbon (dalla famiglia reale francese: la Francia annesse l'isola nel 1642). La vaniglia Bourbon è un marchio creato nel 1964 per la Vanilla planifolia delle isole dell'oceano Indiano. Il Madagascar ne è il primo produttore mondiale."
+    },
+    "quiz-palette-10-l2": {
+      "question": "In profumeria, quale parte della violetta si usa?",
+      "choices": {
+        "a": "I petali",
+        "b": "Le foglie",
+        "c": "Le radici"
+      },
+      "answer": "Le foglie.",
+      "explanation": "Per la loro nota verde e fresca. I fiori si usano piuttosto in confetteria."
+    },
+    "quiz-palette-10-l3": {
+      "question": "Molecola di sintesi usata prima nei detersivi e poi introdotta in profumeria, all'origine di una nuova freschezza negli anni '90.",
+      "choices": {
+        "a": "L'aldeide C12 MNA",
+        "b": "L'eugenolo",
+        "c": "Il diidromircenolo"
+      },
+      "answer": "Il diidromircenolo.",
+      "explanation": "Chiamata comunemente DHMOL, questa molecola ha rinnovato le note fresche, tradizionalmente agrumate o aromatiche (lavanda…), e ha dato alla profumeria le note di bucato pulito tipiche dei profumi «unisex» degli anni '90."
+    },
+    "quiz-backstage-01-l1": {
+      "question": "Come si chiama l'ipersensibilità agli odori?",
+      "choices": {
+        "a": "Iperosmia",
+        "b": "Megaodorato",
+        "c": "Superosmia"
+      },
+      "answer": "Iperosmia.",
+      "explanation": "Sensibilità accresciuta agli odori dopo sconvolgimenti ormonali (gravidanza) o uno shock emotivo. L'iperosmia può generare ansia."
+    },
+    "quiz-backstage-01-l2": {
+      "question": "A quale sfaccettatura olfattiva appartengono il galbano, la foglia di violetta e la gemma di ribes nero?",
+      "choices": {
+        "a": "La sfaccettatura esperidata",
+        "b": "La sfaccettatura verde",
+        "c": "La sfaccettatura balsamica"
+      },
+      "answer": "La sfaccettatura verde."
+    },
+    "quiz-backstage-01-l3": {
+      "question": "Che cosa si ottiene con un'estrazione con CO₂?",
+      "choices": {
+        "a": "Un'essenza",
+        "b": "Un assoluto",
+        "c": "Un estratto"
+      },
+      "answer": "Un estratto.",
+      "explanation": "Sotto pressione (70 bar) e a 30 °C, la CO₂ diventa densa come un liquido ma fluida come un gas. Questo procedimento dà estratti di qualità e purezza eccezionali. Dopo l'uso, la CO₂ viene riciclata."
+    },
+    "quiz-backstage-02-l1": {
+      "question": "Come si chiamano comunemente le strisce di carta assorbente su cui si provano i profumi?",
+      "choices": {
+        "a": "Mouillettes (blotter)",
+        "b": "Linguette olfattive",
+        "c": "Tocchi da annusare"
+      },
+      "answer": "Mouillettes (blotter).",
+      "explanation": "Chiamate anche «touches à parfum»."
+    },
+    "quiz-backstage-02-l2": {
+      "question": "Come si chiama il più grande archivio di profumi del mondo?",
+      "choices": {
+        "a": "L'Enoteca",
+        "b": "La Biblioteca degli odori",
+        "c": "L'Osmothèque"
+      },
+      "answer": "L'Osmothèque.",
+      "explanation": "Situata a Versailles e fondata nel 1990, protegge il patrimonio mondiale della profumeria e trasmette il sapere del mestiere di profumiere. La sua collezione conta oggi più di 4000 profumi, di cui 800 scomparsi."
+    },
+    "quiz-backstage-02-l3": {
+      "question": "Come si chiama questa tecnica di estrazione degli agrumi?",
+      "choices": {
+        "a": "L'headspace®",
+        "b": "La spremitura (espressione)",
+        "c": "L'enfleurage"
+      },
+      "answer": "La spremitura (espressione).",
+      "explanation": "Permette di estrarre l'olio essenziale contenuto nella scorza degli agrumi."
+    },
+    "quiz-backstage-03-l1": {
+      "question": "In condizioni normali percepiamo con l'olfatto solo il 10% di ciò che ci circonda.",
+      "choices": {
+        "true": "Vero",
+        "false": "Falso"
+      },
+      "answer": "Vero.",
+      "explanation": "Un respiro profondo e consapevole permette di percepire quasi l'80% di ciò che ci circonda."
+    },
+    "quiz-backstage-03-l2": {
+      "question": "Come si chiamano le diverse fasi dell'evoluzione olfattiva di un profumo?",
+      "choices": {
+        "a": "L'inizio, la metà, la fine",
+        "b": "Nota di testa, nota di cuore, nota di fondo",
+        "c": "Fase 1, fase 2, fase 3"
+      },
+      "answer": "Nota di testa, nota di cuore, nota di fondo."
+    },
+    "quiz-backstage-03-l3": {
+      "question": "Come si chiamano i recettori delle molecole olfattive?",
+      "choices": {
+        "a": "Le ciglia olfattive",
+        "b": "Le dita olfattive",
+        "c": "I capelli d'angelo"
+      },
+      "answer": "Le ciglia olfattive."
+    },
+    "quiz-backstage-04-l1": {
+      "question": "Una chemioterapia può provocare un'anosmia temporanea.",
+      "choices": {
+        "true": "Vero",
+        "false": "Falso"
+      },
+      "answer": "Vero.",
+      "explanation": "Bloccando il rinnovamento della mucosa olfattiva."
+    },
+    "quiz-backstage-04-l2": {
+      "question": "Le ciglia olfattive, che catturano le molecole odorose nel nostro naso, si rinnovano:",
+      "choices": {
+        "a": "Ogni 24 ore",
+        "b": "Ogni ora",
+        "c": "Non si rinnovano"
+      },
+      "answer": "Ogni 24 ore."
+    },
+    "quiz-backstage-04-l3": {
+      "question": "Quale forma geometrica si usa per descrivere la costruzione di un profumo?",
+      "choices": {
+        "a": "Un cerchio",
+        "b": "Un rombo",
+        "c": "Una piramide"
+      },
+      "answer": "Una piramide.",
+      "explanation": "La cima della piramide rappresenta le note di testa (fugaci e fresche), il centro le note di cuore (il corpo del profumo, la sua scia) e la base le note di fondo (che danno profondità e persistenza)."
+    },
+    "quiz-backstage-05-l1": {
+      "question": "La fantosmia è la capacità di sentire l'odore dei fantasmi.",
+      "choices": {
+        "true": "Vero",
+        "false": "Falso"
+      },
+      "answer": "Falso.",
+      "explanation": "È una forma di allucinazione olfattiva: si percepiscono odori che non esistono. Possono esserne la causa alcune malattie (Parkinson, Alzheimer), traumi cranici, depressione…"
+    },
+    "quiz-backstage-05-l2": {
+      "question": "Come si chiama un profumo solido?",
+      "choices": {
+        "a": "Una pasta da annusare",
+        "b": "Un concreto",
+        "c": "Un gloss"
+      },
+      "answer": "Un concreto."
+    },
+    "quiz-backstage-05-l3": {
+      "question": "I recettori olfattivi sono stati scoperti:",
+      "choices": {
+        "a": "Nel 1546",
+        "b": "Nel 50 a.C.",
+        "c": "Nel 1991"
+      },
+      "answer": "Nel 1991.",
+      "explanation": "Da Richard Axel e Linda Buck, che nel 2004 hanno ricevuto il premio Nobel per la fisiologia o la medicina per questi studi."
+    },
+    "quiz-backstage-06-l1": {
+      "question": "Abbiamo tutti le stesse soglie di percezione degli odori.",
+      "choices": {
+        "true": "Vero",
+        "false": "Falso"
+      },
+      "answer": "Falso.",
+      "explanation": "Alcune persone percepiscono un odore a bassa concentrazione, mentre altre devono concentrarsi di più per distinguerlo… e viceversa!"
+    },
+    "quiz-backstage-06-l2": {
+      "question": "La retro-olfazione è la capacità di sentire odori di un passato lontano.",
+      "choices": {
+        "true": "Vero",
+        "false": "Falso"
+      },
+      "answer": "Falso.",
+      "explanation": "Le molecole odorose di ciò che mangiamo o beviamo passano dal retro della gola e risalgono nel naso. È così che percepiamo gli aromi. Senza retro-olfazione distinguiamo solo i sapori (dolce, salato, amaro, acido, umami)."
+    },
+    "quiz-backstage-06-l3": {
+      "question": "Sono un piccolo osso sottile che separa la cavità nasale dal cervello. Sono forato da molti buchi da cui passano gli assoni, prolungamenti dei neuroni olfattivi. Sono…",
+      "choices": {
+        "a": "L'ossicino nasale",
+        "b": "La lamina cribrosa",
+        "c": "Il setto traforato"
+      },
+      "answer": "La lamina cribrosa."
+    },
+    "quiz-backstage-07-l1": {
+      "question": "Un neonato può riconoscere subito l'odore della madre.",
+      "choices": {
+        "true": "Vero",
+        "false": "Falso"
+      },
+      "answer": "Vero.",
+      "explanation": "Se si lava un capezzolo con il sapone prima della poppata, il neonato si girerà istintivamente verso il capezzolo con l'odore naturale della mamma."
+    },
+    "quiz-backstage-07-l2": {
+      "question": "I neuroni olfattivi si rinnovano:",
+      "choices": {
+        "a": "Ogni mese",
+        "b": "Ogni ora",
+        "c": "Ogni giorno"
+      },
+      "answer": "Ogni mese."
+    },
+    "quiz-backstage-07-l3": {
+      "question": "Oggi, circa quante materie prime hanno a disposizione i profumieri per creare la loro collezione personale (organo)?",
+      "choices": {
+        "a": "350",
+        "b": "30 000",
+        "c": "5000"
+      },
+      "answer": "5000.",
+      "explanation": "Circa 5000, tra materie naturali e di sintesi. Il profumiere sceglie la sua collezione come un pittore la tavolozza, secondo il suo stile e i suoi gusti. Alcuni preferiscono lavorare con una collezione molto ridotta."
+    },
+    "quiz-backstage-08-l1": {
+      "question": "La nostra memoria olfattiva non conserva le avversioni.",
+      "choices": {
+        "true": "Vero",
+        "false": "Falso"
+      },
+      "answer": "Falso.",
+      "explanation": "Un'avversione per un odore, un aroma o un profumo può essere conservata nella memoria olfattiva. La prossima volta che lo incontreremo, ce ne allontaneremo."
+    },
+    "quiz-backstage-08-l2": {
+      "question": "L'olfatto può essere influenzato dagli altri sensi.",
+      "choices": {
+        "true": "Vero",
+        "false": "Falso"
+      },
+      "answer": "Vero.",
+      "explanation": "Assaggia dei vini alla cieca e prova a dire se sono bianchi, rossi o rosati! Come nei profumi, molecole odorose simili possono trarre in inganno (es. ciliegia e mandorla)."
+    },
+    "quiz-backstage-08-l3": {
+      "question": "Per ispirare il profumiere, il marketing dell'azienda gli fornisce una descrizione del concetto del profumo, chiamata:",
+      "choices": {
+        "a": "Un riassunto olfattivo",
+        "b": "Un concept board",
+        "c": "Un brief"
+      },
+      "answer": "Un brief.",
+      "explanation": "È una breve descrizione che può essere accompagnata da un video che evoca l'atmosfera del profumo cercato. Il brief servirà anche per creare il flacone e la pubblicità."
+    },
+    "quiz-backstage-09-l1": {
+      "question": "Aiuta i malati con disturbi della comunicazione o della memoria, usando la «sindrome di Proust», che provoca reazioni annusando certi odori.",
+      "choices": {
+        "a": "L'aromaterapia",
+        "b": "L'olfattoterapia",
+        "c": "L'aromacologia"
+      },
+      "answer": "L'olfattoterapia.",
+      "explanation": "L'aromaterapia cura con gli oli essenziali per applicazione, inalazione o ingestione. L'aromacologia descrive l'influenza degli odori sulla psiche e quindi sull'umore e sulle emozioni (es. la menta stimola, la lavanda calma…)."
+    },
+    "quiz-backstage-09-l2": {
+      "question": "In un profumo, quali note olfattive si possono sentire molto a lungo?",
+      "choices": {
+        "a": "Le note di testa",
+        "b": "Le note di cuore",
+        "c": "Le note di fondo"
+      },
+      "answer": "Le note di fondo.",
+      "explanation": "Queste note provengono da materie calde come i legni e le note gourmand, orientali e animali. Danno persistenza al profumo."
+    },
+    "quiz-backstage-09-l3": {
+      "question": "Come si chiama la famiglia olfattiva ispirata a un grande profumo di François Coty del 1917?",
+      "choices": {
+        "a": "Fougère",
+        "b": "Esperidata",
+        "c": "Chypre"
+      },
+      "answer": "Chypre.",
+      "explanation": "La famiglia chypre, il cui capostipite fu Chypre di Coty, si basa su un accordo glamour: bergamotto in testa; rosa e gelsomino nel cuore; patchouli, muschio di quercia e labdano nel fondo."
+    },
+    "quiz-backstage-10-l1": {
+      "question": "Il naso elettronico non esiste ancora.",
+      "choices": {
+        "true": "Vero",
+        "false": "Falso"
+      },
+      "answer": "Falso.",
+      "explanation": "È uno strumento olfattivo che permette di rilevare e identificare odori specifici e di memorizzarli a lungo. Si usa in agronomia (alimenti), difesa (droghe, esplosivi), ambiente, medicina…"
+    },
+    "quiz-backstage-10-l2": {
+      "question": "Come si chiama la persona che assiste il profumiere nella creazione di un profumo?",
+      "choices": {
+        "a": "Un(a) valutatore(trice)",
+        "b": "Un secondo naso",
+        "c": "Un segugio"
+      },
+      "answer": "Un(a) valutatore(trice).",
+      "explanation": "Il suo ruolo è decifrare un brief di marketing e interpretarlo in linguaggio olfattivo per il profumiere. Lavorano in coppia per tutta la creazione del profumo."
+    },
+    "quiz-backstage-10-l3": {
+      "question": "Quale materia non fa parte della famiglia esperidata (agrumi)?",
+      "choices": {
+        "a": "Il vetiver",
+        "b": "La verbena",
+        "c": "Lo yuzu"
+      },
+      "answer": "Il vetiver.",
+      "explanation": "Fa parte della famiglia legnosa. Lo yuzu è un piccolo agrume giapponese e la verbena una pianta aromatica dagli aromi di limone."
+    },
+    "quiz-brands-01-l1": {
+      "question": "Esistono profumi per i biondi e profumi per i bruni e i rossi.",
+      "choices": {
+        "true": "Vero",
+        "false": "Falso"
+      },
+      "answer": "Falso.",
+      "explanation": "Il profumo dipende molto di più dai gusti e dalla personalità che dal colore dei capelli o della pelle!"
+    },
+    "quiz-brands-01-l2": {
+      "question": "Quale profumo maschile di Christian Dior, lanciato nel 1988, celebra l'uomo libero in cerca di senso e di infinito?",
+      "choices": {
+        "a": "37,2°",
+        "b": "Terre",
+        "c": "Fahrenheit"
+      },
+      "answer": "Fahrenheit.",
+      "explanation": "Fahrenheit (1988), uno dei primi profumi maschili floreali, con una nota di violetta su un fondo di legno e cuoio, un profumo controcorrente rispetto alla sua epoca così materialista."
+    },
+    "quiz-brands-01-l3": {
+      "question": "Quale profumo di inizio Novecento evoca il flacone a busto di Classique di Jean-Paul Gaultier?",
+      "choices": {
+        "a": "Shocking di Elsa Schiaparelli",
+        "b": "Poison di Christian Dior",
+        "c": "Femme di Rochas"
+      },
+      "answer": "Shocking di Elsa Schiaparelli (1937)."
+    },
+    "quiz-brands-02-l1": {
+      "question": "La Vie est Belle è un profumo di:",
+      "choices": {
+        "a": "Guerlain",
+        "b": "Tom Ford",
+        "c": "Lancôme"
+      },
+      "answer": "Lancôme.",
+      "explanation": "La Vie est Belle (2012) unisce la nobiltà dell'iris e la profondità del patchouli a un accordo gourmand."
+    },
+    "quiz-brands-02-l2": {
+      "question": "Terre è un profumo maschile di:",
+      "choices": {
+        "a": "Yves Saint Laurent",
+        "b": "Lanvin",
+        "c": "Hermès"
+      },
+      "answer": "Hermès.",
+      "explanation": "Terre d'Hermès (2009), un legnoso esperidato dalle sfaccettature minerali."
+    },
+    "quiz-brands-02-l3": {
+      "question": "Diptyque è stato il primo marchio di profumeria detta «di nicchia».",
+      "choices": {
+        "true": "Vero",
+        "false": "Falso"
+      },
+      "answer": "Vero.",
+      "explanation": "Fondata nel 1961, Diptyque lancia nel 1963 le candele, divenute simbolo del marchio, poi nel 1968 un'eau de toilette unisex, L'Eau Diptyque, precursore della profumeria «di nicchia», che rimette al centro la libertà creativa e la qualità delle materie prime."
+    },
+    "quiz-brands-03-l1": {
+      "question": "Non esistono profumi per bambini.",
+      "choices": {
+        "true": "Vero",
+        "false": "Falso"
+      },
+      "answer": "Falso.",
+      "explanation": "In genere sono profumi senza alcol."
+    },
+    "quiz-brands-03-l2": {
+      "question": "Di' il nome di questo profumo di Guerlain.",
+      "answer": "Shalimar (1925).",
+      "explanation": "Un profumo orientale creato in omaggio alla principessa indiana Mumtaz Mahal, in onore della quale il marito, l'imperatore Shah Jahan, fece costruire il Taj Mahal dopo che morì dando alla luce il quattordicesimo figlio nel 1631.",
+      "hint": "S_A_ _M_R"
+    },
+    "quiz-brands-03-l3": {
+      "question": "Qual è stato il primo profumo di Paco Rabanne, lanciato nel 1969?",
+      "choices": {
+        "a": "Calandre",
+        "b": "1 Million",
+        "c": "Eau Sauvage"
+      },
+      "answer": "Calandre.",
+      "explanation": "Calandre (1969), un profumo dalle note aldeidiche metalliche che ricordano la calandra di un'auto sportiva."
+    },
+    "quiz-brands-04-l1": {
+      "question": "Qual è stato il profumo delle fanciulle in fiore lanciato nel 1978?",
+      "choices": {
+        "a": "Opium di Yves Saint Laurent",
+        "b": "Anaïs Anaïs di Cacharel",
+        "c": "Giorgio Beverly Hills"
+      },
+      "answer": "Anaïs Anaïs di Cacharel.",
+      "explanation": "Anaïs Anaïs di Cacharel (1978), un floreale romantico con note di giglio pensato per adolescenti dalla femminilità ancora innocente e già sensuale."
+    },
+    "quiz-brands-04-l2": {
+      "question": "Perché il mio profumo sia esaltato e duri più a lungo, applico sulla pelle il suo latte o la sua crema per il corpo prima di profumarmi.",
+      "choices": {
+        "true": "Vero",
+        "false": "Falso"
+      },
+      "answer": "Vero.",
+      "explanation": "Oltre a idratare la pelle, cosa che aiuta il profumo a durare, questi prodotti ne intensificano la fragranza."
+    },
+    "quiz-brands-04-l3": {
+      "question": "Il succo della fragranza di quale star della musica ha la particolarità di essere nero e di scomparire sulla pelle?",
+      "choices": {
+        "a": "Glow di JLo",
+        "b": "Fame di Lady Gaga",
+        "c": "Rebelle di Rihanna"
+      },
+      "answer": "Fame di Lady Gaga."
+    },
+    "quiz-brands-05-l1": {
+      "question": "Light Blue è un profumo di:",
+      "choices": {
+        "a": "Gucci",
+        "b": "Dolce & Gabbana",
+        "c": "Valentino"
+      },
+      "answer": "Dolce & Gabbana.",
+      "explanation": "Light Blue di Dolce & Gabbana (2001), un floreale fruttato simbolo della gioia di vivere mediterranea all'italiana."
+    },
+    "quiz-brands-05-l2": {
+      "question": "Per provare un profumo sulla pelle, lo si vaporizza e lo si strofina.",
+      "choices": {
+        "true": "Vero",
+        "false": "Falso"
+      },
+      "answer": "Falso.",
+      "explanation": "Si rischierebbe di «romperlo» surriscaldandolo. Dopo averlo vaporizzato, bisogna lasciare evaporare l'alcol e lasciarlo sprigionare naturalmente la sua fragranza."
+    },
+    "quiz-brands-05-l3": {
+      "question": "Quale profumo di Guerlain lanciato nel 1919 racconta la storia di una giapponese che amò in segreto un soldato inglese durante la guerra russo-giapponese del 1905?",
+      "choices": {
+        "a": "Jicky",
+        "b": "Shalimar",
+        "c": "Mitsouko"
+      },
+      "answer": "Mitsouko.",
+      "explanation": "Mitsouko (1919), che in giapponese significa «mistero», fu il primo profumo a includere una nota di «pesca» nella sua composizione chypre."
+    },
+    "quiz-brands-06-l1": {
+      "question": "Di che colore è la stella di Angel di Thierry Mugler?",
+      "choices": {
+        "a": "Gialla",
+        "b": "Argentata",
+        "c": "Blu"
+      },
+      "answer": "Blu."
+    },
+    "quiz-brands-06-l2": {
+      "question": "Negli anni '80, alcuni ristoranti americani esponevano all'ingresso:",
+      "choices": {
+        "a": "No smoking, no Poison (vietato fumare e portare Poison)",
+        "b": "No drinking, no Opium (vietato bere e portare Opium)",
+        "c": "No sleeping, no Youth Dew (vietato dormire e portare Youth Dew)"
+      },
+      "answer": "No smoking, no Poison (vietato fumare e portare Poison).",
+      "explanation": "Poison di Dior (1985), le cui note carnali intense e provocanti potevano infastidire alcuni clienti di quei ristoranti."
+    },
+    "quiz-brands-06-l3": {
+      "question": "Quale profumo del 1916 regalavano alle loro mogli i soldati della Prima guerra mondiale prima di partire per il fronte?",
+      "choices": {
+        "a": "N'aimez que moi di Caron",
+        "b": "Je reviens di Worth",
+        "c": "Amor Amor di Cacharel"
+      },
+      "answer": "N'aimez que moi di Caron.",
+      "explanation": "Un profumo chypre floreale."
+    },
+    "quiz-brands-07-l1": {
+      "question": "Di che colore è l'Habit (la giubba da cavaliere) di Guerlain?",
+      "choices": {
+        "a": "Nero",
+        "b": "Rosso",
+        "c": "Verde"
+      },
+      "answer": "Rosso.",
+      "explanation": "Habit Rouge di Guerlain (1965), ispirato a un cavaliere al galoppo in una foresta. Il primo profumo orientale maschile, con note di cuoio da sella e sottobosco (patchouli) riscaldate da un fondo vanigliato e ambrato."
+    },
+    "quiz-brands-07-l2": {
+      "question": "Quale profumo di Christian Dior lanciato nel 1956 celebra il suo fiore feticcio, il mughetto?",
+      "choices": {
+        "a": "Miss Dior",
+        "b": "Diorissimo",
+        "c": "Diorella"
+      },
+      "answer": "Diorissimo.",
+      "explanation": "Il mughetto era anche il nome di una delle sue linee di alta moda (1954)."
+    },
+    "quiz-brands-07-l3": {
+      "question": "Quale profumo del 1932 i soldati americani mandavano alle mogli per annunciare il loro prossimo ritorno?",
+      "choices": {
+        "a": "Chanel nº5",
+        "b": "Je reviens di Worth",
+        "c": "Femme di Rochas"
+      },
+      "answer": "Je reviens di Worth.",
+      "explanation": "Je reviens di Worth (1932), un profumo floreale speziato."
+    },
+    "quiz-brands-08-l1": {
+      "question": "Che cosa indossava Marilyn Monroe per dormire?",
+      "choices": {
+        "a": "Una sciarpa di seta profumata con Shalimar",
+        "b": "Solo qualche goccia di Chanel nº5",
+        "c": "Un braccialetto di semi di ambretta"
+      },
+      "answer": "Solo qualche goccia di Chanel nº5."
+    },
+    "quiz-brands-08-l2": {
+      "question": "Quale riva della Senna celebra Yves Saint Laurent in un profumo?",
+      "choices": {
+        "a": "La riva destra",
+        "b": "La riva sinistra"
+      },
+      "answer": "La riva sinistra.",
+      "explanation": "Rive Gauche (1971) celebra la donna moderna e libera. Yves Saint Laurent fu il primo stilista ad aprire una boutique sulla riva sinistra, quartiere degli artisti più moderno rispetto alla riva destra, più classica e lussuosa."
+    },
+    "quiz-brands-08-l3": {
+      "question": "È consigliabile mescolare più profumi?",
+      "choices": {
+        "yes": "Sì",
+        "no": "No"
+      },
+      "answer": "No.",
+      "explanation": "Anche se nella creatività tutto è permesso, come in ogni arte bisogna conoscere bene le scale prima di lanciarsi. Non ci si improvvisa profumieri: servono anni di apprendistato più il talento artistico del compositore."
+    },
+    "quiz-brands-09-l1": {
+      "question": "Perché L'Interdit di Givenchy (1957) portava questo nome, che significa «il proibito»?",
+      "choices": {
+        "a": "Conteneva sostanze illecite",
+        "b": "Era vietato alle donne sotto i 18 anni",
+        "c": "Un'attrice americana ne vietò la vendita"
+      },
+      "answer": "Un'attrice americana ne vietò la vendita.",
+      "explanation": "Quando Hubert de Givenchy annunciò ad Audrey Hepburn che voleva mettere in commercio questo floreale aldeidico di cui lei era la musa e l'unica a indossarlo, lei rispose: «Ma glielo proibisco!»"
+    },
+    "quiz-brands-09-l2": {
+      "question": "Quale profumo minimalista e unisex è il simbolo della cultura grunge e della gioventù androgina degli anni '90?",
+      "choices": {
+        "a": "CK One di Calvin Klein",
+        "b": "Sauvage di Christian Dior",
+        "c": "XS di Paco Rabanne"
+      },
+      "answer": "CK One di Calvin Klein.",
+      "explanation": "CK One di Calvin Klein (1994), enorme successo mondiale: questa colonia moderna fu capofila dei profumi unisex e «puliti» dell'epoca."
+    },
+    "quiz-brands-09-l3": {
+      "question": "Quale profumo orientale speziato fu lanciato inizialmente come olio da bagno?",
+      "choices": {
+        "a": "Opium",
+        "b": "Youth Dew",
+        "c": "Aromatics Elixir"
+      },
+      "answer": "Youth Dew.",
+      "explanation": "Pioniera della profumeria negli Stati Uniti, Estée Lauder propose questa fragranza opulenta come olio da bagno, meno caro di un profumo europeo tradizionale e di una tenuta eccezionale sulla pelle. Un simbolo della profumeria americana."
+    },
+    "quiz-brands-10-l1": {
+      "question": "Van Cleef & Arpels è stato il primo gioielliere a lanciare un profumo.",
+      "choices": {
+        "true": "Vero",
+        "false": "Falso"
+      },
+      "answer": "Vero.",
+      "explanation": "Con First (1976), un floreale aldeidico, Van Cleef & Arpels aprì la strada ai gioiellieri-profumieri, seguita da Cartier, Boucheron, Tiffany's, Bulgari, Chopard, JAR…"
+    },
+    "quiz-brands-10-l2": {
+      "question": "Quale pubblicità di un profumo di Yves Saint Laurent del 2002 mostra un campione di aikido completamente nudo?",
+      "choices": {
+        "a": "Nu",
+        "b": "Opium pour homme",
+        "c": "M7"
+      },
+      "answer": "M7.",
+      "explanation": "M7 (2002), virile e sensuale, il primo profumo occidentale con l'oud."
+    },
+    "quiz-brands-10-l3": {
+      "question": "Lanciato nel 1982 da Guy Laroche, simbolo dell'uomo d'affari virile e seduttore degli anni '80, ho innovato con il mio flacone nero e la mia fragranza aromatica fougère, che per la prima volta includeva una nota pulita usata nei detersivi (DHMOL) e una nota di ananas. Sono…",
+      "answer": "Drakkar Noir di Guy Laroche."
+    },
+    "smell-01": {
+      "prompt": "Annusa le penne profumate 7 e 11. Quale di queste due sfaccettature olfattive contiene la fragola?",
+      "answer": "7 (vedi pag. 30 del libretto per saperne di più su questa sfaccettatura)."
+    },
+    "smell-02": {
+      "prompt": "Pesca una penna profumata a caso e, con la tabella SFIDE (libretto pag. 18–19), trova la sua sfaccettatura olfattiva.",
+      "answer": "Vedi la tabella SOLUZIONI (libretto pag. 20–21), poi leggi la pagina dedicata a questa sfaccettatura per saperne di più."
+    },
+    "smell-03": {
+      "prompt": "Annusa le penne 2, 8 e 9. Quale di queste 3 sfaccettature è la più legnosa?",
+      "answer": "8 (vedi pag. 31 del libretto per saperne di più su questa sfaccettatura)."
+    },
+    "smell-04": {
+      "prompt": "Annusa le penne 1 e 12. Quale di queste 2 sfaccettature è la più cipriata?",
+      "answer": "12 (vedi pag. 35 del libretto per saperne di più su questa sfaccettatura)."
+    },
+    "smell-05": {
+      "prompt": "Pesca una penna profumata a caso e, con la tabella SFIDE (libretto pag. 18–19), trova la sua sfaccettatura olfattiva.",
+      "answer": "Vedi la tabella SOLUZIONI (libretto pag. 20–21), poi leggi la pagina dedicata a questa sfaccettatura per saperne di più."
+    },
+    "smell-06": {
+      "prompt": "Annusa la penna 3 e, con la tabella SFIDE (libretto pag. 18–19), trova la sua sfaccettatura olfattiva.",
+      "answer": "Vedi la tabella SOLUZIONI (libretto pag. 20–21), poi leggi la pagina dedicata a questa sfaccettatura per saperne di più."
+    },
+    "smell-07": {
+      "prompt": "Prendi la penna 11 e, senza usare le tabelle, indica una nota dominante (ingrediente) di questa sfaccettatura.",
+      "answer": "Caramello, zucchero bruciato, zucchero filato, torta…"
+    },
+    "smell-08": {
+      "prompt": "Annusa la penna 9 e, con la tabella SFIDE (libretto pag. 18–19), trova la sua sfaccettatura olfattiva.",
+      "answer": "Vedi la tabella SOLUZIONI (libretto pag. 20–21)."
+    },
+    "smell-09": {
+      "prompt": "Annusa la penna 6 e, senza usare le tabelle, indica una nota dominante di questa sfaccettatura.",
+      "answer": "Rosa, peonia, bouquet romantico, roseto… (vedi pag. 29 del libretto per saperne di più su questa sfaccettatura)."
+    },
+    "smell-10": {
+      "prompt": "Annusa le penne 10 e 7. Quale si avvicina di più alle note ambrate tipiche del Medio Oriente?",
+      "answer": "10 (vedi pag. 33 del libretto per saperne di più su questa sfaccettatura)."
+    },
+    "smell-11": {
+      "prompt": "Annusa le penne 4 e 8. Quale si avvicina di più ai profumi di un giardino di erbe medievale?",
+      "answer": "4 (vedi pag. 27 del libretto per saperne di più su questa sfaccettatura)."
+    },
+    "smell-12": {
+      "prompt": "Annusa le penne 8 e 3. Quale ti ricorda l'odore secco e legnoso del vetiver?",
+      "answer": "8 (vedi pag. 31 del libretto per saperne di più su questa sfaccettatura)."
+    },
+    "smell-13": {
+      "prompt": "Per creare un orientale esperidato (agrumato), quali 2 di queste 3 sfaccettature vanno combinate: 10, 6, 1?",
+      "answer": "10 e 1 (vedi pag. 24 e 33 del libretto per saperne di più su queste 2 sfaccettature)."
+    },
+    "smell-14": {
+      "prompt": "Quale sfaccettatura contiene un accordo di incenso e mirra: 9, 3 o 6?",
+      "answer": "9 (vedi pag. 32 del libretto per saperne di più su questa sfaccettatura)."
+    },
+    "smell-15": {
+      "prompt": "Quale sfaccettatura ti ricorda di più una passeggiata in riva al mare: 5, 3 o 12?",
+      "answer": "3 (vedi pag. 26 del libretto per saperne di più su questa sfaccettatura)."
+    },
+    "smell-16": {
+      "prompt": "Annusa le penne 2 e 5. Quale si avvicina di più a una nota di erba tagliata?",
+      "answer": "2 (vedi pag. 25 del libretto per saperne di più su questa sfaccettatura)."
+    },
+    "smell-17": {
+      "prompt": "Per creare un accordo acquatico aromatico, quali 2 di queste 3 sfaccettature vanno combinate: 5, 4, 3?",
+      "answer": "4 e 3 (vedi pag. 26 e 27 del libretto per saperne di più su queste 2 sfaccettature)."
+    },
+    "smell-18": {
+      "prompt": "Per creare un accordo floreale cipriato, quali 2 di queste 3 sfaccettature vanno combinate: 2, 6, 12?",
+      "answer": "6 e 12 (vedi pag. 29 e 35 del libretto per saperne di più su queste 2 sfaccettature)."
+    },
+    "smell-19": {
+      "prompt": "Annusa le penne 1, 7 e 11. Quale di queste sfaccettature si trova come nota di testa in un profumo?",
+      "answer": "1 (vedi pag. 24 del libretto su questa sfaccettatura e pag. 14 sulle note di testa)."
+    },
+    "smell-20": {
+      "prompt": "Annusa le penne 2, 6 e 11. Quale di queste sfaccettature si trova come nota di cuore in un profumo?",
+      "answer": "6 (vedi pag. 29 del libretto su questa sfaccettatura e pag. 14 sulle note di cuore)."
+    },
+    "smell-21": {
+      "prompt": "Annusa le penne 3, 7 e 11. Quale di queste sfaccettature si trova come nota di fondo in un profumo?",
+      "answer": "11 (vedi pag. 34 del libretto su questa sfaccettatura e pag. 14 sulle note di fondo)."
+    },
+    "create-fresh-petillant": {
+      "subFamily": "Frizzante",
+      "targetLabel": "FRESCO Frizzante"
+    },
+    "create-fresh-naturel": {
+      "subFamily": "Naturale",
+      "targetLabel": "FRESCO Naturale"
+    },
+    "create-fresh-sport": {
+      "subFamily": "Sport",
+      "targetLabel": "FRESCO Sport"
+    },
+    "create-fresh-propre": {
+      "subFamily": "Pulito",
+      "targetLabel": "FRESCO Pulito"
+    },
+    "create-floral-frais": {
+      "subFamily": "Fresco",
+      "targetLabel": "FLOREALE Fresco"
+    },
+    "create-floral-aquatique": {
+      "subFamily": "Acquatico",
+      "targetLabel": "FLOREALE Acquatico"
+    },
+    "create-floral-fruite": {
+      "subFamily": "Fruttato",
+      "targetLabel": "FLOREALE Fruttato"
+    },
+    "create-floral-romantique": {
+      "subFamily": "Romantico",
+      "targetLabel": "FLOREALE Romantico"
+    },
+    "create-floral-sensuel": {
+      "subFamily": "Sensuale",
+      "targetLabel": "FLOREALE Sensuale"
+    },
+    "create-woody-frais": {
+      "subFamily": "Fresco",
+      "targetLabel": "LEGNOSO Fresco"
+    },
+    "create-woody-sec": {
+      "subFamily": "Secco",
+      "targetLabel": "LEGNOSO Secco"
+    },
+    "create-woody-enveloppant": {
+      "subFamily": "Avvolgente",
+      "targetLabel": "LEGNOSO Avvolgente"
+    },
+    "create-gourmand-floral": {
+      "subFamily": "Floreale",
+      "targetLabel": "GOURMAND Floreale"
+    },
+    "create-gourmand-fruite": {
+      "subFamily": "Fruttato",
+      "targetLabel": "GOURMAND Fruttato"
+    },
+    "create-gourmand-enveloppant": {
+      "subFamily": "Avvolgente",
+      "targetLabel": "GOURMAND Avvolgente"
+    },
+    "create-oriental-frais": {
+      "subFamily": "Fresco",
+      "targetLabel": "ORIENTALE Fresco"
+    },
+    "create-oriental-floral": {
+      "subFamily": "Floreale (floriental)",
+      "targetLabel": "ORIENTALE Floreale (floriental)"
+    },
+    "create-oriental-gourmand": {
+      "subFamily": "Gourmand",
+      "targetLabel": "ORIENTALE Gourmand"
+    },
+    "create-oriental-enveloppant": {
+      "subFamily": "Avvolgente",
+      "targetLabel": "ORIENTALE Avvolgente"
+    }
+  }
+}

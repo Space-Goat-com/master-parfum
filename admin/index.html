@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Master Parfum · back-office</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div id="admin"><p class="booting">Loading…</p></div>
+  <!-- mergeOverlay and isLocalized are shared with the game, so the back-office reads content exactly like the app. -->
+  <script src="../app/js/content.js"></script>
+  <script src="admin.js"></script>
+  <script>MPAdmin.start({ appBase: '../app/', previewUrl: '../app/index.html?preview=1' });</script>
+</body>
+</html>

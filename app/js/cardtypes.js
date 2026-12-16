@@ -55,47 +55,90 @@
       }).join('') + '</ol>';
   }
 
-  /* ---------------- Quiz: multiple choice and true/false ---------------- */
+  /* ---------------- Quiz: multiple choice, true/false, yes/no, open ---------------- */
+  // format "open": no choices (riddles such as "Je suis…", or "name this
+  // perfume"). The player answers out loud and the table judges.
+  function hasText(obj) { return !!obj && Object.keys(obj).some(function (k) { return obj[k]; }); }
+  function quizMedia(ctx) {
+    var it = ctx.item, img = it.media && it.media.image ? ctx.content.mediaUrl(it.media.image) : null;
+    return img ? '<figure class="media"><img src="' + esc(img) + '" alt="' + esc(it.media.note || '') + '">' +
+      (it.media.credit ? '<figcaption>' + esc(it.media.credit) + '</figcaption>' : '') + '</figure>' : '';
+  }
   register({
     id: 'quiz',
-    resolver: 'auto',
+    resolver: function (it) { return it.format === 'open' ? 'judged' : 'auto'; },
     isPlayable: function (it) {
-      return it.status === 'playable' && it.question && Object.keys(it.question).some(function (k) { return it.question[k]; }) &&
-        Array.isArray(it.choices) && it.choices.length > 1 && Array.isArray(it.correct) && it.correct.length > 0;
+      if (it.status !== 'playable' || !hasText(it.question)) return false;
+      if (it.format === 'open') return hasText(it.answer);
+      return Array.isArray(it.choices) && it.choices.length > 1 && Array.isArray(it.correct) && it.correct.length > 0;
     },
     isTranslated: function (it, lang) {
-      return !!(it.question && it.question[lang]) && it.choices.every(function (c) { return c.text && c.text[lang]; });
+      if (!(it.question && it.question[lang])) return false;
+      if (it.format === 'open') return !!(it.answer && it.answer[lang]);
+      return it.choices.every(function (c) { return c.text && c.text[lang]; });
     },
     render: function (ctx) {
       var it = ctx.item, L = ctx.L;
-      var img = it.media && it.media.image ? ctx.content.mediaUrl(it.media.image) : null;
+      var hint = hasText(it.hint) ? text(it.hint, L, 'p', 'hint q-hint') : '';
+      if (it.format === 'open') {
+        ctx.el.innerHTML = text(it.question, L, 'h2') + quizMedia(ctx) + hint +
+          '<p class="hint">' + esc(L.t('sayAnswer')) + '</p>' +
+          '<button class="btn primary" data-action="reveal">' + esc(L.t('showAnswer')) + '</button>' +
+          '<div class="reveal" hidden></div>';
+        var reveal = function (timedOut) {
+          var box = ctx.el.querySelector('.reveal');
+          if (!box.hidden) return;
+          ctx.stopTimer();
+          box.innerHTML = (timedOut ? '<p class="timeout">' + esc(L.t('timeUp')) + '</p>' : '') +
+            '<div class="fact">' + text(it.answer, L, 'p', 'answer') + '</div>' + judgedButtons(L);
+          box.hidden = false;
+          ctx.el.querySelector('[data-action="reveal"]').hidden = true;
+          on(box, { judge: function (o) { ctx.resolve(o, null); } });
+        };
+        on(ctx.el, { reveal: function () { reveal(false); } });
+        return { onTimeout: function () { reveal(true); } };
+      }
+      var tf = it.format === 'true_false' || it.format === 'yes_no';
       ctx.el.innerHTML =
-        text(it.question, L, 'h2') +
-        (img ? '<figure class="media"><img src="' + esc(img) + '" alt="' + esc(it.media.note || '') + '">' +
-          (it.media.credit ? '<figcaption>' + esc(it.media.credit) + '</figcaption>' : '') + '</figure>' : '') +
-        '<div class="choices' + (it.format === 'true_false' ? ' tf' : '') + '">' +
+        text(it.question, L, 'h2') + quizMedia(ctx) + hint +
+        '<div class="choices' + (tf ? ' tf' : '') + '">' +
         it.choices.map(function (c, i) {
-          var letter = it.format === 'true_false' ? '' : '<span class="letter">' + String.fromCharCode(65 + i) + '</span>';
+          var letter = tf ? '' : '<span class="letter">' + String.fromCharCode(65 + i) + '</span>';
           return '<button class="btn choice" data-action="pick" data-arg="' + esc(c.id) + '">' + letter + text(c.text, L) + '</button>';
-        }).join('') + '</div>';
+        }).join('') + '</div>' +
+        '<button class="btn primary validate" data-action="validate" disabled>' + esc(L.t('validate')) + '</button>';
+      // Tap a choice to select it (tap another to change your mind), then
+      // validate: the result screen says right or wrong and shows the fact.
+      var picked = null;
+      var validateBtn = ctx.el.querySelector('[data-action="validate"]');
       on(ctx.el, {
-        pick: function (id) {
-          ctx.resolve(it.correct.indexOf(id) >= 0 ? 'correct' : 'wrong', id);
+        pick: function (id, el) {
+          picked = id;
+          Array.prototype.forEach.call(ctx.el.querySelectorAll('.btn.choice'), function (b) { b.classList.remove('selected'); });
+          el.classList.add('selected');
+          validateBtn.disabled = false;
+        },
+        validate: function () {
+          if (picked === null) return;
+          ctx.resolve(it.correct.indexOf(picked) >= 0 ? 'correct' : 'wrong', picked);
         }
       });
       return { onTimeout: function () { ctx.resolve('timeout', null); } };
     },
     renderResult: function (ctx) {
       var it = ctx.item, L = ctx.L, picked = ctx.current.answer;
+      var expl = L.c(it.explanation);
+      var fact = expl ? '<div class="fact"><strong>' + esc(L.t('didYouKnow')) + '</strong>' + text(it.explanation, L, 'p') + '</div>' : '';
+      if (it.format === 'open') {
+        return text(it.question, L, 'p', 'q-recall') + '<div class="fact">' + text(it.answer, L, 'p', 'answer') + '</div>' + fact;
+      }
       var list = '<div class="choices result">' + it.choices.map(function (c) {
         var cls = it.correct.indexOf(c.id) >= 0 ? 'good' : (c.id === picked ? 'bad' : 'dim');
         return '<div class="choice-result ' + cls + '">' + text(c.text, L) + '</div>';
       }).join('') + '</div>';
-      var expl = L.c(it.explanation);
       var ans = L.c(it.answer);
       return text(it.question, L, 'p', 'q-recall') + list +
-        (expl ? '<div class="fact"><strong>' + esc(L.t('didYouKnow')) + '</strong>' + text(it.explanation, L, 'p') + '</div>'
-              : (ans ? '<div class="fact">' + text(it.answer, L, 'p') + '</div>' : ''));
+        (fact || (ans ? '<div class="fact">' + text(it.answer, L, 'p') + '</div>' : ''));
     }
   });
 

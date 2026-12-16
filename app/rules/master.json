@@ -4,12 +4,16 @@
   "name": {
     "fr": "Master Parfum",
     "en": "Master Parfum",
-    "es": "Master Parfum"
+    "es": "Master Parfum",
+    "it": "Master Parfum",
+    "de": "Master Parfum"
   },
   "description": {
     "fr": "Comme au Trivial : une bonne réponse fait rejouer. Le premier à remplir ses 4 jauges (10 points chacune) devient Master Parfum.",
     "en": "Trivia style: a right answer earns another turn. The first to fill all 4 gauges (10 points each) becomes Master Parfum.",
-    "es": "Como en el Trivial: acertar da otro turno. El primero en llenar sus 4 barras (10 puntos cada una) se convierte en Master Parfum."
+    "es": "Como en el Trivial: acertar da otro turno. El primero en llenar sus 4 barras (10 puntos cada una) se convierte en Master Parfum.",
+    "it": "Come nel Trivial: una risposta giusta fa rigiocare. Il primo a riempire i suoi 4 indicatori (10 punti ciascuno) diventa Master Parfum.",
+    "de": "Wie beim Trivia-Spiel: Eine richtige Antwort bringt einen weiteren Zug. Wer zuerst alle 4 Anzeigen füllt (je 10 Punkte), wird Master Parfum."
   },
   "players": {
     "min": 1,

@@ -80,7 +80,7 @@
       '</div></header><div class="stripe"></div>' +
       '<main id="screen" class="' + (opts.cls || '') + '">' + inner + '</main>' +
       (app.overlay ? '<div class="overlay" data-action="closeOverlay"></div><aside class="sheet">' + app.overlay + '</aside>' : '') +
-      '<footer class="foot">' + esc(t('footer')) + '<br><img src="assets/logo-fragrantly-yours.png" alt="Fragrantly Yours"></footer>';
+      '<footer class="foot">' + esc(t('footer')) + (MP.content.preview ? ' · <strong>PREVIEW</strong>' : '') + '<br><img src="assets/logo-fragrantly-yours.png" alt="Fragrantly Yours"></footer>';
   }
 
   function bindShell(root) {

@@ -2,16 +2,17 @@
 
 `question-bank.json` holds every card from the French print files (31/07/2019) in one structured file that the web app can read. Each piece of text is a per-language object, so a new language is added by filling in a new key next to `fr`. The code does not change.
 
-## What is in it (v1.0.0)
+## What is in it (v1.1.0)
 
 | Card type | Items | State |
 |---|---|---|
-| Quiz, 3 categories × 10 cards × 3 levels | 90 | Answers and explanations from the BACK answer sheets. Only 9 have their question text (taken from the prototype). The other 81 are `answer_only` until the FACE PDFs arrive. |
-| Quiz, "Marques, parfums, astuces" | 3 | From the prototype only. This category had no answer sheet in the files. |
+| Quiz, 4 categories × 10 cards × 3 levels | 120 | All playable. Questions and choices from the FACE cards (`FACE/QUESTIONS QUIZ/`), answers and fun facts from the BACK answer sheets (ROSE, BLEU, VERT, and “Réponses quiz coulisses du parfum” for the yellow deck). |
 | À vos nez ! smell challenges | 21 | Complete, with pens, correct pens and facets structured. |
 | Créez un parfum | 19 | Complete targets. The answer table is in booklet p.22–23, which wasn't in the files. |
 | Carte mystère | 3 | Placeholders. Their text is on the FACE side, which is missing. |
 | Anosmie temporaire | 4 | Placeholders. Same reason. |
+
+Quiz formats: 86 multiple choice, 23 true/false, 1 yes/no, 10 open (riddles such as “Je suis…” and “name this perfume”, judged by the table). Seven questions show a photo cropped from the card.
 
 ## File layout
 
@@ -54,10 +55,11 @@ The card number `##` is the page order in the print PDF. One printed quiz card c
 ```jsonc
 {
   "type": "quiz", "category": "history", "level": "l1", "printedCard": "quiz-history-01",
-  "format": "multiple_choice" | "true_false" | null,
+  "format": "multiple_choice" | "true_false" | "yes_no" | "open",
+  "hint": null | { "fr": "S_A_ _M_R" },                    // optional clue shown under the question
   "question": { "fr": "…" },
-  "choices": [ { "id": "a", "text": { "fr": "…" } }, ... ],   // true_false uses ids "true"/"false"
-  "correct": ["b"],                                         // list, because some cards accept two answers
+  "choices": [ { "id": "a", "text": { "fr": "…" } }, ... ],   // true_false: "true"/"false", yes_no: "yes"/"no", open: null
+  "correct": ["b"],                                         // list, because some cards accept two answers; null for open
   "answer": { "fr": "Ferdinand." },                         // the answer as printed
   "explanation": { "fr": "…" } ,                            // fun fact shown after answering
   "media": null | { "image": "<path or null>", "credit": "…", "note": "…" }
@@ -74,21 +76,15 @@ The card number `##` is the page order in the print PDF. One printed quiz card c
 
 ## Flags to review
 
-The full list is in `flagDefinitions` in the JSON. These need someone to act:
+The full list is in `flagDefinitions` in the JSON. The ones left:
 
-- **question_missing (81)**: the FACE PDFs are needed (`FACE/QUESTIONS QUIZ`).
 - **content_missing (7)**: the mystery and anosmia card faces are needed.
 - **answer_missing (19)**: the create-a-perfume answers are in the booklet, p.22–23.
-- **needs_booklet (39)**: these cards point to booklet pages. The app needs that content (facet pages, the DÉFIS/SOLUTIONS tables).
-- **format_unknown (9)**: the answer has no a/b/c letter, so the question may be open-ended. Confirm on the FACE side.
-- **question_from_prototype (12)**: question text comes from the HTML prototype. Check it against the printed card.
-- **manual_fix (3)**: the text was reassembled by hand from the layout (CO₂ subscript, "XIXème" superscript, the two-answer jasmine card). The wording is unchanged.
-- **source_typo (2)**: "de ses 3 facettes" (smell-03) and "Commumément" (quiz-palette-05-l2) are kept as printed.
-- **needs_image (1)**: `quiz-palette-01-l1` needs the lavender field photo (© Albert Vieille SAS).
-- **duplicate_text (1)**: smell-05 repeats smell-02 word for word, as in the print deck.
-- **card_number_provisional (3)**: the "brands" prototype questions. Their card number is unknown.
+- **needs_booklet**: these cards point to booklet pages. The app needs that content (facet pages, the DÉFIS/SOLUTIONS tables).
+- **adapted_for_app (2)**: `quiz-palette-01-l2` (a printed list turned into 7 choices) and `quiz-palette-01-l3` (two jasmine photos: “which is which” became two choices).
+- **manual_fix**, **source_typo**, **duplicate_text**: text kept as printed, see the item.
 
-The page colours for "backstage" (yellow) and "brands" (green) come from the prototype. Only pink and blue were confirmed by the file names.
+The old prototype ids `quiz-brands-proto-l1…l3` were replaced by `quiz-brands-01-l1…l3` (each new item has `replaces`).
 
 ## Adding things
 
@@ -99,4 +95,10 @@ The page colours for "backstage" (yellow) and "brands" (green) come from the pro
 
 ## Re-running the extraction
 
-`tools/extract_answer_sheets.py <out.json>` reads the quiz answer PDFs and splits each answer box into the bold answer and the light-font explanation. `tools/build_bank.py <raw.json> <bank.json>` builds the bank. Both need `pdfplumber`. Once the FACE PDFs arrive, a third step will fill in `question` and `choices` and clear `question_missing`.
+All tools need `pdfplumber`.
+
+1. `tools/extract_answer_sheets.py <out.json> [BACK folder]` reads the four answer sheets and splits each answer box into the bold answer and the light-font fun fact.
+2. `tools/build_bank.py <raw.json> <bank.json>` builds the v1.0 bank from them (pink, blue and yellow decks).
+3. `tools/merge_face_cards.py <FACE/QUESTIONS QUIZ folder> [bank.json] [BACK folder]` adds the questions and choices from the card fronts, the green deck from its answer sheet, and the card photos into `media/`. It checks that every answer letter points at the printed answer.
+
+Day-to-day edits (new questions, fixes, translations) are easier in the back-office (`../admin/`).
