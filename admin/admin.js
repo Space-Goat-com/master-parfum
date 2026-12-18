@@ -196,7 +196,7 @@
     meta.baseBankVersion = S.bank.schemaVersion;
     meta.lastEdited = new Date().toISOString().slice(0, 10) + ' (back-office)';
     var o = { _meta: meta };
-    ['levels', 'categories', 'facets', 'perfumeFamilies', 'cardTypes', 'items'].forEach(function (k) {
+    ['levels', 'categories', 'facets', 'perfumeFamilies', 'cardTypes', 'booklet', 'items'].forEach(function (k) {
       var x = extract(S.bank[k], lang); if (x !== undefined) o[k] = x;
     });
     if (!o.items) o.items = {};
@@ -302,7 +302,7 @@
       '<button data-a="open">Open files…</button><button data-a="reload">Discard draft</button>' +
       '<button data-a="preview">Preview in game</button><button class="primary" data-a="export">Export zip</button>' +
       '<input type="file" id="files" accept=".json,application/json" multiple hidden></header>' +
-      '<nav class="tabs">' + [['items', 'Questions & cards'], ['facets', 'Facets (pens)'], ['ui', 'Interface texts'], ['langs', 'Languages'], ['checks', 'Checks'], ['help', 'Help']]
+      '<nav class="tabs">' + [['items', 'Questions & cards'], ['facets', 'Facets (pens)'], ['booklet', 'Booklet chapters'], ['ui', 'Interface texts'], ['langs', 'Languages'], ['checks', 'Checks'], ['help', 'Help']]
         .map(function (t) { return '<button data-tab="' + t[0] + '"' + (S.tab === t[0] ? ' class="on"' : '') + '>' + t[1] + '</button>'; }).join('') + '</nav>' +
       '<main id="main"></main>';
     root.querySelectorAll('[data-tab]').forEach(function (b) { b.onclick = function () { S.tab = b.dataset.tab; render(); }; });
@@ -316,7 +316,7 @@
     $('#files').onchange = function (e) {
       loadFromUploads(e.target.files).then(function (files) { absorb(files, 'your files'); touch(); render(); }, function (err) { alert(err.message); });
     };
-    ({ items: renderItems, facets: renderFacets, ui: renderUi, langs: renderLangs, checks: renderChecks, help: renderHelp })[S.tab]($('#main'));
+    ({ items: renderItems, facets: renderFacets, booklet: renderBooklet, ui: renderUi, langs: renderLangs, checks: renderChecks, help: renderHelp })[S.tab]($('#main'));
   }
 
   function langPicker() {
@@ -626,44 +626,66 @@
     };
   }
 
-  /* ----- facets (the 12 scented pens and their booklet pages) ----- */
-  function renderFacets(main) {
-    var f = S.bank.facets, keys = Object.keys(f).sort(function (a, b) { return f[a].pen - f[b].pen; });
-    var fields = [['name', 'Name', false], ['keyNotes', 'Typical notes', false], ['description', 'Description (booklet page)', true]];
-    main.innerHTML = '<div class="panel"><p class="help">What players see when they tap a facet on the “12 facets” screen. ' +
-      'Paste the text of the booklet page here. A blank line starts a new paragraph. ' +
-      'Facets flagged <code>description_draft</code> still have the provisional text written for the app: untick the box once the booklet text is in.</p>' +
-      langPicker() + keys.map(function (k) {
-        var x = f[k], draft = (x.flags || []).indexOf('description_draft') >= 0;
-        return '<h3>Pen ' + x.pen + ' · ' + esc(best(x.name)) + ' <small>(' + esc(k) + ')</small></h3>' +
-          '<div class="meta" style="max-width:520px"><div><label>Booklet page</label><input type="number" min="1" data-fp="' + esc(k) + '" value="' + esc(x.bookletPage || '') + '"></div>' +
-          '<div><label><input type="checkbox" data-fd="' + esc(k) + '"' + (draft ? ' checked' : '') + '> Provisional text (not from the booklet yet)</label></div></div>' +
-          '<table class="tx">' + head() + fields.map(function (fd) {
-            return '<tr><th class="field">' + esc(fd[1]) + '</th>' + S.showLangs.map(function (l) {
-              var v = txt(x[fd[0]], l), missing = !v && (l === src() || !!txt(x[fd[0]], src()));
-              return '<td><textarea rows="' + (fd[2] ? 8 : fd[0] === 'keyNotes' ? 2 : 1) + '" data-fk="' + esc(k) + '" data-ff="' + fd[0] + '" data-l="' + l + '"' + (missing ? ' class="missing"' : '') + '>' + esc(v) + '</textarea></td>';
-            }).join('') + '</tr>';
-          }).join('') + '</table>';
-      }).join('') + '</div>';
-    bindLangPicker(main, function () { renderFacets(main); });
-    main.querySelectorAll('[data-fk]').forEach(function (el) {
+  /* ----- facets (the 12 scented pens, one booklet page each) ----- */
+  /** Rows of LocalizedText fields × shown languages, bound to obj[field][lang]. */
+  function locRows(fields, obj, ref) {
+    return fields.map(function (fd) {
+      return '<tr><th class="field">' + esc(fd[1]) + '</th>' + S.showLangs.map(function (l) {
+        var v = txt(obj[fd[0]], l), missing = !v && (l === src() ? !fd[3] : !!txt(obj[fd[0]], src()));
+        return '<td><textarea rows="' + (fd[2] || 1) + '" data-loc="' + esc(ref) + '" data-ff="' + fd[0] + '" data-l="' + l + '"' + (missing ? ' class="missing"' : '') + '>' + esc(v) + '</textarea></td>';
+      }).join('') + '</tr>';
+    }).join('');
+  }
+  function bindLocRows(main, lookup) {
+    main.querySelectorAll('[data-loc]').forEach(function (el) {
       el.oninput = function () {
-        var x = f[el.dataset.fk], fd = el.dataset.ff, l = el.dataset.l;
+        var x = lookup(el.dataset.loc), fd = el.dataset.ff, l = el.dataset.l;
         if (!x[fd] || typeof x[fd] !== 'object') { x[fd] = {}; x[fd][src()] = null; }
         x[fd][l] = el.value || null;
         el.classList.toggle('missing', !el.value); touch();
       };
     });
+  }
+  var MARKUP_HELP = 'A blank line starts a new paragraph. <code>## Title</code> sub-heading, <code>- item</code> list, <code>&gt; quote</code>, <code>**bold**</code>, <code>*italic*</code>, <code>| a | b |</code> table rows, <code>[[image:key]]</code> a picture of the chapter.';
+  function renderFacets(main) {
+    var f = S.bank.facets, keys = Object.keys(f).sort(function (a, b) { return f[a].pen - f[b].pen; });
+    var fields = [['name', 'Name', 1], ['title', 'Page title', 1], ['lead', 'Introduction (bold)', 3], ['intro', 'Text under the photo', 3, true],
+      ['ingredients', 'Ingredients', 5], ['usage', 'How it is used', 8], ['words', 'Words to describe it', 2], ['footnote', 'Footnote (*)', 3, true]];
+    main.innerHTML = '<div class="panel"><p class="help">The page players open from “The 12 facets” (booklet pages 24–35). ' + MARKUP_HELP + '</p>' +
+      langPicker() + keys.map(function (k) {
+        var x = f[k];
+        return '<h3>Pen ' + x.pen + ' · ' + esc(best(x.name)) + ' <small>(' + esc(k) + ')</small></h3>' +
+          '<div class="meta" style="max-width:760px"><div><label>Booklet page</label><input type="number" min="1" data-fp="' + esc(k) + '" value="' + esc(x.bookletPage || '') + '"></div>' +
+          '<div><label>Pyramid</label><select data-fy="' + esc(k) + '">' + [['', '—'], ['top', 'Top note'], ['heart', 'Heart note'], ['base', 'Base note']].map(function (o) {
+            return '<option value="' + o[0] + '"' + ((x.pyramid || '') === o[0] ? ' selected' : '') + '>' + o[1] + '</option>'; }).join('') + '</select></div>' +
+          '<div><label>Photo (path in question-bank/)</label><input type="text" data-fi="' + esc(k) + '" value="' + esc(x.image || '') + '"></div></div>' +
+          '<table class="tx">' + head() + locRows(fields, x, k) + '</table>';
+      }).join('') + '</div>';
+    bindLangPicker(main, function () { renderFacets(main); });
+    bindLocRows(main, function (k) { return f[k]; });
     main.querySelectorAll('[data-fp]').forEach(function (el) {
       el.oninput = function () { var n = parseInt(el.value, 10); if (n > 0) f[el.dataset.fp].bookletPage = n; else delete f[el.dataset.fp].bookletPage; touch(); };
     });
-    main.querySelectorAll('[data-fd]').forEach(function (el) {
-      el.onchange = function () {
-        var x = f[el.dataset.fd];
-        x.flags = (x.flags || []).filter(function (g) { return g !== 'description_draft'; });
-        if (el.checked) x.flags.push('description_draft');
-        touch();
-      };
+    main.querySelectorAll('[data-fy]').forEach(function (el) { el.onchange = function () { if (el.value) f[el.dataset.fy].pyramid = el.value; else delete f[el.dataset.fy].pyramid; touch(); }; });
+    main.querySelectorAll('[data-fi]').forEach(function (el) { el.oninput = function () { if (el.value) f[el.dataset.fi].image = el.value; else delete f[el.dataset.fi].image; touch(); }; });
+  }
+
+  /* ----- booklet chapters (first pages of the booklet) ----- */
+  function renderBooklet(main) {
+    var chs = (S.bank.booklet && S.bank.booklet.chapters) || [];
+    var byId = function (id) { return chs.filter(function (c) { return c.id === id; })[0]; };
+    main.innerHTML = '<div class="panel"><p class="help">The chapters shown under “The booklet”, in this order. ' + MARKUP_HELP +
+      ' Picture captions (alt text) are read aloud by screen readers.</p>' + langPicker() + chs.map(function (ch) {
+        var imgs = ch.images || {};
+        return '<h3>' + esc(best(ch.title)) + ' <small>(' + esc(ch.id) + ', p. ' + esc(ch.pages || '') + ')</small></h3>' +
+          '<table class="tx">' + head() + locRows([['title', 'Title', 1], ['text', 'Text', 18]], ch, ch.id) +
+          Object.keys(imgs).map(function (k) { return locRows([['alt', 'Picture “' + k + '” (' + imgs[k].src + ')', 2]], imgs[k], ch.id + '::' + k); }).join('') +
+          '</table>';
+      }).join('') + '</div>';
+    bindLangPicker(main, function () { renderBooklet(main); });
+    bindLocRows(main, function (ref) {
+      var p = ref.split('::'), ch = byId(p[0]);
+      return p[1] ? ch.images[p[1]] : ch;
     });
   }
 

@@ -33,63 +33,101 @@
   "facets": {
     "citrus": {
       "name": "Citrus",
-      "keyNotes": "Lemon, bergamot, orange, mandarin, grapefruit, lime",
-      "description": "The citrus facet, also called hesperidic, brings together the cold-pressed essences of citrus peel. Sparkling, bright and fresh, it gives a perfume its first burst.\n\nVery volatile, it shows mostly as a top note: the first impression of a perfume, the one of eaux de Cologne and fresh fragrances."
+      "title": "citrus facet",
+      "lead": "A “cologne” facet that evokes a walk through an orange grove: an accord of bergamot, lemon and mandarin, zesty, sparkling and full of energy. It can recall eaux de Cologne.",
+      "intro": "It is also called the hesperidic facet:\n\nHesperidic comes from Greek mythology: the garden of the Hesperides sheltered the trees with golden apples, which were orange trees.",
+      "ingredients": "Bergamot, lemon, mandarin, orange, petitgrain (essence from the twigs and leaves of the bitter orange tree), citron, grapefruit, yuzu, calamansi, finger lime, verbena (verbena is not a citrus fruit but a plant; its scent is hesperidic, so it is placed in this facet)…",
+      "usage": "This facet is found in the top notes.\n\nThese raw materials are usually intense but very fleeting.\n\nIt is the base of fresh waters and eaux de Cologne, to which aromatic, chypre* and/or floral facets are added.",
+      "words": "Fresh, sparkling, joyful, invigorating, tangy, lively, sunny, discreet…",
+      "footnote": "chypre: the chypre facet (also a family) takes its name from the perfume Chypre by Coty (1917). It contained an accord of raw materials that became the base of chypre perfumes (bergamot, rose/jasmine, geranium, oakmoss, patchouli, labdanum), with very glamorous connotations."
     },
     "green": {
       "name": "Green",
-      "keyNotes": "Cut grass, galbanum, violet leaf, blackcurrant bud, crushed leaves",
-      "description": "The green facet evokes living nature: freshly cut grass, stems and leaves crushed between the fingers. It is lively, sometimes slightly bitter.\n\nIt is found mostly in the top and heart notes, to bring freshness and a natural feel to a perfume."
+      "title": "green facet",
+      "lead": "A lively, vegetal facet that evokes freshly cut grass and crushed leaves.",
+      "ingredients": "Galbanum, blackcurrant bud, hyacinth, violet, rhubarb, cut grass (cis-3-hexenol, a molecule naturally present in most plants)…",
+      "usage": "This facet is found in the top notes.\n\nGreen perfumes came into fashion after the Second World War, celebrating a feeling of freedom and lightness of living with more spring-like fragrances, a sign of renewal: fragrances with dynamic green notes and hints of nature in bloom.\n\nThe ecological awareness of the early 21st century brought green fragrances back into fashion.",
+      "words": "natural, fresh, young, dynamic, zingy, vegetal, florist’s shop, spring-like, light, crisp, discreet…"
     },
     "aquatic": {
       "name": "Aquatic",
-      "keyNotes": "Sea spray, sea air, seaweed, fresh water, ozonic notes",
-      "description": "The aquatic (or marine) facet recalls a walk by the sea: salty air, sea spray, the coolness of water. It does not exist in nature as an essence: synthetic molecules recreate it.\n\nIt appeared in the 1990s and gives a feeling of cleanliness, space and freedom."
+      "title": "aquatic facet",
+      "lead": "A salty aquatic accord. A light smell of seaweed evoking a walk on an ocean beach, when sea spray caresses your face.",
+      "ingredients": "Although a few seaweed absolutes exist, perfumers mostly use synthetic molecules: calone (the first marine note in the history of perfumery, created in 1966), helional (more aquatic than marine, less “iodine-like”)…",
+      "usage": "The marine/aquatic facet came into fashion in the 1990s. A new generation of “waters” was born. With attention turning to protecting the planet, people felt a need for nature, fulfilment and purification through water (the rise of spas).\n\nA new approach to pure freshness appeared in both women’s and men’s perfumery, with marine and aquatic notes.",
+      "words": "marine, iodine, salty, aquatic, transparent, fresh, natural, sporty, invigorating, bracing, seaside scents, sea breeze, seaweed, oysters, lake, freshwater waterfall…"
     },
     "aromatic": {
       "name": "Aromatic",
-      "keyNotes": "Lavender, rosemary, thyme, clary sage, mint, basil, bay leaf",
-      "description": "The aromatic facet gathers aromatic and medicinal plants, those of the medieval herb garden and the Mediterranean scrubland: lavender, rosemary, thyme, sage…\n\nFresh and herbal, often linked to a feeling of cleanliness, it is very present in men’s perfumes (fougères) and eaux de Cologne."
+      "title": "aromatic facet",
+      "lead": "An accord of aromatic plants evoking freshness, well-being and purity.",
+      "ingredients": "Lavender, lavandin, rosemary, camphor, clary sage, mugwort, mint, anise, thyme, basil…",
+      "usage": "The aromatic facet is one of the oldest in the history of perfumery. In Antiquity, these aromatic herbs were believed to have divine powers.\n\nIn the Middle Ages, these medicinal plants flourished in the monasteries’ “gardens of simples” (“simple” because one plant matched one ailment), which the monks turned into herbal teas, decoctions and other healing elixirs. The aromatic facet entered perfumery through aftershaves, for the antiseptic and soothing properties of its ingredients. It logically became a classic base of men’s perfumes: a sensation that is both fresh and virile.",
+      "words": "Clean, herbal sachets, garrigue, rustic, maquis, Provence, energising, toning, soothing, purifying, medicinal, camphorous…"
     },
     "spicy": {
       "name": "Spicy",
-      "keyNotes": "Pepper, cinnamon, clove, cardamom, ginger, nutmeg",
-      "description": "The spicy facet comes from the spices of the old trade routes to the Indies. It can be fresh and peppery (pepper, ginger, cardamom) or warm and enveloping (cinnamon, clove, nutmeg).\n\nUsed in small touches, it livens up an accord and adds character and sensuality."
+      "title": "fresh spicy facet",
+      "lead": "An accord of fresh spices, lively and full of drive. An invitation to an exotic journey.",
+      "ingredients": "There are warm spices (cinnamon, clove, nutmeg, ginger, black pepper) and fresh spices (cardamom, ginger, coriander…). This pen is an accord of fresh spices.",
+      "usage": "Used in medicine and cooking, spices were long considered goods of mysterious origin, and they were the source of a very lucrative trade.\n\nThe fresh spicy facet brings a brightness similar to citrus freshness, but instead of a tangy touch it brings a slightly piquant, exotic liveliness.",
+      "words": "Piquant, incisive, fresh, lively, exotic, aphrodisiac, spicy, assertive, biting, bracing, appetising…"
     },
     "floral": {
       "name": "Floral",
-      "keyNotes": "Rose, peony, jasmine, orange blossom, tuberose, lily of the valley",
-      "description": "The floral facet is the heart of perfumery: rose, jasmine, peony, orange blossom… A single romantic bouquet or a whole rose garden.\n\nIt shows mostly as a heart note, the dominant note that gives a perfume its personality. It is the most widely used family in perfumery."
+      "title": "floral facet",
+      "lead": "An innocent, romantic note built around an airy rose dressed with fruity facets (blackcurrant, raspberry).",
+      "ingredients": "Floral notes contain several facets. This pen is the rosy floral facet (rose, peony…), with the delicate scent of a romantic bouquet.\n\nThere are other floral facets: spring floral (with green hints of lily of the valley, hyacinth, violet leaf…), white flowers (heady flowers such as jasmine, orange blossom, tuberose…), spicy floral (carnation, lily…), solar floral (ylang-ylang, tiaré, frangipani…).",
+      "usage": "Floral facets are used in the heart notes and shape a perfume’s personality.\n\nFloral perfumes make up most of the perfumes sold in the world. In Western culture, since the last century, most floral perfumes have been considered exclusively feminine. In the Middle East, however, men greatly appreciate rose, for example.",
+      "words": "Flowery, romantic bouquet, luminous, feminine, graceful, voluptuous, elegant, delicate, tender, soft, discreet, subtle, refined, seductive…"
     },
     "fruity": {
       "name": "Fruity",
-      "keyNotes": "Strawberry, raspberry, peach, apple, pear, blackcurrant, red berries",
-      "description": "The fruity facet evokes juicy, delicious fruit: strawberry, raspberry, peach, apple, pear… Apart from citrus, fruits give no essence: their smells are recreated with accords and molecules.\n\nCheerful and colourful, it brings joy and youth to a perfume."
+      "title": "fruity facet",
+      "lead": "A colourful cocktail of ripe red berries, or a spoonful of jam stolen from the still-warm pan…",
+      "ingredients": "Fruity notes contain several facets. This pen is the red-berry fruity facet (strawberry, pomegranate, raspberry).\n\nThere are other fruity facets: orchard fruits (apple, pear, peach, fig, plum…), water fruits (melon, watermelon…), tropical fruits (passion fruit, mango, pineapple, coconut…). Some natural raw materials also have fruity notes without being fruits, such as osmanthus, a small Chinese flower with apricot accents.",
+      "usage": "Fruity facets are usually found in the heart notes, to “dress” another note (floral, gourmand…).\n\nAs appetising as they may be, most fruits are full of water and cannot give an essence. Their smell must therefore be reproduced in the laboratory with synthetic raw materials. Starting in Brazil, where fruity notes are very popular, fruity floral perfumes have set the trend in recent decades, alongside gourmand perfumes.",
+      "words": "Fruity, jam, sweets, juicy, pulpy, appetising, tempting, soft, colourful, delicious, sweet, succulent, tasty, joyful, velvety, sunny, summer cocktail, comforting childhood…"
     },
     "woody": {
       "name": "Woody",
-      "keyNotes": "Cedar, sandalwood, vetiver, patchouli, guaiac wood",
-      "description": "The woody facet gathers woods and roots: dry cedar, creamy sandalwood, earthy and smoky vetiver, dark patchouli.\n\nWarm and long-lasting, it often forms the base note: it stays on the skin for a long time and gives the perfume its staying power and depth."
+      "title": "woody facet",
+      "lead": "A woody sensation combining the softness of cedar shavings and the nervous energy of vetiver roots. The comfort of a chalet, the warmth of a sauna…",
+      "ingredients": "Woody notes contain several facets. This pen is the dry-wood facet (cedar, vetiver, pine).\n\nThere are other woody facets: warm woods (sandalwood, cashmeran®…), smoky/leathery woods (guaiac, Lebanon cedar, oud), forest floor (patchouli, oakmoss), powdery wood (iris: the iris rhizome is used).",
+      "usage": "The woody facet can sit on the border between heart notes and base notes, depending on the raw materials. But in general these notes warm the perfume from the base. Used since Antiquity, woods were burned during religious ceremonies. They are intense, deep notes. They are also an olfactory family of their own. Woody perfumes tend to be confined to men, but these warm, intense notes can perfectly well be unisex.",
+      "words": "warm, intense, comfortable, reassuring, round, noble, pencil shavings, sauna, refined, muted…"
     },
     "mystic": {
       "name": "Mystic",
-      "keyNotes": "Incense, myrrh, frankincense (olibanum), benzoin, smoky notes",
-      "description": "The mystic facet is that of the sacred resins: incense, myrrh, frankincense. Since Antiquity they have been burned in temples to speak to the gods; the word perfume even comes from the Latin per fumum, “through smoke”.\n\nSmoky, resinous and deep, it gives a spiritual and mysterious dimension to a perfume."
+      "title": "mystic facet",
+      "lead": "A mystic accord that recalls the smell of a church filled with incense smoke.",
+      "ingredients": "The mystic facet comes from what perfumers call balsamic notes: notes from balsams (Peru balsam, Tolu balsam), resins (incense/frankincense, myrrh, benzoin, styrax) and gums (opoponax). These materials come from trees whose trunks are cut so that the thick, sticky sap/resin flows out and hardens in the air.",
+      "usage": "Since the dawn of time, resins have been burned to communicate with the gods, their smoke rising to the heavens.\n\nIn Ancient Egypt, pharaohs were embalmed with strips of cloth soaked in a resinous mixture, to keep the body from decaying on its journey to the world of the gods.\n\nMyrrh and frankincense are two of the three gifts offered to the infant Jesus. This facet is generally used in amber/oriental perfumes, giving them both mystery and sensuality.",
+      "words": "mystic, mysterious, intense, religious, sensual, warm, oriental, chiaroscuro, spiritual, sacred, penetrating…"
     },
     "amber": {
       "name": "Amber",
-      "keyNotes": "Vanilla, benzoin, labdanum, tonka bean, balsams, resins",
-      "description": "The amber (or oriental) facet evokes the typical notes of the Middle East: warm, sweet, powdery and enveloping. The traditional amber accord combines vanilla, balsams and labdanum.\n\nVery long-lasting, it sits in the base note and brings sensuality and mystery, especially to evening perfumes."
+      "title": "amber facet",
+      "lead": "A soft amber accord where the sensual roundness of vanilla notes blends with the voluptuous warmth of the Orient.",
+      "ingredients": "Patchouli, vanilla, sandalwood, cistus labdanum, ambergris, myrrh, ambroxan®…",
+      "usage": "The amber facet is used in so-called oriental perfumes, in reference to the accords traditionally used in Arabic perfumery, where ambergris was one of the key ingredients. This fragrant material comes from a sperm whale concretion which, after floating on the sea where salt and sun dry it, turns into a kind of grey stone with a warm, animal smell. Ambergris must not be confused with yellow amber, a fossil resin used in jewellery that has no smell at all. The confusion comes from the colour of amber resin, which is still used to illustrate the amber accord… Ambergris is rare and costly, so it is often replaced by synthetic materials such as ambroxan®…\n\nThe amber facet brings warmth, softness and sensuality to the base notes.",
+      "words": "sensual, warm, voluptuous, oriental, carnal, enveloping, soft, opulent, animal, round, sexy, velvety, bewitching, intoxicating, aphrodisiac…"
     },
     "gourmand": {
       "name": "Gourmand",
-      "keyNotes": "Caramel, burnt sugar, candy floss, praline, chocolate, cake",
-      "description": "The gourmand facet makes you want to take a bite: caramel, burnt sugar, candy floss, cake, praline… It recalls childhood treats and pastry shops.\n\nIt appeared in the 1990s, is round and comforting, and often sits in the base note."
+      "title": "gourmand facet",
+      "lead": "A comforting accord of melted sugar that takes us straight back to childhood.",
+      "ingredients": "The gourmand facet contains several types of notes. This pen is the caramel gourmand facet, reproduced with synthetic molecules such as ethyl maltol, which evoke caramel, candy floss, toffee apples, tarte tatin, soft caramels…\n\nOther gourmand notes can be candied fruit, roasted nuts (almond, toasted hazelnut), dried fruit (date, fig…), mocha (coffee, chocolate, cream), gingerbread (honey, cinnamon, anise…), biscuits (butter, vanilla…), warm milk…",
+      "usage": "The gourmand facet brings comfort through its childhood-memory side, and also a certain “sexy” sensuality through its appetising side.\n\nGourmand (fruity) notes began to be used in the early 20th century thanks to newly discovered synthetic notes (evoking plum, peach, vanilla…). But it was above all from the 1990s, with synthetic materials recalling caramel, that the facet truly exploded, to the point of creating a new olfactory family. Thierry Mugler launched this trend of “gourmand” perfumes with Angel in 1992, a leader that was widely followed. Gourmand perfumes are still the leading trend in perfumery today.",
+      "words": "appetising, round, caramel, sweet, reassuring, soft, sensual, sexy, mellow, delicious, comforting, opulent, exquisite, tasty, succulent…"
     },
     "powdery": {
       "name": "Powdery",
-      "keyNotes": "Iris, violet, heliotrope, white musk, rice powder",
-      "description": "The powdery facet recalls rice powder, old-fashioned make-up and the softness of clean skin. Iris, violet and heliotrope are its typical notes.\n\nTender, elegant and reassuring, it softens a floral accord and makes the perfume last on the skin."
+      "title": "powdery facet",
+      "lead": "A powdery accord that reassures with its delicacy and softness, like the scent of old-fashioned rice powder.",
+      "ingredients": "Rose, violet, iris, rice, white musks…",
+      "usage": "The powdery facet rounds off and softens floral, woody or oriental perfumes. Its talc-like, musky notes give a velvety-skin effect. Synthetic musks, also called white musks, bring this transparent, cottony, reassuring, “cocooning” effect. The rosy violet note evokes the slightly retro side of old-fashioned face powders. Very tender, soft and intimate notes.",
+      "words": "Tender, velvety, cottony, enveloping, reassuring, musky, round, pure, comforting, intimate, sensual, cocooning, subtle, delicate, caress, rice powder…"
     }
   },
   "perfumeFamilies": {
@@ -127,6 +165,57 @@
     },
     "anosmia": {
       "name": "Temporary anosmia"
+    }
+  },
+  "booklet": {
+    "chapters": {
+      "foreword": {
+        "title": "Foreword",
+        "text": "**Giving the 5th sense back its rightful place and diving into the world of perfume while having fun: that is the aim of Master Parfums®, educational games for everyone that “let you in on perfume” while stimulating your sense of smell and your creativity.**\n\nWe live in an over-perfumed world and, paradoxically, smell is our most under-used sense. Yet perfume, invisible and a source of irresistible emotions, intrigues us.\n\nToday, consumers drowning in a flood of new launches that all seem alike have lost their bearings.\n\nAnd training sales advisers on these many new launches takes priority over what should be the basis of their expertise: perfume culture. This partly explains the rise of alternative perfumery, called niche or confidential perfumery…\n\nA perfume lover since childhood, with 20 years of experience in international training for major perfume companies, I love juggling with passion between the world of perfume, its culture and its brands.\n\nSo I thought: since perfume culture struggles to reach perfume shops, why not deliver it straight to perfume lovers?\n\nI felt I had a mission: to make perfume education simple, to share its culture with everyone.\n\nThat is how I decided to create a collection of educational games for perfume lovers, beginners or connoisseurs, passionate or not yet.\n\nThey will let beginners learn about perfume culture, and the others test their knowledge, and maybe even deepen it.\n\nSo, shall I let you in on perfume?…\n\n*Anne-Laure Hennequin*"
+      },
+      "fifth-sense": {
+        "title": "The 5th sense, the fifth wheel…",
+        "text": "## An over-perfumed world?\n\nEverything around us is perfumed, nothing escapes it: from toiletries to car parks, from the underground to shops, our nose is constantly stimulated, sometimes even saturated.\n\nBody odour, for its part, remains a factor in human relationships that interests many people: whatever their income and their reasons, most people wear perfume…\n\n## The most forgotten sense…\n\nWithout olfactory education, smell is mostly used passively and almost always involuntarily, since the nose is also the organ we breathe with!\n\nProof of this: from childhood, schools teach us visual arts, music and singing, literature, drama, sometimes cooking, but there are no lessons on perfume and smells…\n\nEvery year schools check our sight, our hearing (at medical check-ups), our touch (through manual activities), but what about smell?…\n\nSome schools have recently opened up to taste, but only a few workshops on smell have been offered… far from the interest the other senses can raise.\n\n[[image:perfume-hand]]\n\n## An underestimated sense…\n\nAnd yet, without smell, life can become very dull: more smell means more taste, more emotions created by smells that give us great inner pleasure.\n\n“Nothing tastes of anything any more.” That is what people with anosmia say after an accident or an illness. Not only do they lose many pleasures and sensations, but not being able to smell certain odours can also cause accidents that can be fatal (smoke, burning, gas, spoiled food…).",
+        "images": {
+          "perfume-hand": {
+            "alt": "A hand sprays a perfume, surrounded by coloured swirls."
+          }
+        }
+      },
+      "smell": {
+        "title": "The sense of smell",
+        "text": "## The 2 pathways of smell\n\n**The orthonasal pathway: through the nostrils.** Odour molecules in the air we breathe travel up through the nostrils to the olfactory epithelium, where a relay of information to the brain begins, to analyse what we smell.\n\n**The retronasal pathway: through the back of the throat.** Taste lets us tell flavours apart (sweet, salty, sour, bitter, umami), as well as the temperature and texture of what we put in our mouth. The odorous compounds of what we chew pass through the back of the throat (pharynx) and rise into the nose up to the olfactory epithelium: this is called retro-olfaction. When our nose is blocked, it is hard to recognise the aromas of what we eat or drink.\n\n[[image:olfaction]]\n\n**The olfactory epithelium**, at the top of the nasal cavity (between the eyes), is also called the “olfactory mucosa” because it is covered with mucus (the mucus that runs from our nose when we have a cold).\n\nIt contains **the olfactory neurons**, whose role is to:\n\n- capture odour molecules (with their cilia)\n- recognise odour molecules (with their olfactory receptors)\n- translate the chemical message of odour molecules into a nerve message the brain can understand\n- send these messages to the olfactory bulb in the brain\n\nThere are about 5 million olfactory neurons in the human olfactory mucosa!\n\n## The olfactory journey in the brain\n\nAs soon as the odour molecules are caught by the olfactory cilia, a relay race begins: the olfactory message passes through several “hands” before it can be consciously recognised. This race lasts no more than 1 second!\n\n**Step 1: the olfactory bulb**\n\n> “I can smell…”\n\nOdour molecules are caught on the cilia of the olfactory mucosa. Once the chemical message has been translated into a nerve impulse, it is carried to the olfactory bulb, which reads the “barcode” (nerve impulse) sent by the neurons and creates an olfactory identity card.\n\nThen the neurons of the olfactory bulb send this “olfactory identity card” to the olfactory cortex…\n\n**Step 2: the olfactory cortex**\n\n> “Mmmm! I like it! It reminds me of something… it’s on the tip of my tongue!”\n\nIt is part of the limbic system, the seat of emotions and instinctive behaviour. It is a “non-conscious” area: we notice something (sensations, emotions) but cannot analyse it yet.\n\n**Step 3: the orbitofrontal cortex**\n\n> “Of course, that’s it!!!”\n\nThis is the part of the brain where we become aware of our sensations, can analyse them and give them a name.\n\n## Emotion comes before recognition\n\nSmell is said to be a “primary” sense because it is directly linked to emotions. And since the nose is the same organ we breathe and smell with, we cannot escape it: if we stop breathing, we die! Our sense of smell is therefore constantly stimulated.",
+        "images": {
+          "olfaction": {
+            "alt": "Cross-section of the head: olfactory bulb, olfactory epithelium, olfactory cilia, orthonasal and retronasal pathways."
+          }
+        }
+      },
+      "history": {
+        "title": "Perfume through the ages",
+        "text": "Perfume has been part of human life since the dawn of time.\n\nThe word perfume comes from the Latin **per fumum** (through smoke), because perfume was first used by burning incense, nearly 7,000 years BC.\n\nThen came oils and ointments made from flowers, aromatic plants and resins, which perfumed skin and hair, but were also used to embalm the dead and to perfume statues to glorify the gods.\n\n[[image:egypt-1]]\n\nThe principle of distillation, which made it possible to produce plant and flower waters, was created around 3500 BC by the Arabs, who invented the alembic. Great explorers and crusaders brought new raw materials back to Europe, enriching the perfumer’s palette, and perfume as we know it developed in the Middle Ages with the use of alcohol.\n\nThe role of perfume has changed over the ages and followed socio-cultural trends, as an integral part of people’s customs.\n\nAfter long being a luxury made for the elite in small quantities, perfume became widely available with the European industrial revolution at the end of the 19th century.\n\nScientific progress uncovered new molecules, large factories made it possible to produce fragrances and bottles in greater quantities, and advertising promoted perfumes to a new clientele.\n\n[[image:egypt-2]]\n\nIn the 1980s, globalisation spread the use of perfume all over the world and made it possible to discover and share different styles of fragrance, raw materials and ways of wearing perfume.\n\nEven if perfume is not used or appreciated in the same way from one culture to another, it is present everywhere, in different forms, styles and intensities.\n\nWhether it is seen as a personal scent, a reassuring comfort blanket, a way to stand out, to seduce, to relax, to heal, to worship, or simply as part of a healthy lifestyle, perfume has always been an integral part of our lives and our history.",
+        "images": {
+          "egypt-1": {
+            "alt": "Egyptian fresco: a woman smells a lotus flower."
+          },
+          "egypt-2": {
+            "alt": "Egyptian fresco: two women holding lotus flowers."
+          }
+        }
+      },
+      "construction": {
+        "title": "How a perfume is built",
+        "text": "Like a composer who first creates the music in their mind, the perfumer composes the fragrance with notes (the raw materials/smells). They assemble these notes to create accords (accords/facets). And from the way these facets are combined comes the style (olfactory family) of the composition.\n\n## Pyramid and olfactory facets\n\nWhile a musician composes from a score, a perfumer builds perfumes from a diagram shaped like a pyramid. This pyramid, called **“the olfactory pyramid”**, shows how a perfume is composed according to how its smell evolves over time.\n\nThe way this pyramid is arranged gives a fragrance its relief and a perfume its personality.\n\nJust as a painter uses lighter colours to bring light and darker ones to bring shadow and depth, the perfumer uses the different intensities and the persistence of materials to give relief to perfumes.\n\nThe pyramid has 3 parts: the top note, the heart note and the base note (see the chapter “The olfactory pyramid”).\n\n## Olfactory families\n\nTo give us landmarks, fragrances are sorted into categories called “olfactory families”.\n\nTo continue the music allegory, the olfactory family could be compared to the style of a piece. In an instant, our ear can tell Latin music from Arabic music or Asian music… In the same way, with a little practice, we can easily recognise an oriental, floral or woody perfume…\n\nFacets, or sub-families, can be compared to the rhythm of the music. In Latin music, we can tell a salsa from a samba or a tango by their rhythm and instruments. In the same way, a floral perfume can have a fruity facet: it is then called a fruity FLORAL. If it has a woody facet, it is a woody FLORAL.\n\nDepending on the chosen rhythm, the composer creates melodies by assembling different notes, accords and facets. This is the personal, unique touch of the work.\n\nThere is an official academic classification in 7 olfactory families (that of the Société Française des Parfumeurs), but today there are many variations of this original classification.\n\nThe classification below is a simplified version with five families. It uses simple, evocative words that are easy to understand and to imagine as smells. Depending on the facets chosen to compose the perfume, these families can be described with adjectives.\n\n| Fresh | Floral | Woody | Gourmand | Oriental |\n| Sparkling | Fresh | Fresh | Fruity | Fresh |\n| Natural | Aquatic | Dry | Caramel | Floriental (floral + oriental) |\n| Sporty | Fruity | Enveloping | Creamy | Gourmand |\n| Clean | Romantic | | | Enveloping |\n| | Sensual | | | |"
+      },
+      "pyramid": {
+        "title": "The olfactory pyramid",
+        "text": "## Top note\n\n- Gives the first impression of the perfume.\n- These facets are noticed from the very first moments and for about 30 minutes, then they gradually evaporate.\n- These are fresh facets.\n\n## Heart note\n\n- Gives the perfume its “trail” (sillage).\n- These facets are noticed from the first moments and for up to 3 to 5 hours, depending on the materials used.\n- These facets give the perfume its body.\n\n## Base note\n\n- Gives the perfume depth and staying power.\n- These facets can be smelled for days.\n- These are warmer facets.\n\n## The 12 facets in the pyramid\n\n[[image:pyramid-facets]]",
+        "images": {
+          "pyramid-facets": {
+            "alt": "The 12 facets placed in the pyramid: citrus, green, aquatic and aromatic at the top; spicy, floral, fruity and woody in the heart; mystic, amber, gourmand and powdery at the base."
+          }
+        }
+      }
     }
   },
   "items": {

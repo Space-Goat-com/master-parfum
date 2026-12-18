@@ -52,8 +52,11 @@ def main() -> int:
         files[rel] = read_json(rel)
 
     media = {}
-    for item in bank["items"].values():
-        img = (item.get("media") or {}).get("image")
+    images = [(item.get("media") or {}).get("image") for item in bank["items"].values()]
+    images += [f.get("image") for f in bank.get("facets", {}).values()]
+    for ch in (bank.get("booklet") or {}).get("chapters", []):
+        images += [im.get("src") for im in (ch.get("images") or {}).values()]
+    for img in images:
         if img:
             key = c["mediaBase"] + img
             src = APP / key

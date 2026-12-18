@@ -66,194 +66,296 @@
     "citrus": {
       "pen": 1,
       "bookletPage": 24,
+      "pyramid": "top",
+      "image": "media/booklet/facets/citrus.jpg",
       "name": {
         "fr": "Agrumes"
       },
-      "keyNotes": {
-        "fr": "Citron, bergamote, orange, mandarine, pamplemousse, citron vert"
+      "title": {
+        "fr": "facette agrumes"
       },
-      "description": {
-        "fr": "La facette agrumes, aussi appelée hespéridée, réunit les essences pressées à froid du zeste des agrumes. Pétillante, lumineuse et fraîche, elle donne l’élan du départ.\n\nTrès volatile, elle s’exprime surtout en note de tête : c’est la première impression d’un parfum, celle des eaux de Cologne et des parfums frais."
+      "lead": {
+        "fr": "Une facette « cologne » qui évoque une promenade dans une orangeraie, un accord bergamote, citron, mandarine, zesté, pétillant, et pleine d’énergie. Peut rappeler les eaux de Cologne."
       },
-      "flags": [
-        "description_draft"
-      ]
+      "intro": {
+        "fr": "On parle de facette hespéridée :\n\nHespéridé tient son origine de la mythologie grecque : le jardin des Hespérides abritait les arbres aux pommes d’or qui étaient des orangers."
+      },
+      "ingredients": {
+        "fr": "Bergamote, citron, mandarine, orange, petit grain (essence des rameaux et feuilles de bigaradier, l’oranger amer), cédrat, pamplemousse, yuzu, kalamanzi, citron caviar, verveine (même si la verveine n’est pas un agrume mais une plante, son parfum est hespéridé et on la place donc dans cette facette)…"
+      },
+      "usage": {
+        "fr": "On trouve cette facette dans les notes de tête.\n\nCes matières premières sont en général intenses mais très fugaces.\n\nC’est la base des Eaux fraîches et des Eaux de Cologne où on leur ajoute des facettes aromatiques, chyprées*, et/ou florales."
+      },
+      "words": {
+        "fr": "Frais, pétillant, joyeux, revigorant, acidulé, vif, ensoleillé, discret, …"
+      },
+      "footnote": {
+        "fr": "chyprée : la facette (aussi famille) chyprée tient son nom du parfum Chypre de Coty (1917). Il intégrait un accord de matières premières qui est devenue la base des parfums chyprés (bergamote, rose/jasmin, géranium, mousse de chêne, patchouli, labdanum) aux connotations très glamour."
+      }
     },
     "green": {
       "pen": 2,
       "bookletPage": 25,
+      "pyramid": "top",
+      "image": "media/booklet/facets/green.jpg",
       "name": {
         "fr": "Verte"
       },
-      "keyNotes": {
-        "fr": "Herbe coupée, galbanum, feuille de violette, bourgeon de cassis, feuilles froissées"
+      "title": {
+        "fr": "facette verte"
       },
-      "description": {
-        "fr": "La facette verte évoque la nature vivante : l’herbe fraîchement coupée, les tiges et les feuilles froissées entre les doigts. Elle est vive, parfois un peu amère.\n\nOn la trouve surtout en note de tête et de cœur, pour donner de la fraîcheur et du naturel à un parfum."
+      "lead": {
+        "fr": "Une facette vive et végétale qui évoque l’herbe fraîchement coupée et la feuille froissée."
       },
-      "flags": [
-        "description_draft"
-      ]
+      "ingredients": {
+        "fr": "Galbanum, bourgeon de cassis, jacinthe, violette, rhubarbe, herbe coupée (Cis-3 hexenol, molécule présente naturellement dans la plupart des plantes)…"
+      },
+      "usage": {
+        "fr": "On trouve cette facette dans les notes de tête.\n\nLes parfums verts ont commencé à être en vogue après la deuxième guerre mondiale célébrant un air de liberté et de légèreté de vivre avec des fragrances plus printanières, signe d’un renouveau : des fragrances aux notes dynamiques et vertes, aux accents de nature en éclosion.\n\nLa conscience écologique du début du XXIème siècle a remis les fragrances vertes au goût du jour."
+      },
+      "words": {
+        "fr": "naturel, frais, jeune, dynamique, fusant, végétal, odeur de fleuriste, printanier, léger, croquant, discret…"
+      }
     },
     "aquatic": {
       "pen": 3,
       "bookletPage": 26,
+      "pyramid": "top",
+      "image": "media/booklet/facets/aquatic.jpg",
       "name": {
         "fr": "Aquatique"
       },
-      "keyNotes": {
-        "fr": "Embruns, air marin, algues, eau fraîche, notes ozoniques"
+      "title": {
+        "fr": "facette aquatique"
       },
-      "description": {
-        "fr": "La facette aquatique (ou marine) rappelle une promenade en bord de mer : l’air iodé, les embruns, la fraîcheur de l’eau. Elle n’existe pas dans la nature sous forme d’essence : ce sont des molécules de synthèse qui la recréent.\n\nApparue dans les années 1990, elle donne une sensation de propreté, d’espace et de liberté."
+      "lead": {
+        "fr": "Un accord aquatique salé. Une légère odeur d’algues évoquant une promenade sur une plage au bord de l’océan, quand les embruns caressent le visage."
       },
-      "flags": [
-        "description_draft"
-      ]
+      "ingredients": {
+        "fr": "Même s’il existe quelques absolues d’algues, en parfumerie on utilise surtout des molécules de synthèse : calone (première note marine de l’histoire de la parfumerie, cette molécule a été créée en 1966), hélional (plus aquatique que marin, moins « iodé »)…"
+      },
+      "usage": {
+        "fr": "La facette marine/aquatique a commencé à être en vogue dans les années 1990. Une nouvelle génération d’Eaux voit le jour. L’attention étant tournée vers la protection de la planète, on constate un besoin de nature, de plénitude, de purification par l’eau (développement des spas).\n\nUne nouvelle approche de la fraîcheur pure fait son apparition en parfumerie tant féminine que masculine avec des notes marines et aquatiques."
+      },
+      "words": {
+        "fr": "marin, iodé, salé, aquatique, transparent, frais, naturel, sport, revigorant, vivifiant, senteurs de bord de mer, de brise marine, algues, huîtres, lac, cascade d’eau douce…"
+      }
     },
     "aromatic": {
       "pen": 4,
       "bookletPage": 27,
+      "pyramid": "top",
+      "image": "media/booklet/facets/aromatic.jpg",
       "name": {
         "fr": "Aromatique"
       },
-      "keyNotes": {
-        "fr": "Lavande, romarin, thym, sauge sclarée, menthe, basilic, laurier"
+      "title": {
+        "fr": "facette aromatique"
       },
-      "description": {
-        "fr": "La facette aromatique rassemble les plantes aromatiques et médicinales, celles du jardin des simples médiéval et de la garrigue : lavande, romarin, thym, sauge…\n\nFraîche et herbacée, souvent associée à une idée de propreté, elle est très présente dans les parfums masculins (les fougères) et les eaux de Cologne."
+      "lead": {
+        "fr": "Un accord de plantes aromatiques évoquant fraîcheur, bien-être, et pureté."
       },
-      "flags": [
-        "description_draft"
-      ]
+      "ingredients": {
+        "fr": "Lavande, lavandin, romarin, camphre, sauge sclarée, armoise, menthe, anis, thym, basilic…"
+      },
+      "usage": {
+        "fr": "La facette aromatique est l’une des plus anciennes de l’histoire de la parfumerie. Dans l’Antiquité, on attribuait à ces herbes aromatiques des pouvoirs divins.\n\nAu Moyen-âge, les monastères voient fleurir ces plantes médicinales dans leurs jardins des simples (« simple » car une plante correspondait à une pathologie) que les moines transformeront en tisanes, décoctions, et autres élixirs guérisseurs. La facette aromatique fut introduite en parfumerie dans les après-rasages pour les propriétés antiseptiques et apaisantes de ses ingrédients. C’est donc en toute logique qu’elle est devenue une base classique des parfums masculins. Une sensation fraîche et virile à la fois."
+      },
+      "words": {
+        "fr": "Propre, sachets aromatiques, garrigue, agreste, maquis, Provence, énergisant, tonifiant, apaisant, purifiant, médicinal, camphré…"
+      }
     },
     "spicy": {
       "pen": 5,
       "bookletPage": 28,
+      "pyramid": "heart",
+      "image": "media/booklet/facets/spicy.jpg",
       "name": {
         "fr": "Épicée"
       },
-      "keyNotes": {
-        "fr": "Poivre, cannelle, clou de girofle, cardamome, gingembre, muscade"
+      "title": {
+        "fr": "facette épicée vive"
       },
-      "description": {
-        "fr": "La facette épicée vient des épices de la route des Indes. Elle peut être fraîche et piquante (poivre, gingembre, cardamome) ou chaude et enveloppante (cannelle, girofle, muscade).\n\nUtilisée par petites touches, elle réveille un accord, donne du caractère et de la sensualité."
+      "lead": {
+        "fr": "Un accord d’épices fraîches, vif, plein d’élan. Une invitation à un voyage exotique."
       },
-      "flags": [
-        "description_draft"
-      ]
+      "ingredients": {
+        "fr": "On distingue les épices chaudes (cannelle, girofle, muscade, gingembre, poivre noir) des épices fraîches (cardamome, gingembre, coriandre…). Ici, il s’agit d’un accord d’épices fraîches."
+      },
+      "usage": {
+        "fr": "Utilisées dans la pharmacopée et en cuisine, les épices ont longtemps été considérées comme des denrées dont l’origine était mystérieuse et étaient à l’origine d’un commerce très lucratif.\n\nLa facette épicée vive apporte une luminosité qui peut être assimilée à une fraîcheur citrique mais plutôt qu’une inflexion acidulée, elle apporte une vivacité légèrement piquante et exotique."
+      },
+      "words": {
+        "fr": "Piquant, incisif, frais, vif, exotique, aphrodisiaque, épicé, affirmé, mordant, vivifiant, appétissant…"
+      }
     },
     "floral": {
       "pen": 6,
       "bookletPage": 29,
+      "pyramid": "heart",
+      "image": "media/booklet/facets/floral.jpg",
       "name": {
         "fr": "Florale"
       },
-      "keyNotes": {
-        "fr": "Rose, pivoine, jasmin, fleur d’oranger, tubéreuse, muguet"
+      "title": {
+        "fr": "facette florale"
       },
-      "description": {
-        "fr": "La facette florale est le cœur de la parfumerie : rose, jasmin, pivoine, fleur d’oranger… Un seul bouquet romantique ou une roseraie entière.\n\nElle s’exprime surtout en note de cœur, la note dominante qui donne sa personnalité au parfum. C’est la famille la plus représentée en parfumerie."
+      "lead": {
+        "fr": "Une note innocente et romantique construite autour d’une rose aérienne habillée de facettes fruitées (cassis, framboise)."
       },
-      "flags": [
-        "description_draft"
-      ]
+      "ingredients": {
+        "fr": "Au sein des notes florales, on trouvera plusieurs facettes : Ici, il s’agit de la facette florale rosée (rose, pivoine…) aux effluves délicats d’un bouquet romantique.\n\nIl existe d’autres facettes florales : florale printanière (aux accents verts de muguet, jacinthe, feuille de violette…), florale fleurs blanches (des fleurs capiteuses comme le jasmin, la fleur d’oranger, la tubéreuse…), florale épicée (œillet, lys…), florale solaire (ylang-ylang, tiaré, frangipanier…)."
+      },
+      "usage": {
+        "fr": "Les facettes florales s’utilisent en notes de cœur et marquent la personnalité d’un parfum.\n\nLes parfums floraux représentent la majorité des parfums vendus dans le monde. Dans la culture occidentale, la plupart des parfums floraux depuis le siècle dernier sont considérés comme exclusivement féminins. En revanche, au Moyen-Orient, la rose par exemple est très appréciée des hommes."
+      },
+      "words": {
+        "fr": "Fleuri, bouquet romantique, lumineux, féminin, gracieux, voluptueux, élégant, délicat, tendre, doux, discret, subtil, raffiné, délicat, séduisant…"
+      }
     },
     "fruity": {
       "pen": 7,
       "bookletPage": 30,
+      "pyramid": "heart",
+      "image": "media/booklet/facets/fruity.jpg",
       "name": {
         "fr": "Fruitée"
       },
-      "keyNotes": {
-        "fr": "Fraise, framboise, pêche, pomme, poire, cassis, fruits rouges"
+      "title": {
+        "fr": "facette fruitée"
       },
-      "description": {
-        "fr": "La facette fruitée évoque des fruits juteux et gourmands : fraise, framboise, pêche, pomme, poire… À part les agrumes, les fruits ne donnent pas d’essence : leurs odeurs sont recréées par des accords et des molécules.\n\nJoyeuse et colorée, elle apporte de la gaieté et de la jeunesse à un parfum."
+      "lead": {
+        "fr": "Un cocktail coloré de fruits rouges bien mûrs ou encore une cuillère de confiture volée dans la bassine encore chaude…"
       },
-      "flags": [
-        "description_draft"
-      ]
+      "ingredients": {
+        "fr": "Au sein des notes fruitées, on trouvera plusieurs facettes : Ici, il s’agit de la facette fruitée fruits rouges (fraise, grenade, framboise).\n\nIl existe d’autres facettes fruitées : fruit du verger (pomme, poire, pêche, figue, prune…), fruits d’eau (melon, pastèque…), fruits tropicaux (fruit de la passion, mangue, ananas, coco…). On trouve aussi quelques matières premières naturelles aux notes fruitées mais qui ne sont pas des fruits comme l’osmanthus, petite fleur de Chine aux accents abricotés."
+      },
+      "usage": {
+        "fr": "Les facettes fruitées se trouvent généralement en note de cœur pour « habiller » une autre note (florale, gourmande…).\n\nAussi appétissants qu’ils puissent être, la plupart des fruits, gorgés d’eau, ne peuvent offrir d’essence. Leur odeur doit donc être reproduite en laboratoire par le biais de matières premières de synthèse. Prenant leurs origines au Brésil, où les notes fruitées sont très prisées, ces dernières décennies, les parfums floraux fruités ont marqué la tendance en parfumerie, aux côtés des parfums gourmands."
+      },
+      "words": {
+        "fr": "Fruité, confiture, bonbons, juteux, pulpeux, appétissant, alléchant, doux, coloré, délicieux, sucré, succulent, savoureux, joyeux, velouté, ensoleillé, cocktail estival, régressif…"
+      }
     },
     "woody": {
       "pen": 8,
       "bookletPage": 31,
+      "pyramid": "heart",
+      "image": "media/booklet/facets/woody.jpg",
       "name": {
         "fr": "Boisée"
       },
-      "keyNotes": {
-        "fr": "Cèdre, santal, vétiver, patchouli, bois de gaïac"
+      "title": {
+        "fr": "facette boisée"
       },
-      "description": {
-        "fr": "La facette boisée rassemble les bois et les racines : cèdre sec, santal crémeux, vétiver terreux et fumé, patchouli sombre.\n\nChaude et durable, elle forme souvent la note de fond : c’est elle qui reste longtemps sur la peau et qui donne sa tenue et sa profondeur au parfum."
+      "lead": {
+        "fr": "Une sensation boisée alliant la douceur des copeaux de bois de cèdre et la nervosité des racines de vétiver. Le confort d’un chalet, la chaleur d’un sauna…"
       },
-      "flags": [
-        "description_draft"
-      ]
+      "ingredients": {
+        "fr": "Au sein des notes boisées, on trouvera plusieurs facettes : Ici, il s’agit de la facette bois secs (cèdre, vétiver, pin).\n\nIl existe d’autres facettes boisées : bois chauds (santal, cashmeran®…), bois fumés/cuirés (gaïac, cèdre du Liban, oud), sous-bois (patchouli, mousse de chêne), bois poudré (iris : on utilise le rhizome de l’iris)."
+      },
+      "usage": {
+        "fr": "La facette boisée peut se trouver à la frontière des notes de cœur et des notes de fond en fonction du type de matières premières. Mais en général ce sont des notes qui viennent réchauffer depuis le fond. Utilisés depuis l’antiquité, les bois étaient brûlés lors de cérémonies religieuses. Ce sont des notes intenses et profondes. Ils représentent aussi une famille olfactive. On a tendance à confiner les parfums boisés au genre masculin mais ces notes chaudes et intenses peuvent parfaitement être mixtes."
+      },
+      "words": {
+        "fr": "chaud, intense, confortable, rassurant, rond, noble, crayon de papier, sauna, raffiné, sourd…"
+      }
     },
     "mystic": {
       "pen": 9,
       "bookletPage": 32,
+      "pyramid": "base",
+      "image": "media/booklet/facets/mystic.jpg",
       "name": {
         "fr": "Mystique"
       },
-      "keyNotes": {
-        "fr": "Encens, myrrhe, oliban, benjoin, notes fumées"
+      "title": {
+        "fr": "facette mystique"
       },
-      "description": {
-        "fr": "La facette mystique est celle des résines sacrées : encens, myrrhe, oliban. Depuis l’Antiquité, on les brûle dans les temples pour parler aux dieux ; le mot parfum vient d’ailleurs du latin per fumum, « par la fumée ».\n\nFumée, résineuse et profonde, elle donne une dimension spirituelle et mystérieuse à un parfum."
+      "lead": {
+        "fr": "Un accord mystique qui rappelle l’odeur d’une église où se mélangent les vapeurs d’encens."
       },
-      "flags": [
-        "description_draft"
-      ]
+      "ingredients": {
+        "fr": "La facette mystique vient de ce que l’on appelle en parfumerie des notes balsamiques. On appelle balsamiques des notes provenant de baumes (baume du Pérou, de Tolu), résines (encens/oliban, myrrhe, benjoin, styrax), gommes (opoponax). Ces matières proviennent d’arbres dont on incise le tronc pour faire couler la sève/résine épaisse et visqueuse qui durcit au contact de l’air."
+      },
+      "usage": {
+        "fr": "Depuis la nuit des temps, on brûle des résines pour communiquer avec les dieux, leurs vapeurs s’élevant vers les cieux.\n\nEn Égypte Antique, on embaumait les pharaons avec des bandelettes imbibées d’un mélange résineux afin d’éviter la détérioration du corps lors du voyage vers le monde des dieux.\n\nLa myrrhe et l’oliban (encens) sont deux des trois présents offerts à l’enfant Jésus. Cette facette est en général utilisée dans les parfums ambrés/orientaux en leur conférant à la fois mystère et sensualité."
+      },
+      "words": {
+        "fr": "mystique, mystérieux, intense, religieux, sensuel, chaud, oriental, clair-obscur, spirituel, sacré, pénétrant…"
+      }
     },
     "amber": {
       "pen": 10,
       "bookletPage": 33,
+      "pyramid": "base",
+      "image": "media/booklet/facets/amber.jpg",
       "name": {
         "fr": "Ambrée"
       },
-      "keyNotes": {
-        "fr": "Vanille, benjoin, ciste-labdanum, tonka, baumes, résines"
+      "title": {
+        "fr": "facette ambrée"
       },
-      "description": {
-        "fr": "La facette ambrée (ou orientale) évoque les notes typiques du Moyen-Orient : chaudes, sucrées, poudrées et enveloppantes. L’accord ambré traditionnel associe vanille, baumes et labdanum.\n\nTrès tenace, elle se place en note de fond et donne de la sensualité et du mystère, notamment aux parfums du soir."
+      "lead": {
+        "fr": "Un accord ambré doux où la rondeur sensuelle des notes vanillées se mêle à la chaleur voluptueuse de l’orient."
       },
-      "flags": [
-        "description_draft"
-      ]
+      "ingredients": {
+        "fr": "patchouli, vanille, santal, ciste labdanum, ambre gris, myrrhe, ambroxan®…"
+      },
+      "usage": {
+        "fr": "La facette ambrée est utilisée dans les parfums dits orientaux, en référence aux accords traditionnellement utilisés dans la parfumerie arabe dont l’ambre gris était l’un des ingrédients phares. Cette matière odorante provient d’une concrétion de cachalot qui après avoir flotté à la surface de la mer, où le sel et le soleil la sèchent, se transforme en une sorte de pierre grise, à l’odeur chaude et animale. L’ambre gris ne doit pas être confondu avec l’ambre jaune qui est une résine fossile utilisée en bijouterie et totalement inodore. La confusion peut se faire du fait que la couleur de l’ambre-résine est toujours utilisée pour illustrer l’accord ambré… L’ambre gris étant rare et coûteux, on le remplace souvent par des matières de synthèse type ambroxan®…\n\nLa facette ambrée apporte chaleur, douceur et sensualité aux notes de fond."
+      },
+      "words": {
+        "fr": "sensuel, chaud, voluptueux, oriental, charnel, enveloppant, doux, opulent, animal, rond, sexy, velouté, envoûtant, enivrant, aphrodisiaque…"
+      }
     },
     "gourmand": {
       "pen": 11,
       "bookletPage": 34,
+      "pyramid": "base",
+      "image": "media/booklet/facets/gourmand.jpg",
       "name": {
         "fr": "Gourmande"
       },
-      "keyNotes": {
-        "fr": "Caramel, sucre brûlé, barbe à papa, praliné, chocolat, gâteau"
+      "title": {
+        "fr": "facette gourmande"
       },
-      "description": {
-        "fr": "La facette gourmande donne envie de croquer : caramel, sucre brûlé, barbe à papa, gâteau, praliné… Elle rappelle les douceurs de l’enfance et la pâtisserie.\n\nApparue dans les années 1990, elle est ronde et réconfortante, et se place souvent en note de fond."
+      "lead": {
+        "fr": "Un accord régressif de sucre fondu qui nous replonge immédiatement en enfance."
       },
-      "flags": [
-        "description_draft"
-      ]
+      "ingredients": {
+        "fr": "Au sein de la facette gourmande, on trouvera plusieurs types de notes. Ici il s’agit de la facette gourmande caramel reproduite grâce à des molécules de synthèse, comme l’ethyl maltol, qui évoquent le caramel, la barbe-à-papa, le sucre de la pomme d’amour, la tarte tatin, les caramels fondants…\n\nLes autres notes gourmandes peuvent être fruits confits, fruits torréfiés (amande, noisette grillée), fruits secs (datte, figue…), moka (café, chocolat, crème), pain d’épices (miel, cannelle, anis…), biscuits (beurre, vanille…), lait chaud…"
+      },
+      "usage": {
+        "fr": "La facette gourmande apporte à la fois du réconfort par son côté régressif, souvenirs d’enfance, et aussi une certaine sensualité « sexy » par son côté appétissant.\n\nSi des notes gourmandes (fruitées) avaient commencé à être utilisées au début du 20ème siècle grâce aux notes de synthèse nouvellement découvertes (évoquant prune, pêche, vanille…), c’est surtout à partir des années 1990, grâce à des matières de synthèse rappelant le caramel, qu’elle a littéralement explosé au point de créer une nouvelle famille olfactive. C’est Thierry Mugler qui lança cette nouvelle tendance des parfums dits « gourmands » avec son Angel, en 1992. Un chef de file qui fut grandement suivi. Les parfums gourmands demeurent encore aujourd’hui la tendance phare en parfumerie."
+      },
+      "words": {
+        "fr": "appétissant, rond, caramel, sucré, rassurant, doux, sensuel, sexy, moelleux, délicieux, régressif, opulent, exquis, savoureux, succulent…"
+      }
     },
     "powdery": {
       "pen": 12,
       "bookletPage": 35,
+      "pyramid": "base",
+      "image": "media/booklet/facets/powdery.jpg",
       "name": {
         "fr": "Poudrée"
       },
-      "keyNotes": {
-        "fr": "Iris, violette, héliotrope, musc blanc, poudre de riz"
+      "title": {
+        "fr": "facette poudrée"
       },
-      "description": {
-        "fr": "La facette poudrée rappelle la poudre de riz, le maquillage d’autrefois et la douceur d’une peau propre. Iris, violette et héliotrope en sont les notes typiques.\n\nTendre, élégante et rassurante, elle adoucit un accord floral et prolonge le parfum sur la peau."
+      "lead": {
+        "fr": "Un accord poudré qui rassure par sa délicatesse et douceur, comme le parfum d’une poudre de riz d’antan."
       },
-      "flags": [
-        "description_draft"
-      ]
+      "ingredients": {
+        "fr": "Rose, violette, iris, riz, muscs blancs…"
+      },
+      "usage": {
+        "fr": "La facette poudrée vient arrondir et velouter des parfums floraux, boisés ou orientaux. Ses notes talquées et musquées donnent un effet de peau veloutée. Les muscs de synthèse, aussi appelés muscs blancs apportent cet effet transparent cotonneux rassurant, « cocooning ». La note violette rosée évoque cet aspect un peu retro des poudres d’antan. Des notes très tendres, douces, et intimes."
+      },
+      "words": {
+        "fr": "Tendre, velouté, cotonneux, enveloppant, rassurant, musqué, rond, pur, réconfortant, intime, sensuel, enveloppant, cocooning, subtil, délicat, caresse, poudre de riz…"
+      }
     }
   },
   "perfumeFamilies": {
@@ -345,8 +447,109 @@
     "source_typo": "Possible typo in the printed French text, kept verbatim.",
     "duplicate_text": "Same text as another card in the printed deck.",
     "card_number_provisional": "Printed card number unknown; id may change once FACE files are matched.",
-    "adapted_for_app": "The printed card was reshaped to be playable on screen (for example a list turned into choices). Same content.",
-    "description_draft": "Facet text written for the app while waiting for the printed booklet. Replace it with the booklet page (bookletPage) once available."
+    "adapted_for_app": "The printed card was reshaped to be playable on screen (for example a list turned into choices). Same content."
+  },
+  "booklet": {
+    "chapters": [
+      {
+        "id": "foreword",
+        "pages": "4–5",
+        "title": {
+          "fr": "Avant-propos"
+        },
+        "text": {
+          "fr": "**Redonner au 5ème sens ses lettres de noblesse et plonger dans l’univers du parfum en s’amusant, tel est le but de Master Parfums® : des jeux éducatifs pour tous qui « vous mettent au parfum » tout en stimulant l’odorat et la créativité.**\n\nNous vivons dans un monde sur-parfumé et paradoxalement, l’odorat est le sens le plus sous-utilisé. Pourtant, le parfum, invisible et source d’irrépressibles émotions, intrigue.\n\nOr, les consommateurs noyés sous un flot de nouveautés qui leur paraissent toutes semblables sont aujourd’hui en perte de repères.\n\nEt la formation de ces nombreuses nouveautés auprès des conseillères prend la priorité sur ce qui devrait être la base de leur expertise : la culture du parfum. Ces constats expliquent en partie la montée de la parfumerie alternative dite niche ou confidentielle…\n\nPassionnée de parfums depuis l’enfance, et riche d’une solide expérience de 20 ans dans la formation internationale dans de grandes sociétés de parfumerie, j’aime jongler avec brio et passion avec le monde du parfum, sa culture, ses marques.\n\nAlors je me suis dit, puisque la culture du parfum peine à pénétrer les parfumeries, pourquoi ne pas la livrer directement aux amateurs ?\n\nJe me suis sentie investie d’une mission : simplifier l’éducation du parfum afin d’en promouvoir la culture auprès de tous.\n\nC’est ainsi que j’ai décidé de créer une collection de jeux éducatifs pour les amateurs du parfum, qu’ils soient néophytes ou connaisseurs, passionnés ou pas encore.\n\nIls permettront aux premiers d’apprendre sur la culture du parfum et aux autres de tester leurs connaissances, et peut-être même de les approfondir.\n\nAlors, je vous mets au parfum ? !…\n\n*Anne-Laure Hennequin*"
+        }
+      },
+      {
+        "id": "fifth-sense",
+        "pages": "6–7",
+        "title": {
+          "fr": "Le 5ème sens, la 5ème roue du carrosse…"
+        },
+        "text": {
+          "fr": "## Un monde sur-parfumé ?\n\nTout autour de nous est parfumé, rien n’y échappe : des produits d’hygiène, aux parkings en passant par les métros et les boutiques, notre nez est sans arrêt sollicité, parfois même saturé.\n\nL’odeur corporelle quant à elle, reste un facteur de relations humaines qui suscite l’intérêt de beaucoup car quels que soient leurs revenus et leurs raisons, la majorité des gens se parfument…\n\n## Le sens le plus oublié…\n\nFaute d’éducation olfactive, l’odorat est utilisé essentiellement de façon passive et presque toujours involontaire, puisque le nez est également l’organe qui nous permet de respirer !\n\nPreuve en est que depuis l’enfance, dans les écoles, on nous forme aux arts plastiques, à la musique et au chant, à la littérature, à l’art de la scène, parfois à la cuisine, mais aucun cours sur le parfum et les odeurs…\n\nOn y contrôle chaque année la vue, l’ouïe (lors des visites médicales), le toucher (par le biais d’activités manuelles) mais qu’en est-il de l’odorat ?…\n\nDans certaines écoles, une ouverture s’est récemment faite sur le goût mais seulement quelques ateliers ont été proposés sur l’odorat… on est loin de l’intérêt que peuvent susciter les autres sens.\n\n[[image:perfume-hand]]\n\n## Un sens sous-estimé…\n\nEt pourtant sans odorat, la vie peut devenir bien morne car qui dit plus d’odorat, dit aussi plus de goût, plus d’émotions générées par des odeurs qui nous procurent un grand plaisir intérieur.\n\n“On n’a plus le goût à rien”. C’est ce que confirment les personnes victimes d’anosmie à la suite d’un accident ou d’une maladie. Non seulement on est privé de beaucoup de plaisirs et de sensations mais en plus, le fait de ne pas pouvoir sentir certaines odeurs peut être à l’origine d’accidents pouvant être fatals (odeur de fumée, de brûlé, de gaz, de nourriture avariée…)."
+        },
+        "images": {
+          "perfume-hand": {
+            "src": "media/booklet/perfume-hand.jpg",
+            "alt": {
+              "fr": "Une main vaporise un parfum, entourée de volutes colorées."
+            }
+          }
+        }
+      },
+      {
+        "id": "smell",
+        "pages": "8–9",
+        "title": {
+          "fr": "L’odorat"
+        },
+        "text": {
+          "fr": "## Les 2 voies de l’olfaction\n\n**La voie orthonasale : par les narines.** Les molécules odorantes présentes dans l’air que l’on respire remontent par les narines, pour arriver jusqu’à l’épithélium olfactif où commencera un parcours de relais d’informations dans le cerveau pour analyser ce que nous sentons.\n\n**La voie rétronasale : par l’arrière-gorge.** Le goût nous permet de distinguer les saveurs (sucré, salé, acide, amer, umami), ainsi que la température et la consistance de ce que nous mettons en bouche. Les produits odorants de ce que nous mastiquons passent par l’arrière-gorge (pharynx) et remontent dans le nez jusqu’à l’épithélium olfactif : c’est ce qu’on appelle la rétro-olfaction. Quand notre nez est bouché, il nous est difficile de reconnaître les arômes de ce que nous mangeons ou buvons.\n\n[[image:olfaction]]\n\n**L’épithélium olfactif**, situé en haut de la cavité nasale (entre les deux yeux), est aussi appelé « muqueuse olfactive » car il est recouvert de mucus (ce mucus qui coule de notre nez quand on est enrhumé).\n\nIl contient **les neurones olfactifs** dont le rôle est de :\n\n- capter les molécules odorantes (grâce à leurs cils)\n- reconnaître les molécules odorantes (grâce à leurs récepteurs olfactifs)\n- traduire le message chimique des molécules odorantes en message nerveux compréhensible par le cerveau\n- envoyer ces messages au bulbe olfactif dans le cerveau\n\nOn compte à peu près 5 millions de neurones olfactifs dans la muqueuse olfactive humaine !\n\n## Le parcours olfactif dans le cerveau\n\nÀ partir du moment où les molécules odorantes sont interceptées par les cils olfactifs, va commencer une course de relais où le message olfactif passera entre plusieurs « mains » avant de pouvoir être consciemment reconnu. Cette course ne dure pas plus d’1 seconde !\n\n**Étape 1 : le bulbe olfactif**\n\n> « Je sens… »\n\nLes molécules odorantes sont interceptées sur les cils de la muqueuse olfactive. Une fois le message chimique traduit en influx nerveux, il est transporté vers le bulbe olfactif qui va lire le « code barre » (influx nerveux) envoyé par les neurones et créer une carte d’identité olfactive.\n\nPuis, c’est au tour des neurones du bulbe olfactif, d’envoyer cette « carte d’identité olfactive » au cortex olfactif…\n\n**Étape 2 : le cortex olfactif**\n\n> « Mmmmm ! J’aime bien ! Ça me rappelle quelque chose… ah je l’ai sur le bout de la langue ! »\n\nIl fait partie du système limbique, siège des émotions et des comportements instinctifs. C’est une zone « non-consciente » : on se rend compte de quelque chose (sensations, émotions) mais on ne sait pas encore l’analyser.\n\n**Étape 3 : le cortex orbitofrontal**\n\n> « Bon sang mais c’est bien sûr !!! »\n\nC’est dans cette partie du cerveau qu’on prend conscience de nos sensations, qu’on peut les analyser, leur donner un nom.\n\n## L’émotion précède la reconnaissance\n\nOn dit que l’odorat est un sens « primaire », car il est directement lié aux émotions. De plus, le nez étant le même organe qui nous permet de respirer et de sentir, on ne peut pas lui échapper : si on ne respire plus, on meurt ! L’odorat est donc continuellement stimulé."
+        },
+        "images": {
+          "olfaction": {
+            "src": "media/booklet/olfaction.png",
+            "alt": {
+              "fr": "Coupe de la tête : bulbe olfactif, épithélium olfactif, cils olfactifs, voie orthonasale et voie rétronasale."
+            }
+          }
+        }
+      },
+      {
+        "id": "history",
+        "pages": "10–11",
+        "title": {
+          "fr": "Le parfum à travers les âges"
+        },
+        "text": {
+          "fr": "Le parfum a été présent dans la vie des humains depuis la nuit des temps.\n\nLe mot parfum tient son origine du latin **per-fumum** (à travers la fumée) car les premières utilisations du parfum se faisaient par fumigation sous forme d’encens près de 7000 années av. J.-C.\n\nCe furent ensuite des huiles et onguents à base de fleurs, plantes aromatiques et résines qui parfumèrent la peau, les cheveux, mais aussi qui servirent à embaumer les morts et parfumer les statues pour glorifier les dieux.\n\n[[image:egypt-1]]\n\nLe principe de distillation qui permit de développer des eaux de plantes et fleurs fut créé en -3500 ans av. J.-C. par les arabes qui inventèrent l’alambic. Les grands explorateurs et les croisés rapportèrent en Europe de nouvelles matières premières qui enrichirent la palette parfumée et le parfum tel que nous le connaissons se développa au Moyen-Âge avec l’utilisation de l’alcool.\n\nLe rôle du parfum a évolué au fil des époques et a suivi les tendances socio-culturelles comme partie intégrante des us et coutumes des peuples.\n\nAprès avoir longtemps été un luxe créé pour les élites dans des quantités réduites, le parfum se démocratise avec la révolution industrielle européenne de la fin du XIXème siècle.\n\nL’avancée scientifique met au jour de nouvelles molécules et les grandes manufactures permettent de produire en plus grandes quantités fragrances et flacons tandis que l’utilisation de la publicité permet de promouvoir les parfums pour une nouvelle clientèle.\n\n[[image:egypt-2]]\n\nDans les années 1980, la mondialisation exporte et généralise l’utilisation du parfum dans le monde entier et permet de connaître et partager des styles de fragrances, des matières premières et des façons de se parfumer différentes.\n\nMême si le parfum n’est pas utilisé ou apprécié de la même façon d’une culture à l’autre, il n’en est pas moins présent partout dans des formes, styles ou intensités différents.\n\nQu’il soit considéré comme un parfum de soi, comme un doudou rassurant, comme un moyen de se démarquer, de séduire, de se détendre, de se soigner, de vouer un culte, ou simplement comme partie d’une hygiène de vie, le parfum a toujours fait partie intégrante de notre vie et notre histoire."
+        },
+        "images": {
+          "egypt-1": {
+            "src": "media/booklet/egypt-1.jpg",
+            "alt": {
+              "fr": "Fresque égyptienne : une femme respire une fleur de lotus."
+            }
+          },
+          "egypt-2": {
+            "src": "media/booklet/egypt-2.jpg",
+            "alt": {
+              "fr": "Fresque égyptienne : deux femmes tenant des fleurs de lotus."
+            }
+          }
+        }
+      },
+      {
+        "id": "construction",
+        "pages": "12–13",
+        "title": {
+          "fr": "La construction d’un parfum"
+        },
+        "text": {
+          "fr": "Tel le compositeur de musique, après l’avoir créée dans son esprit, le parfumeur compose la fragrance avec des notes (les matières premières/odeurs). Il assemble ces notes pour créer des accords (accords/facettes). Et de la façon de combiner ces facettes, naît le style (famille olfactive) de la composition.\n\n## Pyramide et facettes olfactives\n\nSi le musicien compose à partir d’une partition, le parfumeur construit ses parfums à partir d’un schéma représenté par une pyramide. Cette pyramide, que l’on appelle **« la pyramide olfactive »** illustre la composition d’un parfum en fonction de son évolution olfactive.\n\nC’est la façon dont cette pyramide va être agencée qui permettra de donner du relief à une fragrance et de la personnalité au parfum.\n\nTout comme le peintre utilisera des couleurs plus claires pour donner de la lumière, d’autres plus sombres pour apporter de l’ombre et de la profondeur, le parfumeur usera des différentes intensités et de la persistance de ces matières pour donner du relief à ses parfums.\n\nCette pyramide se divise en 3 parties : la note de tête, la note de cœur et la note de fond (voir le chapitre « La pyramide olfactive »).\n\n## Les familles olfactives\n\nAfin d’avoir des repères, on range les fragrances dans des catégories que l’on appelle les « familles olfactives ».\n\nPour suivre l’allégorie de la musique, la famille olfactive pourrait se comparer au style de l’œuvre. En un instant, notre oreille peut faire la différence entre la musique latine, la musique arabe, la musique asiatique… De la même façon, avec un peu d’entraînement, on peut reconnaître facilement un parfum oriental, floral, boisé…\n\nLes facettes, ou sous-familles, peuvent se comparer au rythme de la musique. Dans les musiques latines, on peut différencier par leur rythme et leurs instruments une salsa, d’une samba, ou d’un tango. Ainsi, un parfum floral peut avoir une facette fruitée. On dit alors que c’est un FLORAL fruité. S’il a une facette boisée, on dit que c’est un FLORAL boisé.\n\nEn fonction du rythme choisi, le compositeur crée les mélodies en assemblant les différentes notes, accords, et facettes. C’est la touche personnelle et unique de l’œuvre.\n\nIl existe une classification académique et officielle en 7 familles olfactives (celle de la Société Française des Parfumeurs) mais aujourd’hui on dénombre de nombreuses déclinaisons de cette classification originelle.\n\nLa classification qui suit tente de donner une version simplifiée des familles au nombre de cinq. Elle vise à utiliser des termes simples et suffisamment imagés pour être facilement compris et olfactivement imaginés. En fonction des facettes qui seront choisies pour composer le parfum, on pourra décrire ces familles à l’aide d’adjectifs.\n\n| Frais | Floral | Boisé | Gourmand | Oriental |\n| Pétillant | Frais | Frais | Fruité | Frais |\n| Naturel | Aquatique | Sec | Caramel | Floriental (fleuri + oriental) |\n| Sport | Fruité | Enveloppant | Crémeux | Gourmand |\n| Propre | Romantique | | | Enveloppant |\n| | Sensuel | | | |"
+        }
+      },
+      {
+        "id": "pyramid",
+        "pages": "14–15",
+        "title": {
+          "fr": "La pyramide olfactive"
+        },
+        "text": {
+          "fr": "## Note de tête\n\n- Donne la première impression du parfum.\n- On perçoit ces facettes dès les premiers instants et pendant environ 30 minutes puis elles s’évaporent petit à petit.\n- Ce sont des facettes fraîches.\n\n## Note de cœur\n\n- Donne le « sillage » du parfum.\n- On perçoit ces facettes dès les premiers instants et jusqu’à 3 à 5 heures en fonction des matières utilisées.\n- Ce sont les facettes qui donnent le corps du parfum.\n\n## Note de fond\n\n- Donne de la profondeur et de la persistance au parfum.\n- On peut sentir ces facettes des jours durant.\n- Ce sont des facettes plus chaudes.\n\n## Les 12 facettes dans la pyramide\n\n[[image:pyramid-facets]]"
+        },
+        "images": {
+          "pyramid-facets": {
+            "src": "media/booklet/pyramid-facets.jpg",
+            "alt": {
+              "fr": "Les 12 facettes rangées dans la pyramide : agrumes, verte, aquatique et aromatique en tête ; épicée, florale, fruitée et boisée en cœur ; mystique, ambrée, gourmande et poudrée en fond."
+            }
+          }
+        }
+      }
+    ]
   },
   "items": {
     "quiz-history-01-l1": {
