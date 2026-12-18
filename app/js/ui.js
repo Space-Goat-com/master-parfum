@@ -127,7 +127,7 @@
   }
 
   /* ---------------- sounds: one place that maps game moments to sounds ---------------- */
-  function sfx(name, delay) { if (MP.sound) MP.sound.play(name, delay); }
+  function sfx(name, delay, opts) { if (MP.sound) MP.sound.play(name, delay, opts); }
 
   /** Right answers in a row by the same player, counting the last one. */
   function correctRun(g) {
@@ -145,7 +145,17 @@
     if (prev.phase === g.phase) return;
     if (g.phase === 'result') {
       var out = g.current.outcome;
-      if (out === 'correct') sfx(correctRun(g) >= 3 ? 'streak' : 'correct');
+      if (out === 'correct') {
+        sfx(correctRun(g) >= 3 ? 'streak' : 'correct');
+        // The bottle on the result screen fills (its animation starts at 0.2 s):
+        // pour, then pop the cork if that made the bottle full.
+        var p = E.currentPlayer(g), fresh = freshCell(g, p);
+        if (fresh) {
+          sfx('pour', 0.25, { level: fresh.ring });
+          var tile = tileObj(fresh.tileId);
+          if (tile && gaugeThirds(g, p, tile).every(Boolean)) sfx('bottleFull', 1.2);
+        }
+      }
       else if (out === 'wrong') sfx('wrong');
     } else if (g.phase === 'over') sfx(g.winners && g.winners.length ? 'win' : 'end');
   }
