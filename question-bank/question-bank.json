@@ -538,15 +538,7 @@
           "fr": "La pyramide olfactive"
         },
         "text": {
-          "fr": "## Note de tête\n\n- Donne la première impression du parfum.\n- On perçoit ces facettes dès les premiers instants et pendant environ 30 minutes puis elles s’évaporent petit à petit.\n- Ce sont des facettes fraîches.\n\n## Note de cœur\n\n- Donne le « sillage » du parfum.\n- On perçoit ces facettes dès les premiers instants et jusqu’à 3 à 5 heures en fonction des matières utilisées.\n- Ce sont les facettes qui donnent le corps du parfum.\n\n## Note de fond\n\n- Donne de la profondeur et de la persistance au parfum.\n- On peut sentir ces facettes des jours durant.\n- Ce sont des facettes plus chaudes.\n\n## Les 12 facettes dans la pyramide\n\n[[image:pyramid-facets]]"
-        },
-        "images": {
-          "pyramid-facets": {
-            "src": "media/booklet/pyramid-facets.jpg",
-            "alt": {
-              "fr": "Les 12 facettes rangées dans la pyramide : agrumes, verte, aquatique et aromatique en tête ; épicée, florale, fruitée et boisée en cœur ; mystique, ambrée, gourmande et poudrée en fond."
-            }
-          }
+          "fr": "## Note de tête\n\n- Donne la première impression du parfum.\n- On perçoit ces facettes dès les premiers instants et pendant environ 30 minutes puis elles s’évaporent petit à petit.\n- Ce sont des facettes fraîches.\n\n## Note de cœur\n\n- Donne le « sillage » du parfum.\n- On perçoit ces facettes dès les premiers instants et jusqu’à 3 à 5 heures en fonction des matières utilisées.\n- Ce sont les facettes qui donnent le corps du parfum.\n\n## Note de fond\n\n- Donne de la profondeur et de la persistance au parfum.\n- On peut sentir ces facettes des jours durant.\n- Ce sont des facettes plus chaudes.\n\n## Les 12 facettes dans la pyramide\n\n[[widget:pyramid]]"
         }
       }
     ]

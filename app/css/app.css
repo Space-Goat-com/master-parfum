@@ -186,7 +186,7 @@ a.facet:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .lead { font-weight: 600; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 10px 0; }
 .f-photo { margin: 14px -16px; }
 .f-photo img { display: block; width: 100%; height: auto; }
-.chip.level { display: inline-block; text-decoration: none; min-height: 0; border-color: var(--c); margin-bottom: 6px; }
+.chip.level { text-decoration: none; min-height: 0; border-color: var(--c); margin-bottom: 6px; }
 .f-sec h3 { font-family: inherit; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--c); margin: 1.1em 0 .2em; }
 .f-sec.words p { font-style: italic; }
 .footnote { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 8px; margin-top: 18px; }
@@ -229,3 +229,18 @@ a.facet:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
   animation: mp-fall 3s ease-in forwards; }
 @keyframes mp-fall { 0% { transform: translateY(0) rotate(0); opacity: 1; } 100% { transform: translateY(105vh) rotate(720deg); opacity: .9; } }
 @media (prefers-reduced-motion: reduce) { .confetti { display: none; } }
+
+/* pyramid icons (top, heart, base note) and the facet pyramid of the booklet */
+.pyr-icon { display: inline-block; vertical-align: -4px; flex: none; }
+.chip.level { display: inline-flex; align-items: center; gap: 6px; }
+.pyramid { margin: 10px 0 16px; }
+.pyr-group { display: flex; flex-direction: column; align-items: center; gap: 4px; padding-bottom: 10px; margin-bottom: 8px; border-bottom: 2px solid var(--ink); }
+.pyr-group:last-child { border-bottom: 0; }
+.pyr-group h4 { align-self: flex-start; display: flex; align-items: center; gap: 8px; margin: 4px 0 4px; font-size: 13px; font-weight: 700;
+  letter-spacing: .06em; text-transform: uppercase; }
+.pyr-band { display: flex; align-items: center; gap: 8px; min-height: 38px; padding: 0 0 0 8px; border-radius: 6px; overflow: hidden;
+  background: #f3eee8; background: color-mix(in srgb, var(--c) 30%, #fff); color: inherit; text-decoration: none; font-size: 14px; font-weight: 600; }
+.pyr-band .pen-dot { width: 22px; height: 22px; font-size: 11px; }
+.pyr-band .pyr-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pyr-band img { width: 54px; height: 38px; object-fit: cover; flex: none; }
+.pyr-band:active { transform: scale(.98); }

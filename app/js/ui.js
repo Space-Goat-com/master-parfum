@@ -288,7 +288,7 @@
       '<h1 class="facet-title"><span class="pen-dot big">' + f.pen + '</span>' + esc(c(f.title) || t('facetLabel', { name: c(f.name) })) + '</h1>' +
       (f.lead ? '<p class="lead">' + MP.booklet.inline(c(f.lead)) + '</p>' : '') +
       (f.image ? '<figure class="f-photo"><img src="' + esc(media(f.image)) + '" alt="' + esc(c(f.name)) + '"></figure>' : '') +
-      (level ? '<a class="chip level" href="#/booklet/pyramid">▲ ' + esc(t(level)) + '</a>' : '') +
+      (level ? '<a class="chip level" href="#/booklet/pyramid">' + MP.booklet.pyramidIcon(f.pyramid) + ' ' + esc(t(level)) + '</a>' : '') +
       (f.intro ? MP.booklet.render(c(f.intro)) : '') +
       section(t('ingredients'), c(f.ingredients)) +
       section(t('usage'), c(f.usage)) +
@@ -308,6 +308,23 @@
       '<button class="btn ghost" data-action="home">' + esc(t('home')) + '</button>';
   }
 
+  /** The 12 facets stacked as a pyramid, grouped by top, heart and base note. Each band opens its facet. */
+  function pyramidWidget() {
+    var f = app.content.bank.facets, keys = sortedFacetKeys(), n = keys.length;
+    var groups = [['top', 'noteTop'], ['heart', 'noteHeart'], ['base', 'noteBase']];
+    return '<div class="pyramid">' + groups.map(function (g) {
+      var ks = keys.filter(function (k) { return f[k].pyramid === g[0]; });
+      if (!ks.length) return '';
+      return '<section class="pyr-group pyr-' + g[0] + '"><h4>' + MP.booklet.pyramidIcon(g[0]) + ' ' + esc(t(g[1])) + '</h4>' +
+        ks.map(function (k) {
+          var w = 52 + 48 * keys.indexOf(k) / (n - 1);
+          return '<a class="pyr-band" href="#/facets/' + esc(k) + '" style="--c:' + esc(facetColor(k)) + ';width:' + w.toFixed(1) + '%">' +
+            '<span class="pen-dot">' + f[k].pen + '</span><span class="pyr-name">' + esc(c(f[k].name)) + '</span>' +
+            (f[k].image ? '<img src="' + esc(media(f[k].image)) + '" alt="" loading="lazy">' : '') + '</a>';
+        }).join('') + '</section>';
+    }).join('') + '</div>';
+  }
+
   function chapterScreen() {
     var list = chapters(), ch = chapterById(app.chapterId), i = list.indexOf(ch);
     var imgs = ch.images || {};
@@ -315,7 +332,7 @@
     var prev = list[i - 1], next = list[i + 1];
     return '<article class="chapter">' + crumb('#/booklet', t('bookletTitle')) +
       '<p class="kicker">' + esc(t('bookletPage', { n: ch.pages })) + '</p><h1>' + esc(c(ch.title)) + '</h1>' +
-      MP.booklet.render(c(ch.text), image) + '</article>' +
+      MP.booklet.render(c(ch.text), image, { pyramid: pyramidWidget }) + '</article>' +
       '<div class="pager">' + (prev ? '<a class="btn ghost prev" href="#/booklet/' + esc(prev.id) + '">‹ ' + esc(c(prev.title)) + '</a>' : '<span></span>') +
       (next ? '<a class="btn ghost next" href="#/booklet/' + esc(next.id) + '">' + esc(c(next.title)) + ' ›</a>'
         : '<a class="btn ghost next" href="#/facets">' + esc(t('facetsTitle')) + ' ›</a>') + '</div>' +

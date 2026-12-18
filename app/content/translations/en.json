@@ -209,12 +209,7 @@
       },
       "pyramid": {
         "title": "The olfactory pyramid",
-        "text": "## Top note\n\n- Gives the first impression of the perfume.\n- These facets are noticed from the very first moments and for about 30 minutes, then they gradually evaporate.\n- These are fresh facets.\n\n## Heart note\n\n- Gives the perfume its “trail” (sillage).\n- These facets are noticed from the first moments and for up to 3 to 5 hours, depending on the materials used.\n- These facets give the perfume its body.\n\n## Base note\n\n- Gives the perfume depth and staying power.\n- These facets can be smelled for days.\n- These are warmer facets.\n\n## The 12 facets in the pyramid\n\n[[image:pyramid-facets]]",
-        "images": {
-          "pyramid-facets": {
-            "alt": "The 12 facets placed in the pyramid: citrus, green, aquatic and aromatic at the top; spicy, floral, fruity and woody in the heart; mystic, amber, gourmand and powdery at the base."
-          }
-        }
+        "text": "## Top note\n\n- Gives the first impression of the perfume.\n- These facets are noticed from the very first moments and for about 30 minutes, then they gradually evaporate.\n- These are fresh facets.\n\n## Heart note\n\n- Gives the perfume its “trail” (sillage).\n- These facets are noticed from the first moments and for up to 3 to 5 hours, depending on the materials used.\n- These facets give the perfume its body.\n\n## Base note\n\n- Gives the perfume depth and staying power.\n- These facets can be smelled for days.\n- These are warmer facets.\n\n## The 12 facets in the pyramid\n\n[[widget:pyramid]]"
       }
     }
   },

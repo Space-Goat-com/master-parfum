@@ -9,6 +9,7 @@
  *   > quote             quotation (for example the brain's "Je sens…")
  *   | a | b | c |       table row; the first row is the header
  *   [[image:key]]       picture listed in the chapter's "images" map
+ *   [[widget:name]]     a block drawn by the app (for example the facet pyramid)
  *   **bold**  *italic*  inline emphasis
  *
  * Everything is escaped first, so a text can never inject HTML.
@@ -26,8 +27,9 @@
   /**
    * @param {string} text   the markup
    * @param {function} image  key → { src, alt } or null
+   * @param {object} widgets  name → function returning HTML, for [[widget:name]]
    */
-  function render(text, image) {
+  function render(text, image, widgets) {
     var blocks = String(text || '').replace(/\r\n/g, '\n').split(/\n\s*\n/);
     return blocks.map(function (block) {
       var lines = block.split('\n').map(function (l) { return l.trim(); }).filter(Boolean);
@@ -36,6 +38,9 @@
       if ((m = /^\[\[image:([\w-]+)\]\]$/.exec(first)) && lines.length === 1) {
         var im = image && image(m[1]);
         return im ? '<figure class="b-fig"><img src="' + esc(im.src) + '" alt="' + esc(im.alt || '') + '" loading="lazy"></figure>' : '';
+      }
+      if ((m = /^\[\[widget:([\w-]+)\]\]$/.exec(first)) && lines.length === 1) {
+        return widgets && widgets[m[1]] ? widgets[m[1]]() : '';
       }
       if (/^##\s/.test(first) && lines.length === 1) return '<h3>' + inline(first.replace(/^##\s+/, '')) + '</h3>';
       if (lines.every(function (l) { return /^-\s/.test(l); })) {
@@ -55,5 +60,17 @@
     }).join('');
   }
 
-  MP.booklet = { render: render, inline: inline };
+  /**
+   * Pyramid icon for a note level: the top, middle or bottom band is filled.
+   * level: "top" | "heart" | "base".
+   */
+  function pyramidIcon(level) {
+    // Same split as the reference drawing: tip, middle band, wide base.
+    var band = { top: 'M12 1.5 L15.71 8.4 L8.29 8.4 Z', heart: 'M8.29 8.4 L15.71 8.4 L18.89 14.3 L5.11 14.3 Z', base: 'M5.11 14.3 L18.89 14.3 L22.6 21.2 L1.4 21.2 Z' };
+    return '<svg class="pyr-icon pyr-' + level + '" viewBox="0 0 24 22" width="22" height="20" aria-hidden="true">' +
+      '<path d="M12 1.5 L22.6 21.2 L1.4 21.2 Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>' +
+      '<path d="' + band[level] + '" fill="currentColor"/></svg>';
+  }
+
+  MP.booklet = { render: render, inline: inline, pyramidIcon: pyramidIcon };
 })(window.MP = window.MP || {});

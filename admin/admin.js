@@ -646,7 +646,7 @@
       };
     });
   }
-  var MARKUP_HELP = 'A blank line starts a new paragraph. <code>## Title</code> sub-heading, <code>- item</code> list, <code>&gt; quote</code>, <code>**bold**</code>, <code>*italic*</code>, <code>| a | b |</code> table rows, <code>[[image:key]]</code> a picture of the chapter.';
+  var MARKUP_HELP = 'A blank line starts a new paragraph. <code>## Title</code> sub-heading, <code>- item</code> list, <code>&gt; quote</code>, <code>**bold**</code>, <code>*italic*</code>, <code>| a | b |</code> table rows, <code>[[image:key]]</code> a picture of the chapter, <code>[[widget:pyramid]]</code> the 12 facets as a pyramid.';
   function renderFacets(main) {
     var f = S.bank.facets, keys = Object.keys(f).sort(function (a, b) { return f[a].pen - f[b].pen; });
     var fields = [['name', 'Name', 1], ['title', 'Page title', 1], ['lead', 'Introduction (bold)', 3], ['intro', 'Text under the photo', 3, true],
