@@ -17,7 +17,7 @@
   "scores": "Puntos",
   "soundOn": "Activar el sonido",
   "soundOff": "Silenciar",
-  "setupTitle": "¿Quién juega?",
+  "setupTitle": "Nueva partida",
   "playersHint": "Jugadores o equipos, en cualquier orden. Un solo nombre para jugar en solitario.",
   "playerPlaceholder": "Jugador o equipo {n}",
   "addPlayer": "Añadir jugador",
@@ -138,5 +138,9 @@
   "readAloud": "{reader} lee en voz alta la pregunta y las respuestas, {name} responde.",
   "playerOne": "1 jugador",
   "playersMany": "{n} jugadores",
-  "questionsEach": "{n} preguntas cada uno"
+  "questionsEach": "{n} preguntas cada uno",
+  "playersLabel": "¿Quién juega?",
+  "modeRules": "Reglas del modo {mode}",
+  "chooseMode": "Jugar en modo {mode}",
+  "replay": "Volver a jugar"
 }
