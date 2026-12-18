@@ -362,27 +362,32 @@
     "fresh": {
       "name": {
         "fr": "Frais"
-      }
+      },
+      "dominantPen": 1
     },
     "floral": {
       "name": {
         "fr": "Fleuri"
-      }
+      },
+      "dominantPen": 6
     },
     "woody": {
       "name": {
         "fr": "Boisé"
-      }
+      },
+      "dominantPen": 8
     },
     "gourmand": {
       "name": {
         "fr": "Gourmand"
-      }
+      },
+      "dominantPen": 11
     },
     "oriental": {
       "name": {
         "fr": "Oriental"
-      }
+      },
+      "dominantPen": 10
     }
   },
   "cardTypes": {
@@ -419,7 +424,7 @@
       "answer": {
         "fr": "Voir tableau CRÉEZ UN PARFUM. Plusieurs réponses sont parfois possibles."
       },
-      "notes": "The answer table (booklet p.22-23) was not in the source files."
+      "notes": "Pens for each family come from the CRÉEZ UN PARFUM table, booklet p.22-23: tablePens on each card, dominantPen on each perfume family."
     },
     "mystery": {
       "deck": "deluxe",
@@ -539,6 +544,16 @@
         },
         "text": {
           "fr": "## Note de tête\n\n- Donne la première impression du parfum.\n- On perçoit ces facettes dès les premiers instants et pendant environ 30 minutes puis elles s’évaporent petit à petit.\n- Ce sont des facettes fraîches.\n\n## Note de cœur\n\n- Donne le « sillage » du parfum.\n- On perçoit ces facettes dès les premiers instants et jusqu’à 3 à 5 heures en fonction des matières utilisées.\n- Ce sont les facettes qui donnent le corps du parfum.\n\n## Note de fond\n\n- Donne de la profondeur et de la persistance au parfum.\n- On peut sentir ces facettes des jours durant.\n- Ce sont des facettes plus chaudes.\n\n## Les 12 facettes dans la pyramide\n\n[[widget:pyramid]]"
+        }
+      },
+      {
+        "id": "create",
+        "pages": "22–23",
+        "title": {
+          "fr": "Créez un parfum !"
+        },
+        "text": {
+          "fr": "1. Choisir la famille olfactive (première colonne à gauche). Ex. FLEURI Romantique.\n\n2. Prendre le crayon correspondant à la note dominante (note de cœur), Florale (crayon nº6). Tracer 2 lignes parfumées sur le papier mouillette en suivant les pointillés des 2 traits du milieu.\n\n3. Choisir 2 crayons correspondant aux notes secondaires (points sur la ligne romantique) :\n\n- 1 crayon pour la note de tête (plus fraîche : agrumes nº1 / verte nº2) et tracer un trait en suivant les pointillés de la ligne du haut.\n- 1 crayon pour la note de fond (ex : poudrée nº12) et tracer un trait en suivant les pointillés de la ligne du bas.\n\nLes exemples ci-dessous ne sont pas exhaustifs, juste des guides qui peuvent être enrichis au gré de votre créativité.\n\n**Attention !** Lorsque vous tracerez les lignes parfumées sur les papiers-mouillettes pour « créer des parfums », veillez à suivre les pointillés. Tracez les lignes l’une sous l’autre ! Ne pas les superposer afin de ne pas contaminer les crayons avec des odeurs différentes de la leur.\n\n## Le tableau\n\n★ = note dominante de la famille. Touchez une ligne pour la mettre en évidence.\n\n[[widget:perfume-table]]"
         }
       }
     ]
@@ -6695,9 +6710,14 @@
       },
       "status": "playable",
       "flags": [
-        "needs_booklet",
-        "answer_missing"
-      ]
+        "needs_booklet"
+      ],
+      "tablePens": [
+        3,
+        6,
+        8
+      ],
+      "tableRow": 6
     },
     "create-floral-frais": {
       "id": "create-floral-frais",
@@ -6721,9 +6741,16 @@
       },
       "status": "playable",
       "flags": [
-        "needs_booklet",
-        "answer_missing"
-      ]
+        "needs_booklet"
+      ],
+      "tablePens": [
+        1,
+        2,
+        5,
+        6,
+        8
+      ],
+      "tableRow": 5
     },
     "create-floral-fruite": {
       "id": "create-floral-fruite",
@@ -6747,9 +6774,16 @@
       },
       "status": "playable",
       "flags": [
-        "needs_booklet",
-        "answer_missing"
-      ]
+        "needs_booklet"
+      ],
+      "tablePens": [
+        1,
+        6,
+        7,
+        10,
+        11
+      ],
+      "tableRow": 7
     },
     "create-floral-romantique": {
       "id": "create-floral-romantique",
@@ -6773,9 +6807,15 @@
       },
       "status": "playable",
       "flags": [
-        "needs_booklet",
-        "answer_missing"
-      ]
+        "needs_booklet"
+      ],
+      "tablePens": [
+        1,
+        6,
+        8,
+        12
+      ],
+      "tableRow": 8
     },
     "create-floral-sensuel": {
       "id": "create-floral-sensuel",
@@ -6799,9 +6839,20 @@
       },
       "status": "playable",
       "flags": [
-        "needs_booklet",
-        "answer_missing"
-      ]
+        "needs_booklet"
+      ],
+      "tablePens": [
+        1,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tableRow": 9
     },
     "create-fresh-naturel": {
       "id": "create-fresh-naturel",
@@ -6825,9 +6876,17 @@
       },
       "status": "playable",
       "flags": [
-        "needs_booklet",
-        "answer_missing"
-      ]
+        "needs_booklet"
+      ],
+      "tablePens": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8
+      ],
+      "tableRow": 2
     },
     "create-fresh-petillant": {
       "id": "create-fresh-petillant",
@@ -6851,9 +6910,15 @@
       },
       "status": "playable",
       "flags": [
-        "needs_booklet",
-        "answer_missing"
-      ]
+        "needs_booklet"
+      ],
+      "tablePens": [
+        1,
+        2,
+        5,
+        9
+      ],
+      "tableRow": 1
     },
     "create-fresh-propre": {
       "id": "create-fresh-propre",
@@ -6877,9 +6942,15 @@
       },
       "status": "playable",
       "flags": [
-        "needs_booklet",
-        "answer_missing"
-      ]
+        "needs_booklet"
+      ],
+      "tablePens": [
+        1,
+        4,
+        5,
+        8
+      ],
+      "tableRow": 4
     },
     "create-fresh-sport": {
       "id": "create-fresh-sport",
@@ -6903,9 +6974,17 @@
       },
       "status": "playable",
       "flags": [
-        "needs_booklet",
-        "answer_missing"
-      ]
+        "needs_booklet"
+      ],
+      "tablePens": [
+        1,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "tableRow": 3
     },
     "create-gourmand-enveloppant": {
       "id": "create-gourmand-enveloppant",
@@ -6929,9 +7008,16 @@
       },
       "status": "playable",
       "flags": [
-        "needs_booklet",
-        "answer_missing"
-      ]
+        "needs_booklet"
+      ],
+      "tablePens": [
+        1,
+        8,
+        10,
+        11,
+        12
+      ],
+      "tableRow": 15
     },
     "create-gourmand-floral": {
       "id": "create-gourmand-floral",
@@ -6955,9 +7041,16 @@
       },
       "status": "playable",
       "flags": [
-        "needs_booklet",
-        "answer_missing"
-      ]
+        "needs_booklet"
+      ],
+      "tablePens": [
+        1,
+        5,
+        6,
+        7,
+        11
+      ],
+      "tableRow": 13
     },
     "create-gourmand-fruite": {
       "id": "create-gourmand-fruite",
@@ -6981,9 +7074,14 @@
       },
       "status": "playable",
       "flags": [
-        "needs_booklet",
-        "answer_missing"
-      ]
+        "needs_booklet"
+      ],
+      "tablePens": [
+        1,
+        7,
+        11
+      ],
+      "tableRow": 14
     },
     "create-oriental-enveloppant": {
       "id": "create-oriental-enveloppant",
@@ -7007,9 +7105,15 @@
       },
       "status": "playable",
       "flags": [
-        "needs_booklet",
-        "answer_missing"
-      ]
+        "needs_booklet"
+      ],
+      "tablePens": [
+        1,
+        8,
+        10,
+        12
+      ],
+      "tableRow": 19
     },
     "create-oriental-floral": {
       "id": "create-oriental-floral",
@@ -7033,9 +7137,18 @@
       },
       "status": "playable",
       "flags": [
-        "needs_booklet",
-        "answer_missing"
-      ]
+        "needs_booklet"
+      ],
+      "tablePens": [
+        1,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12
+      ],
+      "tableRow": 17
     },
     "create-oriental-frais": {
       "id": "create-oriental-frais",
@@ -7059,9 +7172,15 @@
       },
       "status": "playable",
       "flags": [
-        "needs_booklet",
-        "answer_missing"
-      ]
+        "needs_booklet"
+      ],
+      "tablePens": [
+        1,
+        4,
+        5,
+        10
+      ],
+      "tableRow": 16
     },
     "create-oriental-gourmand": {
       "id": "create-oriental-gourmand",
@@ -7085,9 +7204,16 @@
       },
       "status": "playable",
       "flags": [
-        "needs_booklet",
-        "answer_missing"
-      ]
+        "needs_booklet"
+      ],
+      "tablePens": [
+        1,
+        5,
+        7,
+        10,
+        11
+      ],
+      "tableRow": 18
     },
     "create-woody-enveloppant": {
       "id": "create-woody-enveloppant",
@@ -7111,9 +7237,18 @@
       },
       "status": "playable",
       "flags": [
-        "needs_booklet",
-        "answer_missing"
-      ]
+        "needs_booklet"
+      ],
+      "tablePens": [
+        1,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12
+      ],
+      "tableRow": 12
     },
     "create-woody-frais": {
       "id": "create-woody-frais",
@@ -7137,9 +7272,16 @@
       },
       "status": "playable",
       "flags": [
-        "needs_booklet",
-        "answer_missing"
-      ]
+        "needs_booklet"
+      ],
+      "tablePens": [
+        1,
+        3,
+        4,
+        5,
+        8
+      ],
+      "tableRow": 10
     },
     "create-woody-sec": {
       "id": "create-woody-sec",
@@ -7163,9 +7305,15 @@
       },
       "status": "playable",
       "flags": [
-        "needs_booklet",
-        "answer_missing"
-      ]
+        "needs_booklet"
+      ],
+      "tablePens": [
+        1,
+        8,
+        9,
+        12
+      ],
+      "tableRow": 11
     },
     "mystery-01": {
       "id": "mystery-01",

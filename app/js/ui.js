@@ -314,6 +314,29 @@
     }).join('') + '</div>';
   }
 
+  /** The CRÉEZ UN PARFUM table of the booklet (p.22-23), built from the "Créez un parfum" cards. */
+  function perfumeTableWidget() {
+    var b = app.content.bank, keys = sortedFacetKeys(), f = b.facets;
+    var cards = Object.keys(b.items).map(function (k) { return b.items[k]; })
+      .filter(function (it) { return it.type === 'create_perfume' && it.tablePens; })
+      .sort(function (x, y) { return (x.tableRow || 99) - (y.tableRow || 99); });
+    var head = '<tr><th></th>' + keys.map(function (k) {
+      return '<th style="--c:' + esc(facetColor(k)) + '"><a href="#/facets/' + esc(k) + '"><small>' + esc(c(f[k].name)) + '</small><span class="pen-dot">' + f[k].pen + '</span></a></th>';
+    }).join('') + '</tr>';
+    var body = Object.keys(b.perfumeFamilies).map(function (fam) {
+      var F = b.perfumeFamilies[fam], rows = cards.filter(function (it) { return it.family === fam; });
+      if (!rows.length) return '';
+      return '<tr class="fam"><th colspan="' + (keys.length + 1) + '">' + esc(c(F.name)) + '</th></tr>' + rows.map(function (it) {
+        var on = {}; it.tablePens.forEach(function (n) { on[n] = true; });
+        return '<tr tabindex="0"><th>' + esc(c(it.subFamily) || c(it.targetLabel)) + '</th>' + keys.map(function (k) {
+          var n = f[k].pen;
+          return '<td style="--c:' + esc(facetColor(k)) + '">' + (n === F.dominantPen ? '<b class="dom">★</b>' : on[n] ? '<i class="dot"></i>' : '') + '</td>';
+        }).join('') + '</tr>';
+      }).join('');
+    }).join('');
+    return '<div class="cp-table"><table><colgroup><col class="name">' + keys.map(function () { return '<col>'; }).join('') + '</colgroup><thead>' + head + '</thead><tbody>' + body + '</tbody></table></div>';
+  }
+
   function chapterScreen() {
     var list = chapters(), ch = chapterById(app.chapterId), i = list.indexOf(ch);
     var imgs = ch.images || {};
@@ -321,7 +344,7 @@
     var prev = list[i - 1], next = list[i + 1];
     return '<article class="chapter">' + crumb('#/booklet', t('bookletTitle')) +
       '<p class="kicker">' + esc(t('bookletPage', { n: ch.pages })) + '</p><h1>' + esc(c(ch.title)) + '</h1>' +
-      MP.booklet.render(c(ch.text), image, { pyramid: pyramidWidget }) + '</article>' +
+      MP.booklet.render(c(ch.text), image, { pyramid: pyramidWidget, 'perfume-table': perfumeTableWidget }) + '</article>' +
       '<div class="pager">' + (prev ? '<a class="btn ghost prev" href="#/booklet/' + esc(prev.id) + '">‹ ' + esc(c(prev.title)) + '</a>' : '<span></span>') +
       (next ? '<a class="btn ghost next" href="#/booklet/' + esc(next.id) + '">' + esc(c(next.title)) + ' ›</a>'
         : '<a class="btn ghost next" href="#/facets">' + esc(t('facetsTitle')) + ' ›</a>') + '</div>' +
@@ -564,6 +587,9 @@
       setup: function () { app.screen = 'setup'; render(); },
       facets: function () { location.hash = '#/facets'; },
       booklet: function () { location.hash = '#/booklet'; }
+    });
+    if (app.screen === 'chapter') main.querySelectorAll('.cp-table tbody tr[tabindex]').forEach(function (tr) {
+      tr.addEventListener('click', function () { tr.classList.toggle('hl'); });
     });
     if (app.screen === 'setup') bindSetup(main);
     if (app.screen === 'game') bindGame(main);

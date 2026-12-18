@@ -109,5 +109,20 @@
   "loading": "Chargement…",
   "loadError": "Le contenu du jeu n’a pas pu être chargé.",
   "loadErrorHint": "Si vous avez ouvert le fichier directement, utilisez la version en un seul fichier ou servez le dossier en http.",
-  "footer": "Master Parfums · version digitale"
+  "footer": "Master Parfums · version digitale",
+  "cpLine1": "Ligne 1 · Note de tête",
+  "cpLines23": "Lignes 2 et 3 · Note de cœur",
+  "cpLine4": "Ligne 4 · Note de fond",
+  "cpPickTop": "Choisissez 1 crayon pour la ligne du haut :",
+  "cpPickHeart": "Choisissez 1 crayon, tracé sur les 2 lignes du milieu :",
+  "cpPickBase": "Choisissez 1 crayon pour la ligne du bas :",
+  "cpDominant": "note dominante de la famille",
+  "cpBaseFallback": "Aucun crayon de fond n’est coché pour cette famille dans le livret : prenez un crayon de cœur, de préférence le plus chaud.",
+  "cpBlotter": "Mouillette",
+  "cpWarn": "Tracez les lignes l’une sous l’autre, sans les superposer, pour ne pas mélanger les odeurs des crayons. Ventilez la mouillette, puis sentez.",
+  "cpTableRow": "Voir la ligne du tableau du livret (p. 22–23)",
+  "cpFullRule": "Règle complète de la carte",
+  "cpDone": "J’ai tracé mes 4 lignes, on sent !",
+  "cpRecipe": "Votre parfum (lignes 1 à 4) :",
+  "cpJudge": "Faites sentir la mouillette à la table. Le parfum correspond-il à la famille ?"
 }
