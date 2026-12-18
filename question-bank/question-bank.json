@@ -517,7 +517,56 @@
             "src": "media/booklet/olfaction.png",
             "alt": {
               "fr": "Coupe de la tête : bulbe olfactif, épithélium olfactif, cils olfactifs, voie orthonasale et voie rétronasale."
-            }
+            },
+            "labels": [
+              {
+                "id": "bulb",
+                "x": 33.9,
+                "y": 28.2,
+                "align": "end",
+                "text": {
+                  "fr": "BULBE OLFACTIF"
+                }
+              },
+              {
+                "id": "epithelium",
+                "x": 33.9,
+                "y": 39.7,
+                "align": "end",
+                "text": {
+                  "fr": "ÉPITHÉLIUM OLFACTIF"
+                }
+              },
+              {
+                "id": "cilia",
+                "x": 33.9,
+                "y": 50.7,
+                "align": "end",
+                "text": {
+                  "fr": "CILS OLFACTIFS"
+                }
+              },
+              {
+                "id": "orthonasal",
+                "x": 33.9,
+                "y": 70.0,
+                "align": "end",
+                "strong": true,
+                "text": {
+                  "fr": "VOIE ORTHONASALE"
+                }
+              },
+              {
+                "id": "retronasal",
+                "x": 60.3,
+                "y": 60.8,
+                "align": "start",
+                "strong": true,
+                "text": {
+                  "fr": "VOIE RÉTRONASALE"
+                }
+              }
+            ]
           }
         }
       },

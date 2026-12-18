@@ -32,40 +32,102 @@
   },
   "facets": {
     "citrus": {
-      "name": "Agrumi"
+      "name": "Agrumi",
+      "title": "sfaccettatura agrumi",
+      "lead": "Una sfaccettatura «colonia» che evoca una passeggiata in un aranceto: un accordo di bergamotto, limone e mandarino, frizzante, scintillante e pieno di energia. Può ricordare le acque di Colonia.",
+      "intro": "Si parla anche di sfaccettatura esperidata:\n\nEsperidato deriva dalla mitologia greca: il giardino delle Esperidi ospitava gli alberi dai pomi d’oro, che erano aranci.",
+      "ingredients": "Bergamotto, limone, mandarino, arancia, petitgrain (essenza dei rametti e delle foglie dell’arancio amaro), cedro, pompelmo, yuzu, calamansi, finger lime, verbena (anche se la verbena non è un agrume ma una pianta, il suo profumo è esperidato e per questo la si colloca in questa sfaccettatura)…",
+      "usage": "Questa sfaccettatura si trova nelle note di testa.\n\nQueste materie prime sono in genere intense ma molto fugaci.\n\nÈ la base delle acque fresche e delle acque di Colonia, a cui si aggiungono sfaccettature aromatiche, chypre* e/o floreali.",
+      "words": "Fresco, frizzante, allegro, rinvigorente, acidulo, vivace, solare, discreto…",
+      "footnote": "chypre: la sfaccettatura (e anche famiglia) chypre prende il nome dal profumo Chypre di Coty (1917). Conteneva un accordo di materie prime che è diventato la base dei profumi chypre (bergamotto, rosa/gelsomino, geranio, muschio di quercia, patchouli, labdano), con connotazioni molto glamour."
     },
     "green": {
-      "name": "Verde"
+      "name": "Verde",
+      "title": "sfaccettatura verde",
+      "lead": "Una sfaccettatura vegetale e vivace che evoca l’erba appena tagliata e le foglie stropicciate.",
+      "ingredients": "Galbano, gemma di ribes nero, giacinto, violetta, rabarbaro, erba tagliata (cis-3-esenolo, una molecola presente in natura nella maggior parte delle piante)…",
+      "usage": "Questa sfaccettatura si trova nelle note di testa.\n\nI profumi verdi sono diventati di moda dopo la Seconda guerra mondiale, celebrando un senso di libertà e di leggerezza del vivere con fragranze più primaverili, segno di rinnovamento: fragranze dalle note verdi dinamiche e con accenni di natura in fiore.\n\nLa coscienza ecologica dell’inizio del XXI secolo ha riportato di moda le fragranze verdi.",
+      "words": "naturale, fresco, giovane, dinamico, frizzante, vegetale, negozio di fiori, primaverile, leggero, croccante, discreto…"
     },
     "aquatic": {
-      "name": "Acquatica"
+      "name": "Acquatica",
+      "title": "sfaccettatura acquatica",
+      "lead": "Un accordo acquatico salato. Un leggero odore di alghe che evoca una passeggiata su una spiaggia dell’oceano, quando gli spruzzi del mare ti accarezzano il viso.",
+      "ingredients": "Anche se esistono alcuni assoluti di alghe, i profumieri usano soprattutto molecole sintetiche: il calone (la prima nota marina della storia della profumeria, creato nel 1966), l’helional (più acquatico che marino, meno «iodato»)…",
+      "usage": "La sfaccettatura marina/acquatica è diventata di moda negli anni ’90. È nata una nuova generazione di «acque». Con l’attenzione rivolta alla tutela del pianeta, è emerso un bisogno di natura, di benessere e di purificazione attraverso l’acqua (il boom delle spa).\n\nÈ apparso un nuovo approccio alla freschezza pura, sia nella profumeria femminile sia in quella maschile, con note marine e acquatiche.",
+      "words": "marino, iodato, salato, acquatico, trasparente, fresco, naturale, sportivo, rinvigorente, tonificante, profumi di mare, brezza marina, alghe, ostriche, lago, cascata d’acqua dolce…"
     },
     "aromatic": {
-      "name": "Aromatica"
+      "name": "Aromatica",
+      "title": "sfaccettatura aromatica",
+      "lead": "Un accordo di piante aromatiche che evoca freschezza, benessere e purezza.",
+      "ingredients": "Lavanda, lavandino, rosmarino, canfora, salvia sclarea, artemisia, menta, anice, timo, basilico…",
+      "usage": "La sfaccettatura aromatica è una delle più antiche della storia della profumeria. Nell’Antichità si attribuivano a queste erbe aromatiche poteri divini.\n\nNel Medioevo queste piante medicinali crescevano negli «orti dei semplici» dei monasteri («semplici» perché a una pianta corrispondeva un disturbo), che i monaci trasformavano in tisane, decotti e altri elisir curativi. La sfaccettatura aromatica è entrata in profumeria attraverso i dopobarba, per le proprietà antisettiche e lenitive dei suoi ingredienti. È diventata logicamente una base classica dei profumi maschili: una sensazione al tempo stesso fresca e virile.",
+      "words": "Pulito, sacchetti di erbe, gariga, rustico, macchia mediterranea, Provenza, energizzante, tonificante, lenitivo, purificante, medicinale, canforato…"
     },
     "spicy": {
-      "name": "Speziata"
+      "name": "Speziata",
+      "title": "sfaccettatura speziata fresca",
+      "lead": "Un accordo di spezie fresche, vivace e pieno di slancio. Un invito a un viaggio esotico.",
+      "ingredients": "Esistono spezie calde (cannella, chiodo di garofano, noce moscata, zenzero, pepe nero) e spezie fresche (cardamomo, zenzero, coriandolo…). Questa penna è un accordo di spezie fresche.",
+      "usage": "Usate in medicina e in cucina, le spezie sono state a lungo considerate merci di origine misteriosa, e sono state la fonte di un commercio molto redditizio.\n\nLa sfaccettatura speziata fresca porta una luminosità simile alla freschezza degli agrumi, ma invece di un tocco acidulo porta una vivacità leggermente piccante ed esotica.",
+      "words": "Piccante, incisivo, fresco, vivace, esotico, afrodisiaco, speziato, deciso, pungente, tonificante, appetitoso…"
     },
     "floral": {
-      "name": "Floreale"
+      "name": "Floreale",
+      "title": "sfaccettatura floreale",
+      "lead": "Una nota innocente e romantica costruita attorno a una rosa aerea vestita di sfaccettature fruttate (ribes nero, lampone).",
+      "ingredients": "Le note floreali hanno diverse sfaccettature. Questa penna è la sfaccettatura floreale rosata (rosa, peonia…), con il profumo delicato di un bouquet romantico.\n\nEsistono altre sfaccettature floreali: floreale primaverile (con accenni verdi di mughetto, giacinto, foglia di violetta…), fiori bianchi (fiori inebrianti come gelsomino, fiore d’arancio, tuberosa…), floreale speziato (garofano, giglio…), floreale solare (ylang-ylang, tiaré, frangipane…).",
+      "usage": "Le sfaccettature floreali si usano nelle note di cuore e danno forma alla personalità di un profumo.\n\nI profumi floreali sono la maggior parte dei profumi venduti nel mondo. Nella cultura occidentale, dal secolo scorso, la maggior parte dei profumi floreali è considerata esclusivamente femminile. In Medio Oriente, invece, gli uomini apprezzano molto la rosa, per esempio.",
+      "words": "Fiorito, bouquet romantico, luminoso, femminile, grazioso, voluttuoso, elegante, delicato, tenero, morbido, discreto, sottile, raffinato, seducente…"
     },
     "fruity": {
-      "name": "Fruttata"
+      "name": "Fruttata",
+      "title": "sfaccettatura fruttata",
+      "lead": "Un cocktail colorato di frutti rossi maturi, o un cucchiaio di marmellata rubato dalla pentola ancora calda…",
+      "ingredients": "Le note fruttate hanno diverse sfaccettature. Questa penna è la sfaccettatura fruttata dei frutti rossi (fragola, melagrana, lampone).\n\nEsistono altre sfaccettature fruttate: frutti del frutteto (mela, pera, pesca, fico, prugna…), frutti d’acqua (melone, anguria…), frutti tropicali (frutto della passione, mango, ananas, cocco…). Alcune materie prime naturali hanno anche note fruttate senza essere frutti, come l’osmanto, un piccolo fiore cinese con accenti di albicocca.",
+      "usage": "Le sfaccettature fruttate si trovano di solito nelle note di cuore, per «vestire» un’altra nota (floreale, gourmand…).\n\nPer quanto appetitosi, la maggior parte dei frutti è piena d’acqua e non può dare un’essenza. Il loro odore va quindi riprodotto in laboratorio con materie prime sintetiche. Partendo dal Brasile, dove le note fruttate sono molto amate, i profumi floreali fruttati hanno dettato la tendenza degli ultimi decenni, insieme ai profumi gourmand.",
+      "words": "Fruttato, marmellata, caramelle, succoso, polposo, appetitoso, invitante, morbido, colorato, delizioso, dolce, succulento, gustoso, allegro, vellutato, solare, cocktail estivo, infanzia confortante…"
     },
     "woody": {
-      "name": "Legnosa"
+      "name": "Legnosa",
+      "title": "sfaccettatura legnosa",
+      "lead": "Una sensazione legnosa che unisce la morbidezza dei trucioli di cedro e l’energia nervosa delle radici di vetiver. Il comfort di uno chalet, il calore di una sauna…",
+      "ingredients": "Le note legnose hanno diverse sfaccettature. Questa penna è la sfaccettatura dei legni secchi (cedro, vetiver, pino).\n\nEsistono altre sfaccettature legnose: legni caldi (sandalo, cashmeran®…), legni affumicati/cuoiati (guaiaco, cedro del Libano, oud), sottobosco (patchouli, muschio di quercia), legno cipriato (iris: si usa il rizoma dell’iris).",
+      "usage": "La sfaccettatura legnosa può trovarsi al confine tra note di cuore e note di fondo, a seconda delle materie prime. Ma in generale queste note riscaldano il profumo dal fondo. Usati fin dall’Antichità, i legni venivano bruciati durante le cerimonie religiose. Sono note intense e profonde. Formano anche una famiglia olfattiva a sé. I profumi legnosi tendono a essere riservati agli uomini, ma queste note calde e intense possono essere perfettamente unisex.",
+      "words": "caldo, intenso, confortevole, rassicurante, rotondo, nobile, trucioli di matita, sauna, raffinato, ovattato…"
     },
     "mystic": {
-      "name": "Mistica"
+      "name": "Mistica",
+      "title": "sfaccettatura mistica",
+      "lead": "Un accordo mistico che ricorda l’odore di una chiesa piena di fumo d’incenso.",
+      "ingredients": "La sfaccettatura mistica viene da quelle che i profumieri chiamano note balsamiche: note di balsami (balsamo del Perù, balsamo di Tolù), resine (incenso/olibano, mirra, benzoino, storace) e gomme (opoponax). Queste materie provengono da alberi il cui tronco viene inciso perché la linfa/resina densa e appiccicosa coli e si indurisca all’aria.",
+      "usage": "Fin dalla notte dei tempi le resine sono state bruciate per comunicare con gli dèi, con il loro fumo che saliva verso il cielo.\n\nNell’Antico Egitto i faraoni venivano imbalsamati con bende imbevute di una miscela resinosa, perché il corpo non si decomponesse nel viaggio verso il mondo degli dèi.\n\nLa mirra e l’incenso sono due dei tre doni offerti a Gesù Bambino. Questa sfaccettatura si usa in genere nei profumi ambrati/orientali, a cui dona mistero e sensualità.",
+      "words": "mistico, misterioso, intenso, religioso, sensuale, caldo, orientale, chiaroscuro, spirituale, sacro, penetrante…"
     },
     "amber": {
-      "name": "Ambrata"
+      "name": "Ambrata",
+      "title": "sfaccettatura ambrata",
+      "lead": "Un morbido accordo ambrato in cui la rotondità sensuale delle note di vaniglia si fonde con il calore voluttuoso dell’Oriente.",
+      "ingredients": "Patchouli, vaniglia, sandalo, labdano di cisto, ambra grigia, mirra, ambroxan®…",
+      "usage": "La sfaccettatura ambrata si usa nei cosiddetti profumi orientali, in riferimento agli accordi usati tradizionalmente nella profumeria araba, dove l’ambra grigia era uno degli ingredienti chiave. Questa materia odorosa viene da una concrezione del capodoglio che, dopo aver galleggiato sul mare dove il sale e il sole la seccano, si trasforma in una specie di pietra grigia dall’odore caldo e animale. L’ambra grigia non va confusa con l’ambra gialla, una resina fossile usata in gioielleria che non ha alcun odore. La confusione nasce dal colore della resina d’ambra, ancora usato per illustrare l’accordo ambrato… L’ambra grigia è rara e costosa, per questo viene spesso sostituita da materie sintetiche come l’ambroxan®…\n\nLa sfaccettatura ambrata porta calore, morbidezza e sensualità alle note di fondo.",
+      "words": "sensuale, caldo, voluttuoso, orientale, carnale, avvolgente, morbido, opulento, animale, rotondo, sexy, vellutato, ammaliante, inebriante, afrodisiaco…"
     },
     "gourmand": {
-      "name": "Gourmand"
+      "name": "Gourmand",
+      "title": "sfaccettatura gourmand",
+      "lead": "Un accordo confortante di zucchero fuso che ci riporta dritti all’infanzia.",
+      "ingredients": "La sfaccettatura gourmand ha diversi tipi di note. Questa penna è la sfaccettatura gourmand caramello, riprodotta con molecole sintetiche come l’etil maltolo, che evocano il caramello, lo zucchero filato, le mele caramellate, la tarte tatin, le caramelle mou…\n\nAltre note gourmand possono essere la frutta candita, la frutta secca tostata (mandorla, nocciola tostata), la frutta essiccata (dattero, fico…), il moka (caffè, cioccolato, panna), il pan di zenzero (miele, cannella, anice…), i biscotti (burro, vaniglia…), il latte caldo…",
+      "usage": "La sfaccettatura gourmand dona comfort per il suo lato di ricordo d’infanzia, e anche una certa sensualità «sexy» per il suo lato appetitoso.\n\nLe note gourmand (fruttate) hanno cominciato a essere usate all’inizio del XX secolo grazie a note sintetiche appena scoperte (che evocano prugna, pesca, vaniglia…). Ma è soprattutto dagli anni ’90, con materie sintetiche che ricordano il caramello, che la sfaccettatura è davvero esplosa, fino a creare una nuova famiglia olfattiva. Thierry Mugler ha lanciato questa tendenza dei profumi «gourmand» con Angel nel 1992, un leader molto imitato. I profumi gourmand sono ancora oggi la tendenza principale della profumeria.",
+      "words": "appetitoso, rotondo, caramello, dolce, rassicurante, morbido, sensuale, sexy, mieloso, delizioso, confortante, opulento, squisito, gustoso, succulento…"
     },
     "powdery": {
-      "name": "Cipriata"
+      "name": "Cipriata",
+      "title": "sfaccettatura cipriata",
+      "lead": "Un accordo cipriato che rassicura con la sua delicatezza e morbidezza, come il profumo della cipria di riso di una volta.",
+      "ingredients": "Rosa, violetta, iris, riso, muschi bianchi…",
+      "usage": "La sfaccettatura cipriata arrotonda e ammorbidisce i profumi floreali, legnosi od orientali. Le sue note di talco e di muschio danno un effetto pelle vellutata. I muschi sintetici, chiamati anche muschi bianchi, portano questo effetto trasparente, cotonoso, rassicurante, «cocooning». La nota di violetta rosata evoca il lato un po’ rétro delle ciprie di una volta. Note molto tenere, morbide e intime.",
+      "words": "Tenero, vellutato, cotonoso, avvolgente, rassicurante, muschiato, rotondo, puro, confortante, intimo, sensuale, cocooning, sottile, delicato, carezza, cipria di riso…"
     }
   },
   "perfumeFamilies": {
@@ -103,6 +165,68 @@
     },
     "anosmia": {
       "name": "Anosmia temporanea"
+    }
+  },
+  "booklet": {
+    "chapters": {
+      "foreword": {
+        "images": {
+          "anne-laure": {
+            "alt": "Anne-Laure Hennequin, creatrice di Master Parfums, con in mano un ventaglio di carte del gioco."
+          }
+        },
+        "title": "Prefazione",
+        "text": "**Restituire al 5° senso il posto che merita e tuffarsi nel mondo del profumo divertendosi: è questo l’obiettivo di Master Parfums®, giochi educativi per tutti che «vi mettono al corrente» sul profumo stimolando olfatto e creatività.**\n\n[[image:anne-laure]]\n\nViviamo in un mondo iper-profumato e, paradossalmente, l’olfatto è il senso meno usato. Eppure il profumo, invisibile e fonte di emozioni irresistibili, ci incuriosisce.\n\nOggi i consumatori, sommersi da un fiume di novità che sembrano tutte uguali, hanno perso i loro punti di riferimento.\n\nE la formazione dei consulenti di vendita su queste numerose novità ha la priorità su ciò che dovrebbe essere la base della loro competenza: la cultura del profumo. Questo spiega in parte l’ascesa della profumeria alternativa, detta di nicchia o confidenziale…\n\nAppassionata di profumo fin dall’infanzia, con 20 anni di esperienza nella formazione internazionale per grandi aziende di profumeria, amo destreggiarmi con passione tra il mondo del profumo, la sua cultura e i suoi marchi.\n\nAllora ho pensato: visto che la cultura del profumo fatica ad arrivare nelle profumerie, perché non portarla direttamente agli amanti del profumo?\n\nHo sentito di avere una missione: rendere semplice l’educazione al profumo e condividerne la cultura con tutti.\n\nCosì ho deciso di creare una collezione di giochi educativi per gli amanti del profumo, principianti o esperti, appassionati o non ancora.\n\nPermetteranno ai principianti di imparare la cultura del profumo, e agli altri di mettere alla prova le proprie conoscenze, e magari di approfondirle.\n\nAllora, vi metto al corrente sul profumo?…\n\n*Anne-Laure Hennequin*"
+      },
+      "fifth-sense": {
+        "title": "Il 5° senso, l’ultima ruota del carro…",
+        "text": "## Un mondo iper-profumato?\n\nTutto intorno a noi è profumato, niente sfugge: dai prodotti per l’igiene ai parcheggi, dalla metropolitana ai negozi, il nostro naso è stimolato di continuo, a volte persino saturato.\n\nL’odore del corpo, dal canto suo, resta un fattore delle relazioni umane che interessa molte persone: qualunque sia il loro reddito e le loro ragioni, la maggior parte delle persone si profuma…\n\n## Il senso più dimenticato…\n\nSenza educazione olfattiva, l’olfatto si usa soprattutto in modo passivo e quasi sempre involontario, dato che il naso è anche l’organo con cui respiriamo!\n\nLa prova: fin dall’infanzia la scuola ci insegna arti visive, musica e canto, letteratura, teatro, a volte cucina, ma non ci sono lezioni sul profumo e sugli odori…\n\nOgni anno la scuola controlla la nostra vista, il nostro udito (alle visite mediche), il nostro tatto (con le attività manuali), ma l’olfatto?…\n\nAlcune scuole si sono aperte di recente al gusto, ma sono stati proposti solo pochi laboratori sull’olfatto… lontano dall’interesse che possono suscitare gli altri sensi.\n\n[[image:perfume-hand]]\n\n## Un senso sottovalutato…\n\nEppure, senza olfatto la vita può diventare molto insipida: più olfatto significa più gusto, più emozioni create da odori che ci danno un grande piacere interiore.\n\n«Niente sa più di niente». È quello che dicono le persone affette da anosmia dopo un incidente o una malattia. Non solo perdono molti piaceri e sensazioni, ma non riuscire a sentire certi odori può anche causare incidenti che possono essere mortali (fumo, bruciato, gas, cibo avariato…).",
+        "images": {
+          "perfume-hand": {
+            "alt": "Una mano vaporizza un profumo, circondata da volute colorate."
+          }
+        }
+      },
+      "smell": {
+        "title": "Il senso dell’olfatto",
+        "text": "## Le 2 vie dell’olfatto\n\n**La via ortonasale: attraverso le narici.** Le molecole odorose dell’aria che respiriamo salgono attraverso le narici fino all’epitelio olfattivo, dove inizia una staffetta di informazioni verso il cervello, per analizzare ciò che sentiamo.\n\n**La via retronasale: attraverso il fondo della gola.** Il gusto ci permette di distinguere i sapori (dolce, salato, acido, amaro, umami), oltre alla temperatura e alla consistenza di ciò che mettiamo in bocca. I composti odorosi di ciò che mastichiamo passano dal fondo della gola (faringe) e salgono nel naso fino all’epitelio olfattivo: si parla di retro-olfazione. Quando abbiamo il naso chiuso, è difficile riconoscere gli aromi di ciò che mangiamo o beviamo.\n\n[[image:olfaction]]\n\n**L’epitelio olfattivo**, nella parte alta della cavità nasale (tra gli occhi), è chiamato anche «mucosa olfattiva» perché è ricoperto di muco (quello che ci cola dal naso quando abbiamo il raffreddore).\n\nContiene **i neuroni olfattivi**, il cui ruolo è:\n\n- catturare le molecole odorose (con le loro ciglia)\n- riconoscere le molecole odorose (con i loro recettori olfattivi)\n- tradurre il messaggio chimico delle molecole odorose in un messaggio nervoso che il cervello può capire\n- inviare questi messaggi al bulbo olfattivo nel cervello\n\nNella mucosa olfattiva umana ci sono circa 5 milioni di neuroni olfattivi!\n\n## Il viaggio olfattivo nel cervello\n\nNon appena le molecole odorose vengono catturate dalle ciglia olfattive, inizia una staffetta: il messaggio olfattivo passa per diverse «mani» prima di poter essere riconosciuto consapevolmente. Questa corsa non dura più di 1 secondo!\n\n**Tappa 1: il bulbo olfattivo**\n\n> «Sento un odore…»\n\nLe molecole odorose restano catturate sulle ciglia della mucosa olfattiva. Una volta tradotto il messaggio chimico in impulso nervoso, questo viene portato al bulbo olfattivo, che legge il «codice a barre» (impulso nervoso) inviato dai neuroni e crea una carta d’identità olfattiva.\n\nPoi i neuroni del bulbo olfattivo inviano questa «carta d’identità olfattiva» alla corteccia olfattiva…\n\n**Tappa 2: la corteccia olfattiva**\n\n> «Mmmm! Mi piace! Mi ricorda qualcosa… ce l’ho sulla punta della lingua!»\n\nFa parte del sistema limbico, sede delle emozioni e dei comportamenti istintivi. È una zona «non consapevole»: notiamo qualcosa (sensazioni, emozioni) ma non possiamo ancora analizzarlo.\n\n**Tappa 3: la corteccia orbitofrontale**\n\n> «Ma certo, è quello!!!»\n\nÈ la parte del cervello in cui prendiamo coscienza delle nostre sensazioni, possiamo analizzarle e dar loro un nome.\n\n## L’emozione arriva prima del riconoscimento\n\nSi dice che l’olfatto sia un senso «primario» perché è direttamente legato alle emozioni. E poiché il naso è lo stesso organo con cui respiriamo e sentiamo gli odori, non possiamo sfuggirgli: se smettiamo di respirare, moriamo! Il nostro olfatto è quindi stimolato di continuo.",
+        "images": {
+          "olfaction": {
+            "alt": "Sezione della testa: bulbo olfattivo, epitelio olfattivo, ciglia olfattive, vie ortonasale e retronasale.",
+            "labels": {
+              "bulb": "BULBO OLFATTIVO",
+              "epithelium": "EPITELIO OLFATTIVO",
+              "cilia": "CIGLIA OLFATTIVE",
+              "orthonasal": "VIA ORTONASALE",
+              "retronasal": "VIA RETRONASALE"
+            }
+          }
+        }
+      },
+      "history": {
+        "title": "Il profumo attraverso i secoli",
+        "text": "Il profumo fa parte della vita umana dalla notte dei tempi.\n\nLa parola profumo viene dal latino **per fumum** (attraverso il fumo), perché il profumo è stato usato per la prima volta bruciando incenso, quasi 7000 anni a.C.\n\nPoi sono arrivati gli oli e gli unguenti fatti con fiori, piante aromatiche e resine, che profumavano la pelle e i capelli, ma servivano anche a imbalsamare i morti e a profumare le statue per glorificare gli dèi.\n\n[[image:egypt-1]]\n\nIl principio della distillazione, che ha permesso di ottenere acque di piante e di fiori, è stato creato intorno al 3500 a.C. dagli arabi, che inventarono l’alambicco. I grandi esploratori e i crociati riportarono in Europa nuove materie prime, arricchendo la tavolozza del profumiere, e il profumo come lo conosciamo si è sviluppato nel Medioevo con l’uso dell’alcol.\n\nIl ruolo del profumo è cambiato nel corso dei secoli e ha seguito le tendenze socioculturali, come parte integrante dei costumi dei popoli.\n\nDopo essere stato a lungo un lusso prodotto per l’élite in piccole quantità, il profumo si è diffuso su larga scala con la rivoluzione industriale europea alla fine del XIX secolo.\n\nIl progresso scientifico ha scoperto nuove molecole, le grandi fabbriche hanno permesso di produrre fragranze e flaconi in maggiori quantità, e la pubblicità ha promosso i profumi presso una nuova clientela.\n\n[[image:egypt-2]]\n\nNegli anni ’80 la globalizzazione ha diffuso l’uso del profumo in tutto il mondo e ha permesso di scoprire e condividere diversi stili di fragranza, materie prime e modi di portare il profumo.\n\nAnche se il profumo non viene usato né apprezzato allo stesso modo da una cultura all’altra, è presente ovunque, in forme, stili e intensità diverse.\n\nChe sia visto come un profumo personale, una coperta di Linus rassicurante, un modo per distinguersi, per sedurre, per rilassarsi, per curarsi, per pregare, o semplicemente come parte di uno stile di vita sano, il profumo ha sempre fatto parte della nostra vita e della nostra storia.",
+        "images": {
+          "egypt-1": {
+            "alt": "Affresco egizio: una donna annusa un fiore di loto."
+          },
+          "egypt-2": {
+            "alt": "Affresco egizio: due donne che tengono fiori di loto."
+          }
+        }
+      },
+      "construction": {
+        "title": "Come si costruisce un profumo",
+        "text": "Come un compositore che crea prima la musica nella sua mente, il profumiere compone la fragranza con delle note (le materie prime/gli odori). Assembla queste note per creare accordi (accordi/sfaccettature). E dal modo in cui queste sfaccettature si combinano nasce lo stile (famiglia olfattiva) della composizione.\n\n## Piramide e sfaccettature olfattive\n\nMentre un musicista compone a partire da uno spartito, un profumiere costruisce i profumi a partire da uno schema a forma di piramide. Questa piramide, chiamata **«piramide olfattiva»**, mostra come è composto un profumo in base all’evoluzione del suo odore nel tempo.\n\nIl modo in cui è organizzata questa piramide dà rilievo a una fragranza e personalità a un profumo.\n\nCome un pittore usa colori più chiari per dare luce e più scuri per dare ombra e profondità, il profumiere usa le diverse intensità e la persistenza delle materie per dare rilievo ai profumi.\n\nLa piramide ha 3 parti: la nota di testa, la nota di cuore e la nota di fondo (vedi il capitolo «La piramide olfattiva»).\n\n## Famiglie olfattive\n\nPer darci dei punti di riferimento, le fragranze sono suddivise in categorie chiamate «famiglie olfattive».\n\nPer continuare l’allegoria musicale, la famiglia olfattiva si potrebbe paragonare allo stile di un brano. In un istante il nostro orecchio distingue la musica latina dalla musica araba o asiatica… Allo stesso modo, con un po’ di pratica, si riconosce facilmente un profumo orientale, floreale o legnoso…\n\nLe sfaccettature, o sottofamiglie, si possono paragonare al ritmo della musica. Nella musica latina distinguiamo una salsa da una samba o da un tango per il ritmo e gli strumenti. Allo stesso modo, un profumo floreale può avere una sfaccettatura fruttata: si chiama allora FLOREALE fruttato. Se ha una sfaccettatura legnosa, è un FLOREALE legnoso.\n\nA seconda del ritmo scelto, il compositore crea melodie assemblando diverse note, accordi e sfaccettature. È il tocco personale e unico dell’opera.\n\nEsiste una classificazione accademica ufficiale in 7 famiglie olfattive (quella della Société Française des Parfumeurs), ma oggi ci sono molte varianti di questa classificazione originale.\n\nLa classificazione qui sotto è una versione semplificata in cinque famiglie. Usa parole semplici ed evocative, facili da capire e da immaginare come odori. A seconda delle sfaccettature scelte per comporre il profumo, queste famiglie si possono descrivere con degli aggettivi.\n\n| Fresco | Floreale | Legnoso | Gourmand | Orientale |\n| Frizzante | Fresco | Fresco | Fruttato | Fresco |\n| Naturale | Acquatico | Secco | Caramello | Floriental (floreale + orientale) |\n| Sportivo | Fruttato | Avvolgente | Cremoso | Gourmand |\n| Pulito | Romantico | | | Avvolgente |\n| | Sensuale | | | |"
+      },
+      "pyramid": {
+        "title": "La piramide olfattiva",
+        "text": "## Nota di testa\n\n- Dà la prima impressione del profumo.\n- Queste sfaccettature si percepiscono fin dai primi istanti e per circa 30 minuti, poi evaporano a poco a poco.\n- Sono sfaccettature fresche.\n\n## Nota di cuore\n\n- Dà al profumo la sua «scia».\n- Queste sfaccettature si percepiscono fin dai primi istanti e fino a 3-5 ore, a seconda delle materie usate.\n- Queste sfaccettature danno corpo al profumo.\n\n## Nota di fondo\n\n- Dà al profumo profondità e persistenza.\n- Queste sfaccettature si sentono per giorni.\n- Sono sfaccettature più calde.\n\n## Le 12 sfaccettature nella piramide\n\n[[widget:pyramid]]"
+      },
+      "create": {
+        "title": "Crea un profumo!",
+        "text": "1. Scegli la famiglia olfattiva (prima colonna a sinistra). Es. FLOREALE Romantico.\n\n2. Prendi la penna della nota dominante (nota di cuore), Floreale (penna n. 6). Traccia 2 linee profumate sulla mouillette seguendo i puntini dei 2 tratti centrali.\n\n3. Scegli 2 penne per le note secondarie (punti sulla riga romantico):\n\n- 1 penna per la nota di testa (più fresca: agrumi n. 1 / verde n. 2), e traccia una linea seguendo la linea tratteggiata in alto.\n- 1 penna per la nota di fondo (es. cipriata n. 12), e traccia una linea seguendo la linea tratteggiata in basso.\n\nGli esempi qui sotto non sono esaustivi, solo delle guide che la tua creatività può arricchire.\n\n**Attenzione!** Quando tracci le linee profumate sulle mouillette per «creare profumi», segui le linee tratteggiate. Traccia le linee una sotto l’altra! Mai una sopra l’altra, per non contaminare le penne con odori diversi dal loro.\n\n## La tabella\n\n★ = nota dominante della famiglia. Tocca una riga per evidenziarla.\n\n[[widget:perfume-table]]"
+      }
     }
   },
   "items": {
