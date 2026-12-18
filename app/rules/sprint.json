@@ -70,5 +70,10 @@
     "label": "question"
   },
   "gauge": "levels",
-  "showScores": true
+  "showScores": true,
+  "backdrop": {
+    "x": 0.85,
+    "y": 0.15,
+    "zoom": 1.4
+  }
 }

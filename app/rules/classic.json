@@ -69,5 +69,8 @@
     "target": 3
   },
   "gauge": "rings",
-  "showScores": true
+  "showScores": true,
+  "backdrop": {
+    "x": 0.46
+  }
 }

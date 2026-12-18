@@ -100,6 +100,7 @@ Copy a file in `rules/`, give it a new `id`, and list it in `app.config.json →
 | `end` | `{ "type": "rounds", "rounds": 5 }`, `{ "type": "allLevels" }` (a right answer in every category at every level), `{ "type": "allCategoriesReach", "target": 10 }`, `{ "type": "totalReaches", "target": 30 }` or `{ "type": "none" }` |
 | `end.adjustable` | with `rounds`: `{ "min": 1, "max": 20 }` lets players change the number of rounds on the setup screen. `end.label: "question"` says "Question 2 of 3" instead of "Round 2 of 3" |
 | `short` | the few words on the mode's tile on the setup screen, per language; `{n}` is replaced by the number of rounds or the target. The full `description` opens with the ⓘ button |
+| `backdrop` | which part of the smoke image (`assets/smoke.jpg`) shows behind this mode: `{ "x": 0.46 }` (0 = left edge, 1 = right edge), optional `"y"` and `"zoom"` (1 = image as tall as the screen). Without it, the whole image drifts by as on the home screen |
 | `goal` | the goal line shown under the mode, per language; `{n}` is replaced by the number of rounds or the target |
 | `gauge` | the bottle gauge, one bottle per category in its colour: `"levels"` (bottom third Amateur, middle Connoisseur, top Expert, each filled by a first right answer at that level), `"rings"` (each right answer fills the next third from the bottom, up to `capPerTile`), or leave it out |
 | `showScores` | `false` hides all scores (Discovery mode) |

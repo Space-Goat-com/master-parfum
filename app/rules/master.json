@@ -64,5 +64,10 @@
     "type": "allLevels"
   },
   "gauge": "levels",
-  "showScores": true
+  "showScores": true,
+  "backdrop": {
+    "x": 0.22,
+    "y": 0.55,
+    "zoom": 1.2
+  }
 }

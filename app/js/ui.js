@@ -762,12 +762,29 @@
   }
 
   /* ---------------- render ---------------- */
+  /**
+   * The smoke image behind the app: the whole image drifting by on the home and
+   * booklet screens, the mode's own slice (rules.backdrop) during a game and on
+   * the setup screen, where it follows the mode being picked.
+   */
+  function updateBackdrop() {
+    var el = document.getElementById('smoke');
+    if (!el) return;
+    var rule = app.screen === 'game' && app.game ? app.game.rules : app.screen === 'setup' && app.draft ? ruleById(app.draft.ruleId) : null;
+    var b = (rule && rule.backdrop) || null;
+    el.classList.toggle('home', !b);
+    el.style.setProperty('--x', b ? b.x : 0.5);
+    el.style.setProperty('--y', b && b.y != null ? b.y : 0.5);
+    el.style.setProperty('--zoom', b && b.zoom ? b.zoom : 1);
+  }
+
   function render() {
     stopTimer();
     var root = document.getElementById('app');
     if (app.screen === 'loading' || app.screen === 'error') return;
     if (app.screen === 'game' && !app.game) app.screen = 'home';
     if (!BOOK_SCREENS[app.screen]) clearBookletHash();
+    updateBackdrop();
     var inner = { home: homeScreen, setup: setupScreen, rules: rulesScreen, facets: facetsScreen, facet: facetScreen,
       booklet: bookletScreen, chapter: chapterScreen, game: gameScreen }[app.screen]();
     root.innerHTML = shell(inner, { cls: 'screen-' + app.screen + (app.game ? ' phase-' + app.game.phase : '') });
