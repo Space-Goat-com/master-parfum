@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
+  <!-- The smoke image behind every screen; each game mode shows its own slice (rules/*.json → backdrop). -->
+  <div id="smoke" class="smoke home" aria-hidden="true"></div>
   <div id="app" class="app"><p class="booting">…</p></div>
   <!-- Load order matters: util → sound → engine → card types → content → ui. -->
   <script src="js/util.js"></script>

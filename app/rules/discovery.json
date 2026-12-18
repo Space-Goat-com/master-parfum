@@ -50,5 +50,10 @@
   "end": {
     "type": "none"
   },
-  "showScores": false
+  "showScores": false,
+  "backdrop": {
+    "x": 0.8,
+    "y": 0.72,
+    "zoom": 1.6
+  }
 }

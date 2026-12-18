@@ -9,10 +9,25 @@
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; color: var(--ink); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  background: #f5eee6 url(../assets/background.jpg) center / cover fixed;
+  background: var(--paper);
 }
 .app { max-width: 560px; margin: 0 auto; min-height: 100vh; min-height: 100dvh; padding: 14px 16px calc(24px + env(safe-area-inset-bottom));
-  background: rgba(255, 250, 243, .92); display: flex; flex-direction: column; }
+  display: flex; flex-direction: column; position: relative; z-index: 1; }
+
+/* The smoke image: a fixed layer behind the app. The image is as tall as the screen (times --zoom), so a phone
+   shows a vertical slice of it; --x / --y pick which part (0 = left/top, 1 = right/bottom). Set by ui.js. */
+.smoke { position: fixed; inset: 0; overflow: hidden; background: #fff; z-index: 0; pointer-events: none; opacity: .42; transition: opacity .8s; }
+.smoke::before { content: ""; position: absolute; --h: calc(100vh * var(--zoom, 1));
+  height: var(--h); width: calc(var(--h) * 1.5);
+  left: calc(50vw - var(--x, .5) * var(--h) * 1.5); top: calc(50vh - var(--y, .5) * var(--h));
+  background: url(../assets/smoke.jpg) center / 100% 100% no-repeat;
+  transition: left 1.2s ease, top 1.2s ease, height 1.2s ease, width 1.2s ease;
+  animation: smoke-drift 38s ease-in-out infinite alternate; }
+@keyframes smoke-drift { from { transform: translateX(-5vw) scale(1); } to { transform: translateX(5vw) scale(1.06); } }
+.smoke.home { opacity: .7; }
+.smoke.home::before { animation-name: smoke-drift-home; animation-duration: 70s; }
+@keyframes smoke-drift-home { from { transform: translateX(calc(var(--h) * .45)); } to { transform: translateX(calc(var(--h) * -.45)); } }
+@media (prefers-reduced-motion: reduce) { .smoke::before { animation: none; transition: none; } }
 .booting { text-align: center; margin-top: 40vh; color: var(--muted); }
 h1, h2, h3 { font-family: var(--serif); font-weight: normal; line-height: 1.15; margin: .3em 0 .4em; }
 h1 { font-size: clamp(32px, 9vw, 44px); }
@@ -40,7 +55,7 @@ main { flex: 1; }
 .foot img { width: 90px; margin-top: 6px; opacity: .8; }
 
 /* building blocks */
-.card, .hero, .handoff, .over { background: var(--card); border-radius: var(--radius); padding: 20px; margin: 12px 0; box-shadow: var(--shadow); }
+.card, .hero, .handoff, .over { background: rgba(255, 255, 255, .8); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); border-radius: var(--radius); padding: 20px; margin: 12px 0; box-shadow: var(--shadow); }
 .kicker { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0; }
 .hint, .note { color: var(--muted); font-size: 14px; }
 .note { text-align: center; }
@@ -135,7 +150,7 @@ main { flex: 1; }
 .standings .bottles-cell { grid-area: bottles; display: flex; }
 
 /* question card */
-.qcard { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); border-top: 8px solid var(--c); padding: 18px; margin: 10px 0; }
+.qcard { background: rgba(255, 255, 255, .86); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); border-radius: var(--radius); box-shadow: var(--shadow); border-top: 8px solid var(--c); padding: 18px; margin: 10px 0; }
 .qcard > header { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
 .qcard .pts { color: var(--c); font-weight: 700; }
 .timer { position: relative; height: 22px; background: #f1ebe4; border-radius: 11px; overflow: hidden; margin: 12px 0 4px; }
