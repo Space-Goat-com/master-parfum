@@ -62,25 +62,40 @@
   },
   "cardTypeTiles": {
     "smell_challenge": {
-      "color": "#7b5ea7"
+      "color": "#3995d1"
     },
     "create_perfume": {
-      "color": "#3b3330"
+      "color": "#853e8e"
     }
   },
   "facetColors": {
-    "citrus": "#f2c230",
-    "green": "#7fb24a",
-    "aquatic": "#4fb3c9",
-    "aromatic": "#8a9bd1",
-    "spicy": "#d4622b",
-    "floral": "#e58bb3",
-    "fruity": "#e2434f",
-    "woody": "#8b6243",
-    "mystic": "#6b4c8a",
-    "amber": "#c98a2c",
-    "gourmand": "#a8673e",
-    "powdery": "#d9b8d0"
+    "citrus": "#ffef34",
+    "green": "#c6d86f",
+    "aquatic": "#74cbf4",
+    "aromatic": "#bea5cf",
+    "spicy": "#f08684",
+    "floral": "#f6bed8",
+    "fruity": "#f6af85",
+    "woody": "#c09f85",
+    "mystic": "#e1d4b0",
+    "amber": "#f39646",
+    "gourmand": "#fac178",
+    "powdery": "#f8c8c9"
   },
-  "storageKey": "masterparfum.v1"
+  "facetTints": {
+    "citrus": "#fffad2",
+    "green": "#e4ecbd",
+    "aquatic": "#c9e9fb",
+    "aromatic": "#ddd2e9",
+    "spicy": "#f9cbc3",
+    "floral": "#fceaf4",
+    "fruity": "#fcd9c2",
+    "woody": "#dfcec0",
+    "mystic": "#f4f0e5",
+    "amber": "#fbcda3",
+    "gourmand": "#fee0be",
+    "powdery": "#fdeded"
+  },
+  "storageKey": "masterparfum.v1",
+  "_colors": "Colours come from the printed booklet and cards (CMYK values converted with the ISO Coated v2 profile): facetColors = facet page titles (p.24-35), facetTints = olfactory pyramid (p.14-15), category colours = card backs and rules (p.16), perfume family colours = CRÉEZ UN PARFUM table (p.22-23)."
 }

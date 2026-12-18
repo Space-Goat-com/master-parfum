@@ -31,7 +31,7 @@
   "categories": {
     "history": {
       "order": 1,
-      "color": "#d65c92",
+      "color": "#e61370",
       "printColor": "rose",
       "name": {
         "fr": "Histoire, littérature, mythologie, art"
@@ -39,7 +39,7 @@
     },
     "palette": {
       "order": 2,
-      "color": "#499ec8",
+      "color": "#3995d1",
       "printColor": "bleu",
       "name": {
         "fr": "La palette olfactive"
@@ -47,7 +47,7 @@
     },
     "backstage": {
       "order": 3,
-      "color": "#e5b83e",
+      "color": "#f7a709",
       "printColor": "jaune",
       "name": {
         "fr": "Les coulisses du parfum"
@@ -55,7 +55,7 @@
     },
     "brands": {
       "order": 4,
-      "color": "#86ad57",
+      "color": "#96c22c",
       "printColor": "vert",
       "name": {
         "fr": "Marques, parfums, astuces"
@@ -363,31 +363,41 @@
       "name": {
         "fr": "Frais"
       },
-      "dominantPen": 1
+      "dominantPen": 1,
+      "color": "#fdc400",
+      "tint": "#fffad2"
     },
     "floral": {
       "name": {
         "fr": "Fleuri"
       },
-      "dominantPen": 6
+      "dominantPen": 6,
+      "color": "#ef7daf",
+      "tint": "#fceaf4"
     },
     "woody": {
       "name": {
         "fr": "Boisé"
       },
-      "dominantPen": 8
+      "dominantPen": 8,
+      "color": "#9f8779",
+      "tint": "#e5d7cc"
     },
     "gourmand": {
       "name": {
         "fr": "Gourmand"
       },
-      "dominantPen": 11
+      "dominantPen": 11,
+      "color": "#f5a265",
+      "tint": "#fee0be"
     },
     "oriental": {
       "name": {
         "fr": "Oriental"
       },
-      "dominantPen": 10
+      "dominantPen": 10,
+      "color": "#ec6a20",
+      "tint": "#fcd2ac"
     }
   },
   "cardTypes": {
