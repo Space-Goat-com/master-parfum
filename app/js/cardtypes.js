@@ -212,30 +212,109 @@
     }
   });
 
-  /* ---------------- Créez un parfum (deluxe) ---------------- */
+  /* ---------------- Créez un parfum (deluxe) ----------------
+   * The card guides the player line by line on the blotter, from the row of the
+   * CRÉEZ UN PARFUM table (booklet p.22-23) stored on the card as tablePens:
+   * the ticked pens are sorted by note (pens 1-4 top, 5-8 heart, 9-12 base,
+   * from facets[].pyramid). The family's dominantPen is starred.
+   */
+  function penInfo(content) {
+    var f = content.bank.facets, out = {};
+    Object.keys(f).forEach(function (k) { out[f[k].pen] = { key: k, facet: f[k], color: (content.config.facetColors || {})[k] || '#999' }; });
+    return out;
+  }
+  /** { top: [pens], heart: [pens], base: [pens], baseFallback: bool, dominant: pen } */
+  function perfumePlan(content, it) {
+    var pens = penInfo(content), fam = content.bank.perfumeFamilies[it.family] || {};
+    var by = { top: [], heart: [], base: [] };
+    (it.tablePens || []).forEach(function (n) { var p = pens[n]; if (p && by[p.facet.pyramid]) by[p.facet.pyramid].push(n); });
+    var plan = { top: by.top, heart: by.heart, base: by.base, baseFallback: false, topFallback: false, dominant: fam.dominantPen || null };
+    if (!plan.base.length) { plan.base = by.heart.slice(); plan.baseFallback = true; }
+    if (!plan.top.length) { plan.top = by.heart.slice(); plan.topFallback = true; }
+    return plan;
+  }
+
+  function penChip(content, L, n, line, selected, dominant) {
+    var p = penInfo(content)[n];
+    var img = p.facet.image ? '<img src="' + esc(content.mediaUrl(p.facet.image)) + '" alt="">' : '';
+    return '<button type="button" class="pchip' + (selected ? ' sel' : '') + '" style="--c:' + esc(p.color) + '" data-action="pick" data-arg="' + line + ':' + n + '"' +
+      ' aria-pressed="' + (selected ? 'true' : 'false') + '">' + img + '<span class="pen-dot">' + n + '</span>' + esc(L.c(p.facet.name)) +
+      (n === dominant ? ' <span class="star" title="' + esc(L.t('cpDominant')) + '">★</span>' : '') + '</button>';
+  }
+
+  /** The family's row of the booklet table: 12 pens, ticked or not. */
+  function tableRow(content, L, it, dominant) {
+    var pens = penInfo(content), ticked = {};
+    (it.tablePens || []).forEach(function (n) { ticked[n] = true; });
+    return '<div class="cp-row">' + Object.keys(pens).map(Number).sort(function (a, b) { return a - b; }).map(function (n) {
+      return '<span class="cp-cell' + (ticked[n] ? ' on' : '') + '" style="--c:' + esc(pens[n].color) + '" title="' + esc(L.c(pens[n].facet.name)) + '">' +
+        '<b>' + n + '</b><i>' + (n === dominant ? '★' : ticked[n] ? '●' : '') + '</i></span>';
+    }).join('') + '</div>';
+  }
+
   register({
     id: 'create_perfume',
     resolver: 'judged',
     isPlayable: function (it) { return it.status === 'playable' && !!it.targetLabel; },
     isTranslated: function (it, lang) { return !!(it.targetLabel && it.targetLabel[lang]); },
+    perfumePlan: perfumePlan,
     render: function (ctx) {
-      var it = ctx.item, L = ctx.L, ct = ctx.content.bank.cardTypes.create_perfume || {};
-      var target = L.c(it.targetLabel);
-      var instr = L.c(ct.instructions).replace('{family}', target);
-      ctx.el.innerHTML = text(it.targetLabel, L, 'h2') +
-        '<div class="instructions">' + escBr(instr) + '</div>' +
-        '<button class="btn primary" data-action="done">' + esc(L.t('perfumeDone')) + '</button>' +
-        '<div class="reveal" hidden></div>';
+      var it = ctx.item, L = ctx.L, content = ctx.content, ct = content.bank.cardTypes.create_perfume || {};
+      var instr = L.c(ct.instructions).replace('{family}', L.c(it.targetLabel));
+      var plan = perfumePlan(content, it), pens = penInfo(content);
+      if (!it.tablePens || !it.tablePens.length) plan = null;
+      var pick = { top: null, heart: null, base: null };
+      if (plan) {
+        if (plan.top.length === 1) pick.top = plan.top[0];
+        if (plan.heart.length === 1) pick.heart = plan.heart[0];
+        if (plan.base.length === 1) pick.base = plan.base[0];
+      }
+      var icon = function (l) { return MP.booklet ? MP.booklet.pyramidIcon(l) : ''; };
+      function step(line, title, hint, list, extra) {
+        return '<section class="cp-step"><h4>' + icon(line) + ' ' + esc(title) + '</h4><p>' + esc(hint) + '</p>' + (extra || '') +
+          '<div class="cp-chips">' + list.map(function (n) { return penChip(content, L, n, line, pick[line] === n, plan.dominant); }).join('') + '</div></section>';
+      }
+      function blotter() {
+        var lines = [['top', 1], ['heart', 2], ['heart', 3], ['base', 4]];
+        return '<div class="blotter" aria-label="' + esc(L.t('cpBlotter')) + '"><b>' + esc(L.t('cpBlotter')) + '</b>' + lines.map(function (x) {
+          var n = pick[x[0]], col = n ? pens[n].color : '';
+          return '<div class="bl-line"><span class="bl-n">' + x[1] + '</span><span class="bl-dash' + (n ? ' on' : '') + '"' + (n ? ' style="--c:' + esc(col) + '"' : '') + '></span>' +
+            '<span class="bl-p">' + (n ? esc(L.t('penLabel', { n: n })) : '…') + '</span></div>';
+        }).join('') + '</div>';
+      }
+      function draw() {
+        var guide = plan ? '<div class="cp-wrap"><div>' +
+          step('top', L.t('cpLine1'), L.t('cpPickTop'), plan.top) +
+          step('heart', L.t('cpLines23'), L.t('cpPickHeart'), plan.heart) +
+          step('base', L.t('cpLine4'), L.t('cpPickBase'), plan.base, plan.baseFallback ? '<p class="cp-note">' + esc(L.t('cpBaseFallback')) + '</p>' : '') +
+          (plan.dominant && (it.tablePens || []).indexOf(plan.dominant) >= 0 ? '<p class="cp-dom">★ ' + esc(L.t('cpDominant')) + '</p>' : '') +
+          '</div>' + blotter() + '</div>' +
+          '<p class="cp-warn">' + esc(L.t('cpWarn')) + '</p>' +
+          '<details class="cp-more"><summary>' + esc(L.t('cpTableRow')) + '</summary>' + tableRow(content, L, it, plan.dominant) + '</details>' +
+          '<details class="cp-more"><summary>' + esc(L.t('cpFullRule')) + '</summary><div class="instructions">' + escBr(instr) + '</div></details>'
+          : '<div class="instructions">' + escBr(instr) + '</div>';
+        return text(it.targetLabel, L, 'h2') + guide;
+      }
+      ctx.el.innerHTML = '<div class="cp"></div><button class="btn primary" data-action="done">' + esc(L.t(plan ? 'cpDone' : 'perfumeDone')) + '</button><div class="reveal" hidden></div>';
+      var host = ctx.el.querySelector('.cp');
+      function paint() {
+        var open = Array.prototype.map.call(host.querySelectorAll('details'), function (d) { return d.open; });
+        host.innerHTML = draw();
+        host.querySelectorAll('details').forEach(function (d, i) { d.open = !!open[i]; });
+        on(host, { pick: function (arg) { var x = arg.split(':'); pick[x[0]] = Number(x[1]); paint(); } });
+      }
+      paint();
       function reveal(timedOut) {
         var box = ctx.el.querySelector('.reveal');
         if (!box.hidden) return;
         ctx.stopTimer();
-        var pens = it.expectedPens && it.expectedPens.length ? '<p><strong>' + esc(L.t('suggestedPens')) + '</strong> ' + it.expectedPens.join(', ') + '</p>' : '';
+        var recipe = plan && (pick.top || pick.heart || pick.base)
+          ? '<p><strong>' + esc(L.t('cpRecipe')) + '</strong> ' + [pick.top, pick.heart, pick.heart, pick.base].map(function (n) { return n || '?'; }).join(' · ') + '</p>' : '';
         box.innerHTML = (timedOut ? '<p class="timeout">' + esc(L.t('timeUp')) + '</p>' : '') +
-          '<div class="fact">' + pens + text(ct.answer, L, 'p') + '</div>' + judgedButtons(L);
+          '<div class="fact">' + recipe + '<p>' + esc(L.t('cpJudge')) + '</p></div>' + judgedButtons(L);
         box.hidden = false;
         ctx.el.querySelector('[data-action="done"]').hidden = true;
-        on(box, { judge: function (o) { ctx.resolve(o, null); } });
+        on(box, { judge: function (o) { ctx.resolve(o, plan ? { pens: [pick.top, pick.heart, pick.heart, pick.base] } : null); } });
       }
       on(ctx.el, { done: function () { reveal(false); } });
       return { onTimeout: function () { reveal(true); } };

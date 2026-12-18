@@ -109,5 +109,20 @@
   "loading": "Wird geladen…",
   "loadError": "Der Spielinhalt konnte nicht geladen werden.",
   "loadErrorHint": "Wenn du die Datei direkt geöffnet hast, nutze die Einzeldatei-Version oder stelle den Ordner über http bereit.",
-  "footer": "Master Parfums · digitale Ausgabe"
+  "footer": "Master Parfums · digitale Ausgabe",
+  "cpLine1": "Linie 1 · Kopfnote",
+  "cpLines23": "Linien 2 und 3 · Herznote",
+  "cpLine4": "Linie 4 · Basisnote",
+  "cpPickTop": "Wähle 1 Stift für die obere Linie:",
+  "cpPickHeart": "Wähle 1 Stift für die 2 mittleren Linien:",
+  "cpPickBase": "Wähle 1 Stift für die untere Linie:",
+  "cpDominant": "dominante Note der Familie",
+  "cpBaseFallback": "Das Booklet markiert für diese Familie keinen Basisnoten-Stift: Nimm einen Herznoten-Stift, am besten den wärmsten.",
+  "cpBlotter": "Duftstreifen",
+  "cpWarn": "Zeichne die Linien untereinander, nie übereinander, damit sich die Düfte der Stifte nicht mischen. Streifen schwenken, dann riechen.",
+  "cpTableRow": "Diese Zeile der Booklet-Tabelle ansehen (S. 22–23)",
+  "cpFullRule": "Vollständige Kartenregeln",
+  "cpDone": "Meine 4 Linien sind gezeichnet, riechen wir!",
+  "cpRecipe": "Dein Parfum (Linien 1 bis 4):",
+  "cpJudge": "Lass die Runde am Duftstreifen riechen. Passt das Parfum zur Familie?"
 }

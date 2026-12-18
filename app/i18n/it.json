@@ -109,5 +109,20 @@
   "loading": "Caricamento…",
   "loadError": "Impossibile caricare il contenuto del gioco.",
   "loadErrorHint": "Se hai aperto il file direttamente, usa la versione in un solo file o servi la cartella via http.",
-  "footer": "Master Parfums · edizione digitale"
+  "footer": "Master Parfums · edizione digitale",
+  "cpLine1": "Linea 1 · Nota di testa",
+  "cpLines23": "Linee 2 e 3 · Nota di cuore",
+  "cpLine4": "Linea 4 · Nota di fondo",
+  "cpPickTop": "Scegli 1 penna per la linea in alto:",
+  "cpPickHeart": "Scegli 1 penna, tracciata sulle 2 linee centrali:",
+  "cpPickBase": "Scegli 1 penna per la linea in basso:",
+  "cpDominant": "nota dominante della famiglia",
+  "cpBaseFallback": "Il libretto non segna nessuna penna di fondo per questa famiglia: prendi una penna di cuore, meglio la più calda.",
+  "cpBlotter": "Mouillette",
+  "cpWarn": "Traccia le linee una sotto l’altra, senza sovrapporle, per non mescolare gli odori delle penne. Agita la mouillette e annusa.",
+  "cpTableRow": "Vedi questa riga della tabella del libretto (p. 22–23)",
+  "cpFullRule": "Regole complete della carta",
+  "cpDone": "Ho tracciato le mie 4 linee, annusiamo!",
+  "cpRecipe": "Il tuo profumo (linee da 1 a 4):",
+  "cpJudge": "Fai annusare la mouillette al tavolo. Il profumo corrisponde alla famiglia?"
 }

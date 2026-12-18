@@ -109,5 +109,20 @@
   "loading": "Cargando…",
   "loadError": "No se ha podido cargar el contenido del juego.",
   "loadErrorHint": "Si has abierto el archivo directamente, usa la versión de un solo archivo o sirve la carpeta por http.",
-  "footer": "Master Parfums · edición digital"
+  "footer": "Master Parfums · edición digital",
+  "cpLine1": "Línea 1 · Nota de salida",
+  "cpLines23": "Líneas 2 y 3 · Nota de corazón",
+  "cpLine4": "Línea 4 · Nota de fondo",
+  "cpPickTop": "Elige 1 rotulador para la línea de arriba:",
+  "cpPickHeart": "Elige 1 rotulador, trazado en las 2 líneas del medio:",
+  "cpPickBase": "Elige 1 rotulador para la línea de abajo:",
+  "cpDominant": "nota dominante de la familia",
+  "cpBaseFallback": "El folleto no marca ningún rotulador de fondo para esta familia: toma uno de corazón, mejor el más cálido.",
+  "cpBlotter": "Secante",
+  "cpWarn": "Traza las líneas una debajo de otra, sin superponerlas, para no mezclar los olores de los rotuladores. Agita el secante y huele.",
+  "cpTableRow": "Ver esta fila de la tabla del folleto (p. 22–23)",
+  "cpFullRule": "Reglas completas de la carta",
+  "cpDone": "¡He trazado mis 4 líneas, a oler!",
+  "cpRecipe": "Tu perfume (líneas 1 a 4):",
+  "cpJudge": "Deja que la mesa huela el secante. ¿El perfume corresponde a la familia?"
 }

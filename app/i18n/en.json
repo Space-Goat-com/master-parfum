@@ -109,5 +109,20 @@
   "loading": "Loading…",
   "loadError": "The game content could not be loaded.",
   "loadErrorHint": "If you opened the file directly, use the single-file version or serve the folder over http.",
-  "footer": "Master Parfums · digital edition"
+  "footer": "Master Parfums · digital edition",
+  "cpLine1": "Line 1 · Top note",
+  "cpLines23": "Lines 2 and 3 · Heart note",
+  "cpLine4": "Line 4 · Base note",
+  "cpPickTop": "Choose 1 pen for the top line:",
+  "cpPickHeart": "Choose 1 pen, drawn on the 2 middle lines:",
+  "cpPickBase": "Choose 1 pen for the bottom line:",
+  "cpDominant": "dominant note of the family",
+  "cpBaseFallback": "The booklet ticks no base-note pen for this family: take a heart-note pen, ideally the warmest.",
+  "cpBlotter": "Blotter",
+  "cpWarn": "Draw the lines one under the other, never on top of each other, so the pens’ smells don’t mix. Wave the blotter, then smell.",
+  "cpTableRow": "See this row of the booklet table (p. 22–23)",
+  "cpFullRule": "Full card rules",
+  "cpDone": "I’ve drawn my 4 lines, let’s smell!",
+  "cpRecipe": "Your perfume (lines 1 to 4):",
+  "cpJudge": "Let the table smell the blotter. Does the perfume match the family?"
 }
