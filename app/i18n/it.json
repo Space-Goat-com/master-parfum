@@ -32,8 +32,8 @@
   "needPlayers": "Aggiungi almeno {n} giocatore.",
   "tooManyPlayers": "Questa modalità ammette al massimo {n} giocatori.",
   "noCards": "Nessuna carta giocabile con queste impostazioni.",
-  "handoffTitle": "Passa il telefono a",
-  "handoffReady": "Sono {name}, si parte",
+  "handoffTitle": "{reader}, leggi la domanda a",
+  "handoffReady": "Si parte, {name}!",
   "round": "Turno {n}",
   "roundOf": "Turno {n} di {total}",
   "yourTurn": "Tocca a te, {name}!",
@@ -86,7 +86,7 @@
   "roundsHint": "{n} turni",
   "freePlayHint": "Gioco libero: termina la partita quando vuoi.",
   "rulesTitle": "Come si gioca",
-  "rules1": "Scegli una modalità, aggiungi i giocatori (o le squadre) e passa il telefono intorno al tavolo. Quando tocca a te, l'app nasconde la risposta precedente finché non tocchi “Sono …, si parte”.",
+  "rules1": "Scegli una modalità e aggiungi i giocatori (o le squadre). Non leggi la tua carta: è il giocatore precedente a leggere ad alta voce la domanda e le risposte a chi tocca, e a toccare la sua risposta. Dopo aver giocato, prendi il telefono e leggi la domanda al giocatore successivo.",
   "rules2": "A seconda della modalità, la categoria è estratta a sorte o scelta, e tu scegli il tuo umore: Amatore (+1), Intenditore (+2) o Esperto (+3). Rispondi prima che scada il tempo.",
   "rules3": "Con la scatola Deluxe compaiono due caselle in più. Le sfide olfattive vengono verificate dall'app quando scegli le penne; le sfide aperte e la creazione di un profumo le giudica il tavolo.",
   "rules4": "Ogni modalità ha il suo obiettivo: riempire le 12 caselle della tua torta (Master Parfums), 3 risposte giuste per categoria (Classica) o più punti dopo un numero di domande (Sprint). La modalità Scoperta non ha timer né punteggio.",
@@ -134,5 +134,6 @@
   "progress": "Progressi",
   "yourLevel": "Livello: {level}",
   "pointsTotal": "{n} pt",
-  "questionOf": "Domanda {n} di {total}"
+  "questionOf": "Domanda {n} di {total}",
+  "readAloud": "{reader} legge ad alta voce la domanda e le risposte, {name} risponde."
 }

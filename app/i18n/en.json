@@ -32,8 +32,8 @@
   "needPlayers": "Add at least {n} player.",
   "tooManyPlayers": "This mode allows {n} players at most.",
   "noCards": "No card can be played with these settings.",
-  "handoffTitle": "Pass the phone to",
-  "handoffReady": "I'm {name}, let's go",
+  "handoffTitle": "{reader}, read the question to",
+  "handoffReady": "Let’s go, {name}!",
   "round": "Round {n}",
   "roundOf": "Round {n} of {total}",
   "yourTurn": "Your turn, {name}!",
@@ -86,7 +86,7 @@
   "roundsHint": "{n} rounds",
   "freePlayHint": "Free play: end the game whenever you like.",
   "rulesTitle": "How to play",
-  "rules1": "Choose a mode, add the players (or teams), and pass the phone around the table. When it's your turn, the app hides the previous answer until you tap “I'm …, let's go”.",
+  "rules1": "Choose a mode and add the players (or teams). You don't read your own card: the previous player reads the question and the choices out loud to the player whose turn it is, and taps their answer. Once you've played, you take the phone and read the question to the next player.",
   "rules2": "Depending on the mode, the category is drawn at random or chosen, and you pick your mood: Amateur (+1), Connoisseur (+2) or Expert (+3). Answer before the timer runs out.",
   "rules3": "With the Deluxe box, two extra tiles appear. Smell challenges are checked by the app when you pick pens; open challenges and perfume creation are judged by the table.",
   "rules4": "Each mode has its own goal: fill the 12 slices of your pie (Master Parfums), 3 right answers in each category (Classic), or the most points after a number of questions (Sprint). Discovery mode has no timer and no score.",
@@ -134,5 +134,6 @@
   "progress": "Progress",
   "yourLevel": "Level: {level}",
   "pointsTotal": "{n} pts",
-  "questionOf": "Question {n} of {total}"
+  "questionOf": "Question {n} of {total}",
+  "readAloud": "{reader} reads the question and the choices out loud, {name} answers."
 }

@@ -11,7 +11,7 @@ One phone, several players or teams, passed around the table. Plain HTML, CSS an
 ## What a game looks like
 
 1. **Setup:** names of players or teams (1 to 12), a game mode, and a "I have the Deluxe box" switch.
-2. **Hand-off:** "Pass the phone to Ana". Nothing from the previous turn is visible until Ana taps "I'm Ana, let's go".
+2. **Hand-off:** nobody reads their own card. The player before in the order holds the phone: "Léo, read the question to Ana". Léo reads the question and the choices out loud and taps Ana's answer. Then Ana takes the phone and reads for the next player. Nothing from the previous turn is visible until the reader taps "Let's go, Ana!".
 3. **Card:** depending on the mode, the category is drawn at random (Master Parfums, Classic, Sprint) or chosen on the board (Discovery).
 4. **Level:** Amateur +1, Connoisseur +2, Expert +3 (the prototype's moods: "Même pas peur !", "Je gère !", "Chiche ?"). In Classic each player picks their level once, on the setup screen.
 5. **Card** with a timer. The player taps a choice (and can change their mind), then **Validate**. The result says right or wrong, marks the right answer and shows the “Did you know?” fact from the printed answer card. Open questions (riddles such as “Je suis…”, or “name this perfume”) are answered out loud: **Show the answer**, then the table taps Right or Wrong.

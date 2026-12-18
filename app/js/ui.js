@@ -469,7 +469,7 @@
       case 'handoff':
         return '<section class="handoff">' +
           '<p class="kicker">' + esc(roundLine(g)) + '</p>' +
-          '<p>' + esc(t('handoffTitle')) + '</p><h1>' + esc(p.name) + '</h1>' +
+          '<p>' + esc(t('handoffTitle', { reader: readerOf(g).name })) + '</p><h1>' + esc(p.name) + '</h1>' +
           playerStatus(g, p) +
           '<button class="btn primary big" data-action="ready">' + esc(t('handoffReady', { name: p.name })) + '</button></section>';
 
@@ -526,6 +526,7 @@
         return '<article class="qcard" style="--c:' + esc(app.content.tileColor(tq)) + '">' +
           '<header><span>' + esc(app.content.tileLabel(tq, app.L) + lvl) + '</span><span class="pts">+' + pts + '</span></header>' +
           '<div class="timer" hidden><i></i><span></span></div>' +
+          (g.players.length > 1 ? '<p class="read-aloud">' + esc(t('readAloud', { reader: readerOf(g).name, name: p.name })) + '</p>' : '') +
           '<div class="card-body" id="cardBody"></div>' +
           '<button class="link" data-action="skip">' + esc(t('skip')) + '</button></article>';
       }
@@ -547,6 +548,13 @@
     }
     return '';
   }
+
+  /**
+   * Nobody reads their own card: the player before in the order holds the
+   * phone, reads the question out loud and taps the answer, then passes the
+   * phone to the player who just answered, who reads for the next one.
+   */
+  function readerOf(g) { return g.players[(g.turn + g.players.length - 1) % g.players.length]; }
 
   /** Under the player's name on the hand-off screen: their pie, level and points. */
   function playerStatus(g, p) {
