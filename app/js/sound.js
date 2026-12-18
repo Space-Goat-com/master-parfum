@@ -34,12 +34,6 @@
    * plus an optional vibration pattern in ms (Android phones).
    */
   var SOUNDS = {
-    // A choice is tapped: a soft bubble pop.
-    pick: { notes: [{ f: 'A5', to: 'E6', d: 0.07, w: 'sine', v: 0.35 }], vibrate: 8 },
-    // A category or level is chosen.
-    select: { notes: [{ f: 'E5', d: 0.06, w: 'triangle', v: 0.3 }, { f: 'B5', at: 0.05, d: 0.08, w: 'triangle', v: 0.25 }] },
-    // A card is dealt: a quick swish, like a card sliding on the table.
-    card: { notes: [{ f: 1800, to: 600, d: 0.18, w: 'noise', v: 0.22 }, { f: 'G5', at: 0.1, d: 0.12, w: 'sine', v: 0.18 }] },
     // Right answer: two bright rising chimes.
     correct: {
       notes: [{ f: 'C6', d: 0.12, w: 'triangle', v: 0.45 }, { f: 'C7', d: 0.12, w: 'sine', v: 0.12 },
@@ -64,32 +58,6 @@
       notes: [{ f: 'G4', d: 0.14, w: 'triangle', v: 0.35 }, { f: 'E4', at: 0.15, d: 0.14, w: 'triangle', v: 0.35 },
         { f: 'C4', to: 'A3', at: 0.3, d: 0.45, w: 'triangle', v: 0.4 }],
       vibrate: [80, 60, 80]
-    },
-    // The last seconds of the timer: a wood block tick.
-    tick: { notes: [{ f: 'A5', to: 'F5', d: 0.04, w: 'square', v: 0.12 }] },
-    tickLast: { notes: [{ f: 'D6', to: 'A5', d: 0.05, w: 'square', v: 0.16 }], vibrate: 15 },
-    // Card skipped: a little whoosh down.
-    skip: { notes: [{ f: 900, to: 250, d: 0.2, w: 'noise', v: 0.18 }] },
-    // "Show the answer" on spoken cards.
-    reveal: { notes: [{ f: 'E6', d: 0.08, w: 'sine', v: 0.25 }, { f: 'B6', at: 0.06, d: 0.08, w: 'sine', v: 0.22 }, { f: 'E7', at: 0.12, d: 0.2, w: 'sine', v: 0.18 }] },
-    // A category gauge is full: a sparkle.
-    gauge: {
-      notes: [{ f: 'E6', at: 0.35, d: 0.12, w: 'sine', v: 0.25 }, { f: 'G#6', at: 0.42, d: 0.12, w: 'sine', v: 0.25 },
-        { f: 'B6', at: 0.49, d: 0.12, w: 'sine', v: 0.25 }, { f: 'E7', at: 0.56, d: 0.4, w: 'sine', v: 0.25 }]
-    },
-    // Pass the phone: a two-tone door bell.
-    handoff: { notes: [{ f: 'E5', d: 0.3, w: 'sine', v: 0.3 }, { f: 'C5', at: 0.22, d: 0.5, w: 'sine', v: 0.3 }] },
-    // The new player is ready: a short "let's go".
-    go: { notes: [{ f: 'G5', d: 0.08, w: 'triangle', v: 0.3 }, { f: 'D6', at: 0.07, d: 0.18, w: 'triangle', v: 0.3 }] },
-    // Extra turn after a right answer.
-    bonus: {
-      notes: [{ f: 'G5', d: 0.09, w: 'square', v: 0.12 }, { f: 'G5', at: 0.11, d: 0.09, w: 'square', v: 0.12 },
-        { f: 'D6', at: 0.22, d: 0.3, w: 'square', v: 0.14 }, { f: 'D6', at: 0.22, d: 0.3, w: 'triangle', v: 0.3 }]
-    },
-    // The game starts.
-    start: {
-      notes: [{ f: 'C5', d: 0.1, w: 'triangle', v: 0.3 }, { f: 'E5', at: 0.09, d: 0.1, w: 'triangle', v: 0.3 },
-        { f: 'G5', at: 0.18, d: 0.1, w: 'triangle', v: 0.3 }, { f: 'C6', at: 0.27, d: 0.35, w: 'triangle', v: 0.35 }]
     },
     // A winner: a little fanfare, then a sparkling chord.
     win: {
@@ -225,7 +193,7 @@
     on = !!v;
     unlocked = false;
     try { localStorage.setItem(KEY, on ? 'on' : 'off'); } catch (e) { /* private mode */ }
-    if (on) play('pick');
+    if (on) play('correct');
   }
 
   MP.sound = { play: play, enabled: function () { return on; }, setEnabled: setEnabled, sounds: SOUNDS };

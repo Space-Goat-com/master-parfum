@@ -46,7 +46,7 @@ Card content is **not** copied into the app. It comes from `../question-bank/que
 
 ## Sounds
 
-Playing makes sounds, in the spirit of Duolingo: a bright chime for a right answer (a longer one from three right answers in a row), a soft low "bwomp" for a wrong one, ticks in the last 5 seconds of the timer, a door bell when the phone is passed, a swish when a card is dealt, a sparkle when a category gauge is full, a jingle for an extra turn, and a fanfare with confetti for the winner. On Android phones the main moments also vibrate.
+Sounds play only where they mean something, as in Duolingo: a bright chime for a right answer (a longer one from three right answers in a row), a soft low "bwomp" for a wrong answer, three falling notes when time runs out, and a fanfare with confetti for the winner. Taps and menus stay silent. On Android phones these moments also vibrate.
 
 - The 🔊 button at the top turns sound (and vibration) on or off. The choice is saved on the phone.
 - There are no audio files: `js/sound.js` plays short notes with the Web Audio API, so it works offline and in the single-file build.

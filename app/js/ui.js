@@ -76,29 +76,19 @@
     return n;
   }
 
+  /**
+   * Sounds only where they mean something, like Duolingo: the answer (right,
+   * wrong or out of time) and the end of the game. Taps stay silent.
+   */
   function soundFor(prev, g) {
-    if (prev.phase === g.phase && g.phase !== 'chooseTile') return;
-    switch (g.phase) {
-      case 'handoff': sfx('handoff'); break;
-      case 'chooseTile':
-        if (prev.phase === 'handoff') sfx('go');
-        else if (g.bonus && prev.phase === 'result') sfx('bonus');
-        break;
-      case 'chooseLevel': sfx('select'); break;
-      case 'question': sfx('card'); break;
-      case 'result': {
-        var cur = g.current, out = cur.outcome;
-        if (out === 'correct') {
-          sfx(correctRun(g) >= 3 ? 'streak' : 'correct');
-          var target = goalTarget(g.rules), tile = tileObj(cur.tileId), p = E.currentPlayer(g);
-          var after = p.scores[cur.tileId] || 0;
-          if (target && tile && tile.countsForGoal && cur.points > 0 && after >= target && after - cur.points < target) sfx('gauge');
-        } else sfx(out === 'skipped' ? 'skip' : out);
-        break;
-      }
-      case 'over': sfx(g.winners && g.winners.length ? 'win' : 'end'); break;
-    }
+    if (prev.phase === g.phase) return;
+    if (g.phase === 'result') {
+      var out = g.current.outcome;
+      if (out === 'correct') sfx(correctRun(g) >= 3 ? 'streak' : 'correct');
+      else if (out === 'wrong' || out === 'timeout') sfx(out);
+    } else if (g.phase === 'over') sfx(g.winners && g.winners.length ? 'win' : 'end');
   }
+
 
   /* ---------------- shell ---------------- */
   function shell(inner, opts) {
@@ -227,7 +217,6 @@
     if (rule.players.shuffleOrder) names = E.shuffle(names);
     app.game = E.createGame({ rules: rule, players: names, tiles: tiles, levelPoints: app.content.levelPoints(), options: opts, now: Date.now() });
     app.screen = 'game';
-    sfx('start');
     save();
     render();
   }
@@ -454,7 +443,7 @@
         var rule = ruleById(g.rules.id);
         if (rule.players.shuffleOrder) names = E.shuffle(names);
         app.game = E.createGame({ rules: rule, players: names, tiles: app.content.tiles(g.options), levelPoints: app.content.levelPoints(), options: g.options, now: Date.now() });
-        sfx('start'); save(); render();
+        save(); render();
       },
       newGame: function () { app.draft.players = g.players.map(function (p) { return p.name; }); app.screen = 'setup'; render(); },
       endTurnNoCard: function () { dispatch({ type: 'BACK' }); }
@@ -492,23 +481,13 @@
       }
     };
     app.cardHandle = ct.render(ctx) || {};
-    ctx.el.addEventListener('click', function (e) {
-      var b = e.target.closest && e.target.closest('[data-action]');
-      if (!b || b.disabled) return;
-      var a = b.getAttribute('data-action');
-      if (a === 'pick' || a === 'pen') sfx('pick');
-      else if (a === 'reveal' || a === 'done') sfx('reveal');
-    }, true);
     var secs = E.timerFor(g);
     if (secs) {
       var box = $('.timer', root), bar = box.querySelector('i'), label = box.querySelector('span');
       box.hidden = false;
-      var end = Date.now() + secs * 1000, lastSec = null;
+      var end = Date.now() + secs * 1000;
       var tick = function () {
         var left = Math.max(0, end - Date.now());
-        var sec = Math.ceil(left / 1000);
-        if (sec !== lastSec && lastSec !== null && sec > 0 && sec <= 5) sfx(sec === 1 ? 'tickLast' : 'tick');
-        lastSec = sec;
         bar.style.width = (left / (secs * 1000) * 100) + '%';
         label.textContent = Math.ceil(left / 1000) + ' s';
         box.classList.toggle('low', left < 5000);
