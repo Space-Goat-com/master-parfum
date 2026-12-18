@@ -5,6 +5,7 @@
  * so a sound can be tuned or added without touching the rest of the app.
  *
  *   MP.sound.play('correct')     play a sound (does nothing when muted)
+ *   MP.sound.play('pour', 0.3, { level: 1 })   with a delay and options
  *   MP.sound.enabled()           true / false
  *   MP.sound.setEnabled(bool)    saved on the phone
  *
@@ -29,7 +30,7 @@
 
   /*
    * Each sound: a list of notes. A note is
-   *   { f: 'C5' or Hz, to: glide target, at: start (s), d: length (s),
+   *   { f: 'C5' or Hz, to: glide target, at: start (s), d: length (s), hold: stay loud for (s),
    *     w: wave (sine, triangle, square, sawtooth, noise), v: volume 0..1 }
    * plus an optional vibration pattern in ms (Android phones).
    */
@@ -82,6 +83,46 @@
     // The game ends with no winner (no points, or ended early).
     end: { notes: [{ f: 'C5', d: 0.6, w: 'triangle', v: 0.3 }, { f: 'G4', at: 0.15, d: 0.6, w: 'triangle', v: 0.25 }, { f: 'E4', at: 0.3, d: 0.8, w: 'triangle', v: 0.25 }] }
   };
+  /*
+   * Liquid poured into a perfume bottle, for a right answer that fills a
+   * third of a bottle. A real bottle sounds higher as it fills: the hiss of
+   * the liquid is a narrow filter sweeping up, with small bubbles on top.
+   * opts.level: which third is filled (0 bottom, 1 middle, 2 top), so each
+   * answer sounds a little higher than the last. Bubbles are random, so two
+   * pours never sound quite the same.
+   */
+  SOUNDS.pour = function (opts) {
+    var lv = Math.max(0, Math.min(2, opts.level || 0));
+    var lo = [320, 480, 700][lv], hi = [520, 760, 1100][lv], d = 0.9;
+    var notes = [
+      // the stream of liquid
+      { f: lo, to: hi, d: d, hold: d * 0.7, w: 'noise', q: 7, v: 3 },
+      { f: lo * 2.1, to: hi * 2.1, d: d * 0.9, hold: d * 0.6, w: 'noise', q: 12, v: 1.2 }
+    ];
+    // bubbles: quick upward blips, higher and closer together as it fills
+    for (var i = 0, t = 0.05; t < d - 0.08; i++) {
+      var k = t / d, f = (lo + (hi - lo) * k) * (1.6 + Math.random() * 0.8);
+      notes.push({ f: f, to: f * (1.5 + Math.random() * 0.4), at: t, d: 0.035 + Math.random() * 0.03, w: 'sine', v: 0.12 + Math.random() * 0.1 });
+      t += 0.05 + Math.random() * 0.09 * (1.2 - k);
+    }
+    // a last little "glug" as the pour stops
+    notes.push({ f: hi * 1.2, to: hi * 1.9, at: d - 0.02, d: 0.08, w: 'sine', v: 0.22 });
+    return { notes: notes, vibrate: [10, 30, 10, 30, 10] };
+  };
+
+  /* A bottle is full (a category is complete): a cork pops, then a shimmer. */
+  SOUNDS.bottleFull = {
+    notes: [
+      { f: 2400, to: 900, d: 0.05, w: 'noise', q: 3, v: 0.5 },
+      { f: 'C6', to: 'C5', d: 0.09, w: 'sine', v: 0.5 },
+      { f: 'C6', at: 0.18, d: 0.5, w: 'triangle', v: 0.25 }, { f: 'E6', at: 0.26, d: 0.5, w: 'triangle', v: 0.25 },
+      { f: 'G6', at: 0.34, d: 0.5, w: 'triangle', v: 0.25 }, { f: 'C7', at: 0.42, d: 0.9, w: 'triangle', v: 0.3 },
+      { f: 'E7', at: 0.5, d: 0.08, w: 'sine', v: 0.12 }, { f: 'G7', at: 0.58, d: 0.08, w: 'sine', v: 0.12 },
+      { f: 'C8', at: 0.66, d: 0.5, w: 'sine', v: 0.1 }
+    ],
+    vibrate: [20, 40, 60]
+  };
+
 
   function vibrate(pattern) {
     if (pattern && navigator.vibrate) { try { navigator.vibrate(pattern); } catch (e) { /* not allowed */ } }
@@ -120,12 +161,13 @@
     // Quick attack, smooth fade: no clicks.
     g.gain.setValueAtTime(0.0001, start);
     g.gain.exponentialRampToValueAtTime(v, start + Math.min(0.012, d / 4));
+    if (n.hold) g.gain.setValueAtTime(v, start + n.hold); // stay loud, then fade
     g.gain.exponentialRampToValueAtTime(0.0001, start + d);
     g.connect(master);
     var src;
     if (n.w === 'noise') {
       src = ctx.createBufferSource(); src.buffer = noise();
-      var bp = ctx.createBiquadFilter(); bp.type = 'bandpass'; bp.Q.value = 1.2;
+      var bp = ctx.createBiquadFilter(); bp.type = 'bandpass'; bp.Q.value = n.q || 1.2;
       bp.frequency.setValueAtTime(hz(n.f), start);
       if (n.to) bp.frequency.exponentialRampToValueAtTime(hz(n.to), start + d);
       src.connect(bp); bp.connect(g);
@@ -139,9 +181,10 @@
     src.stop(start + d + 0.05);
   }
 
-  function play(name, delay) {
+  function play(name, delay, opts) {
     if (!on) return;
     var s = SOUNDS[name];
+    if (typeof s === 'function') s = s(opts || {});
     if (!s) return;
     vibrate(s.vibrate);
     var c = engine();
