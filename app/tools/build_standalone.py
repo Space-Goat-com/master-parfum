@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build single-file versions of the game and of the back-office.
 
-    dist/master-parfum.html   the game
+    dist/master-parfums.html   the game
     dist/back-office.html     the content editor (admin/), with the same data built in
 
 
@@ -22,7 +22,7 @@ import sys
 from pathlib import Path
 
 APP = Path(__file__).resolve().parent.parent
-OUT = APP / "dist" / "master-parfum.html"
+OUT = APP / "dist" / "master-parfums.html"
 ADMIN = APP.parent / "admin"
 ADMIN_OUT = APP / "dist" / "back-office.html"
 
@@ -95,7 +95,7 @@ def main() -> int:
         page = page.replace('<script src="../app/js/content.js"></script>\n', "")
         page = page.replace('<script src="admin.js"></script>',
                             "<script>window.MP_ADMIN_BUNDLE = " + bundle + ";</script>\n<script>\n" + admin_js + "\n</script>")
-        page = page.replace("previewUrl: '../app/index.html?preview=1'", "previewUrl: 'master-parfum.html?preview=1'")
+        page = page.replace("previewUrl: '../app/index.html?preview=1'", "previewUrl: 'master-parfums.html?preview=1'")
         ADMIN_OUT.write_text(page, encoding="utf-8")
         print(f"wrote {ADMIN_OUT.relative_to(APP.parent)} ({ADMIN_OUT.stat().st_size // 1024} KB)")
     return 0

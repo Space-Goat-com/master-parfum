@@ -1,5 +1,5 @@
 /*
- * Master Parfum game engine.
+ * Master Parfums game engine.
  *
  * Pure logic, no DOM and no randomness: every function takes a state and
  * returns a new one. Random choices (which tile, which level, which card) are

@@ -72,7 +72,7 @@
     }).join('');
     var inGame = app.screen === 'game' && app.game && app.game.phase !== 'over';
     return '<header class="top">' +
-      '<button class="logo" data-action="home" aria-label="' + esc(t('home')) + '"><img src="assets/logo-master-parfum.png" alt="Master Parfum"></button>' +
+      '<button class="logo" data-action="home" aria-label="' + esc(t('home')) + '"><img src="assets/logo-master-parfums.png" alt="Master Parfums"></button>' +
       '<div class="top-actions">' +
       (inGame && app.game.rules.showScores !== false ? '<button class="chip" data-action="scores">' + esc(t('scores')) + '</button>' : '') +
       (inGame ? '<button class="chip" data-action="menu" aria-label="Menu">⋯</button>' : '') +
@@ -533,7 +533,7 @@
     }).catch(function (e) {
       console.error(e);
       app.screen = 'error';
-      root.innerHTML = '<main id="screen"><section class="card"><h2>Master Parfum</h2><p>' + esc(e.message) +
+      root.innerHTML = '<main id="screen"><section class="card"><h2>Master Parfums</h2><p>' + esc(e.message) +
         '</p><p>The game content could not be loaded. If you opened the file directly, use the single-file version or serve the folder over http.</p></section></main>';
     });
   }

@@ -1,4 +1,4 @@
-/* Master Parfum back-office. Desktop first; usable on a tablet. */
+/* Master Parfums back-office. Desktop first; usable on a tablet. */
 :root { --ink: #292525; --muted: #76685d; --paper: #fffaf3; --line: #e6ddd3; --soft: #f5eee6;
   --good: #2f8a4a; --bad: #b4492c; --warn: #b8860b; --accent: #499ec8; }
 * { box-sizing: border-box; }

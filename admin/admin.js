@@ -1,5 +1,5 @@
 /*
- * Master Parfum back-office.
+ * Master Parfums back-office.
  *
  * Edits the same files the game reads, with no server:
  *   question-bank/question-bank.json        structure + French (source) text
@@ -246,9 +246,9 @@
   function exportZip() {
     var files = filesOut();
     var entries = Object.keys(files).map(function (p) { return { name: repoPath(p), text: JSON.stringify(files[p], null, 2) + '\n' }; });
-    entries.push({ name: 'BACK-OFFICE-EXPORT.txt', text: 'Exported from the Master Parfum back-office on ' + new Date().toISOString() +
+    entries.push({ name: 'BACK-OFFICE-EXPORT.txt', text: 'Exported from the Master Parfums back-office on ' + new Date().toISOString() +
       '.\nUnzip at the root of the repository (it replaces the files listed), then run:\n  python3 app/tools/build_standalone.py\nand commit.\n' });
-    download(zip(entries), 'master-parfum-content-' + new Date().toISOString().slice(0, 10) + '.zip');
+    download(zip(entries), 'master-parfums-content-' + new Date().toISOString().slice(0, 10) + '.zip');
     toast('Zip downloaded. Unzip it at the root of the repository.');
   }
   function exportOne(path) {
@@ -297,7 +297,7 @@
   function render() {
     var root = $('#admin');
     root.innerHTML =
-      '<header class="bar"><h1>Master Parfum · back-office</h1><span class="src">Loaded from ' + esc(S.source) + '</span>' +
+      '<header class="bar"><h1>Master Parfums · back-office</h1><span class="src">Loaded from ' + esc(S.source) + '</span>' +
       '<span class="dirty">' + (S.dirty ? '● unsaved changes (kept in this browser)' : '') + '</span>' +
       '<button data-a="open">Open files…</button><button data-a="reload">Discard draft</button>' +
       '<button data-a="preview">Preview in game</button><button class="primary" data-a="export">Export zip</button>' +

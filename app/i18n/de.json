@@ -73,7 +73,7 @@
   "perfumeDone": "Mein Parfum ist fertig",
   "suggestedPens": "Vorgeschlagene Stifte:",
   "gameOverTitle": "Spielende",
-  "winnerOne": "{name} ist Master Parfum!",
+  "winnerOne": "{name} ist Master Parfums!",
   "winnerMany": "Unentschieden: {names}",
   "noWinner": "Danke fürs Spielen!",
   "playAgain": "Nochmal, gleiche Spieler",
@@ -107,5 +107,5 @@
   "loading": "Wird geladen…",
   "loadError": "Der Spielinhalt konnte nicht geladen werden.",
   "loadErrorHint": "Wenn du die Datei direkt geöffnet hast, nutze die Einzeldatei-Version oder stelle den Ordner über http bereit.",
-  "footer": "Master Parfum · digitale Ausgabe"
+  "footer": "Master Parfums · digitale Ausgabe"
 }

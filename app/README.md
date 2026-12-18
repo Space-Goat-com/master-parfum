@@ -1,10 +1,10 @@
-# Master Parfum · pass and play web app (v0.2.0)
+# Master Parfums · pass and play web app (v0.2.0)
 
 One phone, several players or teams, passed around the table. Plain HTML, CSS and JavaScript: no framework, no build step, no server code.
 
 ## Try it
 
-- **Quickest:** open `dist/master-parfum.html` in any browser (phone or computer). It is a single file with everything inside and works offline.
+- **Quickest:** open `dist/master-parfums.html` in any browser (phone or computer). It is a single file with everything inside and works offline.
 - **From the folder:** serve the whole project folder over http (the app reads `../question-bank/`), for example `python3 -m http.server` at the project root, then open `http://localhost:8000/app/`. Opening `index.html` directly from disk will not work, because browsers block reading JSON files from `file://`.
 - Languages: French, English, Spanish, Italian, German. Add `?lang=it` (or `fr`, `en`, `es`, `de`) to the URL to force one. Otherwise the app uses the language saved on the phone, then the browser's language.
 
@@ -36,8 +36,8 @@ app/
   content/translations/<lang>.json   card text per language, layered over the question bank
   rules/<mode>.json        one file per game mode
   assets/                  logos and background from the prototype
-  tools/build_standalone.py  builds dist/master-parfum.html and dist/back-office.html
-  dist/master-parfum.html  single-file build of the game
+  tools/build_standalone.py  builds dist/master-parfums.html and dist/back-office.html
+  dist/master-parfums.html  single-file build of the game
   dist/back-office.html    single-file build of the back-office (../admin/)
 ```
 
@@ -88,7 +88,7 @@ Copy a file in `rules/`, give it a new `id`, and list it in `app.config.json →
 | `end` | `{ "type": "rounds", "rounds": 5 }`, `{ "type": "allCategoriesReach", "target": 10 }`, `{ "type": "totalReaches", "target": 30 }` or `{ "type": "none" }` |
 | `showScores` | `false` hides all scores (Discovery mode) |
 
-Modes shipped: **Classic** (choose, 30 s, 5 rounds), **Sprint** (random level, 15 s, 3 rounds), **Master Parfum** (trivia style: replay on a right answer, first to fill 4 gauges of 10 wins), **Discovery** (no timer, no score, end when you like).
+Modes shipped: **Classic** (choose, 30 s, 5 rounds), **Sprint** (random level, 15 s, 3 rounds), **Master Parfums** (trivia style: replay on a right answer, first to fill 4 gauges of 10 wins), **Discovery** (no timer, no score, end when you like).
 
 ### A new card type
 
