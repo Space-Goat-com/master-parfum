@@ -84,30 +84,26 @@
     end: { notes: [{ f: 'C5', d: 0.6, w: 'triangle', v: 0.3 }, { f: 'G4', at: 0.15, d: 0.6, w: 'triangle', v: 0.25 }, { f: 'E4', at: 0.3, d: 0.8, w: 'triangle', v: 0.25 }] }
   };
   /*
-   * Liquid poured into a perfume bottle, for a right answer that fills a
-   * third of a bottle. A real bottle sounds higher as it fills: the hiss of
-   * the liquid is a narrow filter sweeping up, with small bubbles on top.
-   * opts.level: which third is filled (0 bottom, 1 middle, 2 top), so each
-   * answer sounds a little higher than the last. Bubbles are random, so two
-   * pours never sound quite the same.
+   * Perfume dripping into a bottle, for a right answer that fills a third of
+   * a bottle: soft water drops over a faint trickle. A drop is a sine whose
+   * pitch jumps up quickly (the "bloop" of a bubble). As in a real bottle,
+   * the drops get higher as it fills. opts.level: which third is filled
+   * (0 bottom, 1 middle, 2 top), so each answer sounds a step higher.
+   * Drops are random, so two pours never sound quite the same.
    */
   SOUNDS.pour = function (opts) {
     var lv = Math.max(0, Math.min(2, opts.level || 0));
-    var lo = [320, 480, 700][lv], hi = [520, 760, 1100][lv], d = 0.9;
-    var notes = [
-      // the stream of liquid
-      { f: lo, to: hi, d: d, hold: d * 0.7, w: 'noise', q: 7, v: 3 },
-      { f: lo * 2.1, to: hi * 2.1, d: d * 0.9, hold: d * 0.6, w: 'noise', q: 12, v: 1.2 }
-    ];
-    // bubbles: quick upward blips, higher and closer together as it fills
-    for (var i = 0, t = 0.05; t < d - 0.08; i++) {
-      var k = t / d, f = (lo + (hi - lo) * k) * (1.6 + Math.random() * 0.8);
-      notes.push({ f: f, to: f * (1.5 + Math.random() * 0.4), at: t, d: 0.035 + Math.random() * 0.03, w: 'sine', v: 0.12 + Math.random() * 0.1 });
-      t += 0.05 + Math.random() * 0.09 * (1.2 - k);
+    var lo = [500, 680, 900][lv], hi = [760, 1000, 1300][lv], d = 0.95;
+    // a faint trickle underneath, barely there
+    var notes = [{ f: lo * 0.8, to: hi * 0.8, d: d, hold: d * 0.5, w: 'noise', q: 4, v: 0.6 }];
+    for (var t = 0.03; t < d - 0.12;) {
+      var k = t / d, f = (lo + (hi - lo) * k) * (0.9 + Math.random() * 0.3);
+      notes.push({ f: f, to: f * (1.9 + Math.random() * 0.5), at: t, d: 0.07 + Math.random() * 0.05, w: 'sine', v: 0.18 + Math.random() * 0.12 });
+      t += 0.07 + Math.random() * 0.1;
     }
-    // a last little "glug" as the pour stops
-    notes.push({ f: hi * 1.2, to: hi * 1.9, at: d - 0.02, d: 0.08, w: 'sine', v: 0.22 });
-    return { notes: notes, vibrate: [10, 30, 10, 30, 10] };
+    // one last, rounder drop as the pour stops
+    notes.push({ f: hi * 0.9, to: hi * 1.9, at: d - 0.06, d: 0.13, w: 'sine', v: 0.28 });
+    return { notes: notes, vibrate: [8, 40, 8, 40, 8] };
   };
 
   /* A bottle is full (a category is complete): a cork pops, then a shimmer. */
