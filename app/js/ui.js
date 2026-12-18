@@ -327,6 +327,7 @@
   function chapters() { return ((app.content.bank.booklet || {}).chapters) || []; }
   function chapterById(id) { return chapters().filter(function (ch) { return ch.id === id; })[0]; }
   function facetColor(k) { return (app.content.config.facetColors || {})[k] || '#999'; }
+  function facetTint(k) { return (app.content.config.facetTints || {})[k] || '#f3eee8'; }
   function media(path) { return app.content.mediaUrl(path); }
   function crumb(href, label) { return '<a class="crumb" href="' + href + '">‹ ' + esc(label) + '</a>'; }
 
@@ -392,7 +393,7 @@
       return '<section class="pyr-group pyr-' + g[0] + '"><h4>' + MP.booklet.pyramidIcon(g[0]) + ' ' + esc(t(g[1])) + '</h4>' +
         ks.map(function (k) {
           var w = 52 + 48 * keys.indexOf(k) / (n - 1);
-          return '<a class="pyr-band" href="#/facets/' + esc(k) + '" style="--c:' + esc(facetColor(k)) + ';width:' + w.toFixed(1) + '%">' +
+          return '<a class="pyr-band" href="#/facets/' + esc(k) + '" style="--c:' + esc(facetColor(k)) + ';--t:' + esc(facetTint(k)) + ';width:' + w.toFixed(1) + '%">' +
             '<span class="pen-dot">' + f[k].pen + '</span><span class="pyr-name">' + esc(c(f[k].name)) + '</span>' +
             (f[k].image ? '<img src="' + esc(media(f[k].image)) + '" alt="" loading="lazy">' : '') + '</a>';
         }).join('') + '</section>';
@@ -411,11 +412,12 @@
     var body = Object.keys(b.perfumeFamilies).map(function (fam) {
       var F = b.perfumeFamilies[fam], rows = cards.filter(function (it) { return it.family === fam; });
       if (!rows.length) return '';
-      return '<tr class="fam"><th colspan="' + (keys.length + 1) + '">' + esc(c(F.name)) + '</th></tr>' + rows.map(function (it) {
+      var fam = ' style="--fc:' + esc(F.color || '#999') + ';--ft:' + esc(F.tint || '#f3eee8') + '"';
+      return '<tr class="fam"' + fam + '><th colspan="' + (keys.length + 1) + '">' + esc(c(F.name)) + '</th></tr>' + rows.map(function (it) {
         var on = {}; it.tablePens.forEach(function (n) { on[n] = true; });
-        return '<tr tabindex="0"><th>' + esc(c(it.subFamily) || c(it.targetLabel)) + '</th>' + keys.map(function (k) {
+        return '<tr tabindex="0"' + fam + '><th>' + esc(c(it.subFamily) || c(it.targetLabel)) + '</th>' + keys.map(function (k) {
           var n = f[k].pen;
-          return '<td style="--c:' + esc(facetColor(k)) + '">' + (n === F.dominantPen ? '<b class="dom">★</b>' : on[n] ? '<i class="dot"></i>' : '') + '</td>';
+          return '<td' + (n === F.dominantPen ? ' class="dom-col"' : '') + '>' + (n === F.dominantPen ? '<b class="dom">★</b>' : on[n] ? '<i class="dot"></i>' : '') + '</td>';
         }).join('') + '</tr>';
       }).join('');
     }).join('');
@@ -677,9 +679,9 @@
     var g = app.game;
     var names = g.players.filter(function (p) { return (g.winners || []).indexOf(p.id) >= 0; }).map(function (p) { return p.name; });
     var title = names.length === 1 ? t('winnerOne', { name: names[0] }) : names.length > 1 ? t('winnerMany', { names: names.join(', ') }) : t('noWinner');
-    var colors = ['#d65c92', '#499ec8', '#e5b83e', '#86ad57'];
+    var cats = app.content.bank.categories, colors = Object.keys(cats).map(function (k) { return cats[k].color; });
     var confetti = names.length ? '<div class="confetti" aria-hidden="true">' + Array.apply(null, Array(36)).map(function (x, i) {
-      return '<i style="left:' + Math.round(Math.random() * 100) + '%;background:' + colors[i % 4] + ';animation-delay:' + (Math.random() * 0.8).toFixed(2) +
+      return '<i style="left:' + Math.round(Math.random() * 100) + '%;background:' + colors[i % colors.length] + ';animation-delay:' + (Math.random() * 0.8).toFixed(2) +
         's;animation-duration:' + (2.2 + Math.random() * 1.6).toFixed(2) + 's"></i>';
     }).join('') + '</div>' : '';
     return confetti + '<section class="over"><p class="kicker">' + esc(t('gameOverTitle')) + '</p><h1>' + esc(title) + '</h1></section>' +

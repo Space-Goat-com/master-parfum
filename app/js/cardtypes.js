@@ -220,7 +220,7 @@
    */
   function penInfo(content) {
     var f = content.bank.facets, out = {};
-    Object.keys(f).forEach(function (k) { out[f[k].pen] = { key: k, facet: f[k], color: (content.config.facetColors || {})[k] || '#999' }; });
+    Object.keys(f).forEach(function (k) { out[f[k].pen] = { key: k, facet: f[k], color: (content.config.facetColors || {})[k] || '#999', tint: (content.config.facetTints || {})[k] || '#f3eee8' }; });
     return out;
   }
   /** { top: [pens], heart: [pens], base: [pens], baseFallback: bool, dominant: pen } */
@@ -237,7 +237,7 @@
   function penChip(content, L, n, line, selected, dominant) {
     var p = penInfo(content)[n];
     var img = p.facet.image ? '<img src="' + esc(content.mediaUrl(p.facet.image)) + '" alt="">' : '';
-    return '<button type="button" class="pchip' + (selected ? ' sel' : '') + '" style="--c:' + esc(p.color) + '" data-action="pick" data-arg="' + line + ':' + n + '"' +
+    return '<button type="button" class="pchip' + (selected ? ' sel' : '') + '" style="--c:' + esc(p.color) + ';--t:' + esc(p.tint) + '" data-action="pick" data-arg="' + line + ':' + n + '"' +
       ' aria-pressed="' + (selected ? 'true' : 'false') + '">' + img + '<span class="pen-dot">' + n + '</span>' + esc(L.c(p.facet.name)) +
       (n === dominant ? ' <span class="star" title="' + esc(L.t('cpDominant')) + '">★</span>' : '') + '</button>';
   }
@@ -246,8 +246,9 @@
   function tableRow(content, L, it, dominant) {
     var pens = penInfo(content), ticked = {};
     (it.tablePens || []).forEach(function (n) { ticked[n] = true; });
-    return '<div class="cp-row">' + Object.keys(pens).map(Number).sort(function (a, b) { return a - b; }).map(function (n) {
-      return '<span class="cp-cell' + (ticked[n] ? ' on' : '') + '" style="--c:' + esc(pens[n].color) + '" title="' + esc(L.c(pens[n].facet.name)) + '">' +
+    var fam = content.bank.perfumeFamilies[it.family] || {};
+    return '<div class="cp-row" style="--fc:' + esc(fam.color || '#999') + ';--ft:' + esc(fam.tint || '#f3eee8') + '">' + Object.keys(pens).map(Number).sort(function (a, b) { return a - b; }).map(function (n) {
+      return '<span class="cp-cell' + (ticked[n] ? ' on' : '') + (n === dominant ? ' dom' : '') + '" style="--c:' + esc(pens[n].color) + '" title="' + esc(L.c(pens[n].facet.name)) + '">' +
         '<b>' + n + '</b><i>' + (n === dominant ? '★' : ticked[n] ? '●' : '') + '</i></span>';
     }).join('') + '</div>';
   }
