@@ -59,9 +59,45 @@
   }
 
   function dispatch(action) {
+    var prev = app.game;
     app.game = E.reduce(app.game, action);
+    if (app.game !== prev) soundFor(prev, app.game);
     save();
     render();
+  }
+
+  /* ---------------- sounds: one place that maps game moments to sounds ---------------- */
+  function sfx(name, delay) { if (MP.sound) MP.sound.play(name, delay); }
+
+  /** Right answers in a row by the same player, counting the last one. */
+  function correctRun(g) {
+    var n = 0, who = g.log.length ? g.log[g.log.length - 1].player : null;
+    for (var i = g.log.length - 1; i >= 0 && g.log[i].player === who && g.log[i].outcome === 'correct'; i--) n++;
+    return n;
+  }
+
+  function soundFor(prev, g) {
+    if (prev.phase === g.phase && g.phase !== 'chooseTile') return;
+    switch (g.phase) {
+      case 'handoff': sfx('handoff'); break;
+      case 'chooseTile':
+        if (prev.phase === 'handoff') sfx('go');
+        else if (g.bonus && prev.phase === 'result') sfx('bonus');
+        break;
+      case 'chooseLevel': sfx('select'); break;
+      case 'question': sfx('card'); break;
+      case 'result': {
+        var cur = g.current, out = cur.outcome;
+        if (out === 'correct') {
+          sfx(correctRun(g) >= 3 ? 'streak' : 'correct');
+          var target = goalTarget(g.rules), tile = tileObj(cur.tileId), p = E.currentPlayer(g);
+          var after = p.scores[cur.tileId] || 0;
+          if (target && tile && tile.countsForGoal && cur.points > 0 && after >= target && after - cur.points < target) sfx('gauge');
+        } else sfx(out === 'skipped' ? 'skip' : out);
+        break;
+      }
+      case 'over': sfx(g.winners && g.winners.length ? 'win' : 'end'); break;
+    }
   }
 
   /* ---------------- shell ---------------- */
@@ -74,6 +110,9 @@
     return '<header class="top">' +
       '<button class="logo" data-action="home" aria-label="' + esc(t('home')) + '"><img src="assets/logo-master-parfums.png" alt="Master Parfums"></button>' +
       '<div class="top-actions">' +
+      (MP.sound ? '<button class="chip sound' + (MP.sound.enabled() ? '' : ' muted') + '" data-action="sound" aria-pressed="' + MP.sound.enabled() + '" aria-label="' +
+        esc(t(MP.sound.enabled() ? 'soundOff' : 'soundOn')) + '" title="' + esc(t(MP.sound.enabled() ? 'soundOff' : 'soundOn')) + '">' +
+        (MP.sound.enabled() ? '🔊' : '🔇') + '</button>' : '') +
       (inGame && app.game.rules.showScores !== false ? '<button class="chip" data-action="scores">' + esc(t('scores')) + '</button>' : '') +
       (inGame ? '<button class="chip" data-action="menu" aria-label="Menu">⋯</button>' : '') +
       '<label class="lang"><span class="sr">' + esc(t('language')) + '</span><select id="lang">' + langs + '</select></label>' +
@@ -91,6 +130,15 @@
       scores: function () { app.overlay = scoresSheet(); render(); },
       menu: function () { app.endArmed = false; app.overlay = menuSheet(); render(); },
       closeOverlay: function () { app.overlay = null; render(); },
+      sound: function (a, el) {
+        var v = !MP.sound.enabled();
+        MP.sound.setEnabled(v);
+        el.textContent = v ? '🔊' : '🔇';
+        el.classList.toggle('muted', !v);
+        el.setAttribute('aria-pressed', String(v));
+        el.setAttribute('aria-label', t(v ? 'soundOff' : 'soundOn'));
+        el.title = t(v ? 'soundOff' : 'soundOn');
+      },
       endGame: function (a, el) {
         if (!app.endArmed) { app.endArmed = true; el.textContent = t('endGameConfirm'); el.classList.add('armed'); return; }
         app.endArmed = false; app.overlay = null; stopTimer(); dispatch({ type: 'END_GAME' });
@@ -179,6 +227,7 @@
     if (rule.players.shuffleOrder) names = E.shuffle(names);
     app.game = E.createGame({ rules: rule, players: names, tiles: tiles, levelPoints: app.content.levelPoints(), options: opts, now: Date.now() });
     app.screen = 'game';
+    sfx('start');
     save();
     render();
   }
@@ -388,7 +437,7 @@
         var rule = ruleById(g.rules.id);
         if (rule.players.shuffleOrder) names = E.shuffle(names);
         app.game = E.createGame({ rules: rule, players: names, tiles: app.content.tiles(g.options), levelPoints: app.content.levelPoints(), options: g.options, now: Date.now() });
-        save(); render();
+        sfx('start'); save(); render();
       },
       newGame: function () { app.draft.players = g.players.map(function (p) { return p.name; }); app.screen = 'setup'; render(); },
       endTurnNoCard: function () { dispatch({ type: 'BACK' }); }
@@ -426,13 +475,23 @@
       }
     };
     app.cardHandle = ct.render(ctx) || {};
+    ctx.el.addEventListener('click', function (e) {
+      var b = e.target.closest && e.target.closest('[data-action]');
+      if (!b || b.disabled) return;
+      var a = b.getAttribute('data-action');
+      if (a === 'pick' || a === 'pen') sfx('pick');
+      else if (a === 'reveal' || a === 'done') sfx('reveal');
+    }, true);
     var secs = E.timerFor(g);
     if (secs) {
       var box = $('.timer', root), bar = box.querySelector('i'), label = box.querySelector('span');
       box.hidden = false;
-      var end = Date.now() + secs * 1000;
+      var end = Date.now() + secs * 1000, lastSec = null;
       var tick = function () {
         var left = Math.max(0, end - Date.now());
+        var sec = Math.ceil(left / 1000);
+        if (sec !== lastSec && lastSec !== null && sec > 0 && sec <= 5) sfx(sec === 1 ? 'tickLast' : 'tick');
+        lastSec = sec;
         bar.style.width = (left / (secs * 1000) * 100) + '%';
         label.textContent = Math.ceil(left / 1000) + ' s';
         box.classList.toggle('low', left < 5000);
@@ -480,7 +539,12 @@
     var g = app.game;
     var names = g.players.filter(function (p) { return (g.winners || []).indexOf(p.id) >= 0; }).map(function (p) { return p.name; });
     var title = names.length === 1 ? t('winnerOne', { name: names[0] }) : names.length > 1 ? t('winnerMany', { names: names.join(', ') }) : t('noWinner');
-    return '<section class="over"><p class="kicker">' + esc(t('gameOverTitle')) + '</p><h1>' + esc(title) + '</h1></section>' +
+    var colors = ['#d65c92', '#499ec8', '#e5b83e', '#86ad57'];
+    var confetti = names.length ? '<div class="confetti" aria-hidden="true">' + Array.apply(null, Array(36)).map(function (x, i) {
+      return '<i style="left:' + Math.round(Math.random() * 100) + '%;background:' + colors[i % 4] + ';animation-delay:' + (Math.random() * 0.8).toFixed(2) +
+        's;animation-duration:' + (2.2 + Math.random() * 1.6).toFixed(2) + 's"></i>';
+    }).join('') + '</div>' : '';
+    return confetti + '<section class="over"><p class="kicker">' + esc(t('gameOverTitle')) + '</p><h1>' + esc(title) + '</h1></section>' +
       (g.rules.showScores !== false ? standingsTable(g) : '') +
       '<button class="btn primary" data-action="playAgain">' + esc(t('playAgain')) + '</button>' +
       '<button class="btn" data-action="newGame">' + esc(t('newGame')) + '</button>';

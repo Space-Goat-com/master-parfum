@@ -15,6 +15,8 @@
   "back": "Back",
   "home": "Home",
   "scores": "Scores",
+  "soundOn": "Turn sound on",
+  "soundOff": "Turn sound off",
   "setupTitle": "Who is playing?",
   "playersHint": "Players or teams, in any order. Leave a single name to play solo.",
   "playerPlaceholder": "Player or team {n}",

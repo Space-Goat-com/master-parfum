@@ -15,6 +15,8 @@
   "back": "Retour",
   "home": "Accueil",
   "scores": "Scores",
+  "soundOn": "Activer le son",
+  "soundOff": "Couper le son",
   "setupTitle": "Qui joue ?",
   "playersHint": "Joueurs ou équipes, dans n’importe quel ordre. Un seul nom pour jouer en solo.",
   "playerPlaceholder": "Joueur ou équipe {n}",

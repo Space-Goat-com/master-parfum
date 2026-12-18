@@ -27,6 +27,7 @@ app/
   app.config.json          the one place that lists every file and option (see below)
   css/app.css              all styling
   js/util.js               escaping and click binding
+  js/sound.js              sound effects and vibrations, made in the browser (no audio files)
   js/engine.js             game rules as a pure reducer: (state, action) → state. No DOM.
   js/cardtypes.js          how each card type is displayed and checked
   js/content.js            loads the bank, merges translations, picks the text language
@@ -42,6 +43,15 @@ app/
 ```
 
 Card content is **not** copied into the app. It comes from `../question-bank/question-bank.json` (see its README for the schema). Only cards with `status: "playable"` are dealt.
+
+## Sounds
+
+Playing makes sounds, in the spirit of Duolingo: a bright chime for a right answer (a longer one from three right answers in a row), a soft low "bwomp" for a wrong one, ticks in the last 5 seconds of the timer, a door bell when the phone is passed, a swish when a card is dealt, a sparkle when a category gauge is full, a jingle for an extra turn, and a fanfare with confetti for the winner. On Android phones the main moments also vibrate.
+
+- The 🔊 button at the top turns sound (and vibration) on or off. The choice is saved on the phone.
+- There are no audio files: `js/sound.js` plays short notes with the Web Audio API, so it works offline and in the single-file build.
+- To tune or add a sound, edit the `SOUNDS` list at the top of `js/sound.js` (notes, length, volume). Which game moment plays which sound is decided in one function, `soundFor` in `js/ui.js`.
+- An iPhone in silent mode stays silent.
 
 ## How to add things
 
