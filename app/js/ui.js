@@ -135,15 +135,16 @@
   }
 
   /**
-   * Sounds only where they mean something, like Duolingo: the answer (right,
-   * wrong or out of time) and the end of the game. Taps stay silent.
+   * Sounds only where they mean something, like Duolingo: the answer (right or
+   * wrong) and the end of the game. Taps stay silent. The timer's ticks and
+   * time's-up sound are played by the timer itself (mountCard).
    */
   function soundFor(prev, g) {
     if (prev.phase === g.phase) return;
     if (g.phase === 'result') {
       var out = g.current.outcome;
       if (out === 'correct') sfx(correctRun(g) >= 3 ? 'streak' : 'correct');
-      else if (out === 'wrong' || out === 'timeout') sfx(out);
+      else if (out === 'wrong') sfx('wrong');
     } else if (g.phase === 'over') sfx(g.winners && g.winners.length ? 'win' : 'end');
   }
 
@@ -626,14 +627,18 @@
     if (secs) {
       var box = $('.timer', root), bar = box.querySelector('i'), label = box.querySelector('span');
       box.hidden = false;
-      var end = Date.now() + secs * 1000;
+      var end = Date.now() + secs * 1000, lastSec = null;
       var tick = function () {
         var left = Math.max(0, end - Date.now());
+        // Tension: a tick for each of the last 5 seconds, then the time's-up sound.
+        var sec = Math.ceil(left / 1000);
+        if (sec !== lastSec && sec > 0 && sec <= 5) sfx(sec === 1 ? 'tickLast' : 'tick');
+        lastSec = sec;
         bar.style.width = (left / (secs * 1000) * 100) + '%';
         label.textContent = Math.ceil(left / 1000) + ' s';
         box.classList.toggle('low', left < 5000);
         if (left <= 0) {
-          stopTimer(); label.textContent = t('timeUp');
+          stopTimer(); label.textContent = t('timeUp'); sfx('timeout');
           if (app.cardHandle.onTimeout) app.cardHandle.onTimeout(); else ctx.resolve('timeout', null);
         }
       };

@@ -53,6 +53,13 @@
         { f: 'E2', at: 0, d: 0.45, w: 'sine', v: 0.4 }],
       vibrate: [60, 50, 90]
     },
+    // The last 5 seconds of a timed card: a wood block tick each second,
+    // a higher double tick on the very last one.
+    tick: { notes: [{ f: 'A5', to: 'F5', d: 0.05, w: 'square', v: 0.14 }, { f: 'A4', d: 0.04, w: 'sine', v: 0.25 }] },
+    tickLast: {
+      notes: [{ f: 'D6', to: 'A5', d: 0.05, w: 'square', v: 0.18 }, { f: 'D6', to: 'A5', at: 0.12, d: 0.05, w: 'square', v: 0.18 }],
+      vibrate: 15
+    },
     // Time is up: three falling notes.
     timeout: {
       notes: [{ f: 'G4', d: 0.14, w: 'triangle', v: 0.35 }, { f: 'E4', at: 0.15, d: 0.14, w: 'triangle', v: 0.35 },
