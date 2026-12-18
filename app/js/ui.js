@@ -178,6 +178,8 @@
       (inGame ? '<button class="chip" data-action="menu" aria-label="Menu">⋯</button>' : '') +
       '<label class="lang"><span class="sr">' + esc(t('language')) + '</span><select id="lang">' + langs + '</select></label>' +
       '</div></header><div class="stripe"></div>' +
+      (app.screen === 'game' && app.game ? '<p class="mode-bar"><strong>' + esc(c(app.game.rules.name)) + '</strong>' +
+        (app.game.phase !== 'over' ? ' · ' + esc(roundLine(app.game)) : '') + '</p>' : '') +
       '<main id="screen" class="' + (opts.cls || '') + '">' + inner + '</main>' +
       (app.overlay ? '<div class="overlay" data-action="closeOverlay"></div><aside class="sheet">' + app.overlay + '</aside>' : '') +
       '<footer class="foot">' + esc(t('footer')) + (MP.content.preview ? ' · <strong>PREVIEW</strong>' : '') + '<br><img src="assets/logo-fragrantly-yours.png" alt="Fragrantly Yours"></footer>';
@@ -262,7 +264,19 @@
         esc(t('coverage', { done: cov.done, total: cov.total, lang: langLabel(app.lang) })) + '</small></span></label>' : '') +
       '</section>' +
       '<p class="error" id="setupError" role="alert"></p>' +
-      '<button class="btn primary" data-action="start">' + esc(t('startGame')) + '</button>';
+      // Pinned to the bottom of the screen, so it never scrolls away; it recaps the choices.
+      '<div class="start-bar"><button class="btn primary start" data-action="start">' + esc(t('startGame')) +
+      '<small id="startSummary">' + esc(setupSummary()) + '</small></button></div>';
+  }
+
+  /** "3 players · Classic · Deluxe" under the start button. */
+  function setupSummary() {
+    var d = app.draft, rule = ruleById(d.ruleId);
+    var n = d.players.filter(function (s) { return s.trim(); }).length || 1;
+    var bits = [n === 1 ? t('playerOne') : t('playersMany', { n: n }), c(rule.name)];
+    if (rule.end.adjustable) bits.push(t('questionsEach', { n: roundsFor(rule) }));
+    if (d.deluxe) bits.push('Deluxe');
+    return bits.join(' · ');
   }
 
   /** Questions per player chosen on the setup screen, for modes that allow it (rules.end.adjustable). */
@@ -274,7 +288,10 @@
   function bindSetup(root) {
     var d = app.draft;
     root.querySelectorAll('.player-row input').forEach(function (inp) {
-      inp.addEventListener('input', function () { d.players[Number(inp.getAttribute('data-idx'))] = inp.value; save(); });
+      inp.addEventListener('input', function () {
+        d.players[Number(inp.getAttribute('data-idx'))] = inp.value; save();
+        var sum = $('#startSummary', root); if (sum) sum.textContent = setupSummary();
+      });
       inp.addEventListener('keydown', function (e) {
         if (e.key === 'Enter') { e.preventDefault(); d.players.push(''); render(); var last = document.querySelectorAll('.player-row input'); last[last.length - 1].focus(); }
       });
@@ -483,7 +500,6 @@
     switch (g.phase) {
       case 'handoff':
         return '<section class="handoff">' +
-          '<p class="kicker">' + esc(roundLine(g)) + '</p>' +
           '<p>' + esc(t('handoffTitle', { reader: readerOf(g).name })) + '</p><h1>' + esc(p.name) + '</h1>' +
           playerStatus(g, p) +
           '<button class="btn primary big" data-action="ready">' + esc(t('handoffReady', { name: p.name })) + '</button></section>';
@@ -502,7 +518,7 @@
           return '<button class="tile' + (full ? ' full' : '') + '" style="--c:' + esc(color) + '" data-action="tile" data-arg="' + esc(tile.id) + '"' + (full ? ' disabled' : '') + '>' +
             '<strong>' + esc(app.content.tileLabel(tile, app.L)) + '</strong>' + bar + '</button>';
         }).join('');
-        return '<p class="kicker">' + esc(c(g.rules.name)) + ' · ' + esc(roundLine(g)) + '</p>' +
+        return '' +
           (g.bonus ? '<p class="banner">' + esc(t('bonusTurn')) + '</p>' : '') +
           '<h2>' + esc(t('yourTurn', { name: p.name })) + '</h2><p>' + esc(t('chooseCategory')) + '</p>' +
           '<div class="tiles">' + tiles + '</div>';
@@ -522,7 +538,7 @@
         }).join('');
         var drawn = (g.rules.turn || {}).category === 'random';
         return (drawn
-          ? '<p class="kicker">' + esc(c(g.rules.name)) + ' · ' + esc(roundLine(g)) + '</p><div class="drawn" style="--c:' + esc(app.content.tileColor(tile)) + '">' +
+          ? '<div class="drawn" style="--c:' + esc(app.content.tileColor(tile)) + '">' +
             bottlesGauge(g, p, { size: 72, only: tile.id }) + '<div><small>' + esc(t('cardDrawn', { name: p.name })) + '</small><strong>' +
             esc(app.content.tileLabel(tile, app.L)) + '</strong></div></div>'
           : '<p class="kicker" style="color:' + esc(app.content.tileColor(tile)) + '">' + esc(app.content.tileLabel(tile, app.L)) + '</p>') +
