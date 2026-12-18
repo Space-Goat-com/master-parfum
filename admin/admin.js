@@ -302,7 +302,7 @@
       '<button data-a="open">Open files…</button><button data-a="reload">Discard draft</button>' +
       '<button data-a="preview">Preview in game</button><button class="primary" data-a="export">Export zip</button>' +
       '<input type="file" id="files" accept=".json,application/json" multiple hidden></header>' +
-      '<nav class="tabs">' + [['items', 'Questions & cards'], ['ui', 'Interface texts'], ['langs', 'Languages'], ['checks', 'Checks'], ['help', 'Help']]
+      '<nav class="tabs">' + [['items', 'Questions & cards'], ['facets', 'Facets (pens)'], ['ui', 'Interface texts'], ['langs', 'Languages'], ['checks', 'Checks'], ['help', 'Help']]
         .map(function (t) { return '<button data-tab="' + t[0] + '"' + (S.tab === t[0] ? ' class="on"' : '') + '>' + t[1] + '</button>'; }).join('') + '</nav>' +
       '<main id="main"></main>';
     root.querySelectorAll('[data-tab]').forEach(function (b) { b.onclick = function () { S.tab = b.dataset.tab; render(); }; });
@@ -316,7 +316,7 @@
     $('#files').onchange = function (e) {
       loadFromUploads(e.target.files).then(function (files) { absorb(files, 'your files'); touch(); render(); }, function (err) { alert(err.message); });
     };
-    ({ items: renderItems, ui: renderUi, langs: renderLangs, checks: renderChecks, help: renderHelp })[S.tab]($('#main'));
+    ({ items: renderItems, facets: renderFacets, ui: renderUi, langs: renderLangs, checks: renderChecks, help: renderHelp })[S.tab]($('#main'));
   }
 
   function langPicker() {
@@ -624,6 +624,47 @@
       } else (TEXT_FIELDS[t] || TEXT_FIELDS._default).forEach(function (f) { it[f] = L(); });
       S.bank.items[it.id] = it; S.sel = it.id; S.f.q = ''; m.remove(); touch(); render();
     };
+  }
+
+  /* ----- facets (the 12 scented pens and their booklet pages) ----- */
+  function renderFacets(main) {
+    var f = S.bank.facets, keys = Object.keys(f).sort(function (a, b) { return f[a].pen - f[b].pen; });
+    var fields = [['name', 'Name', false], ['keyNotes', 'Typical notes', false], ['description', 'Description (booklet page)', true]];
+    main.innerHTML = '<div class="panel"><p class="help">What players see when they tap a facet on the “12 facets” screen. ' +
+      'Paste the text of the booklet page here. A blank line starts a new paragraph. ' +
+      'Facets flagged <code>description_draft</code> still have the provisional text written for the app: untick the box once the booklet text is in.</p>' +
+      langPicker() + keys.map(function (k) {
+        var x = f[k], draft = (x.flags || []).indexOf('description_draft') >= 0;
+        return '<h3>Pen ' + x.pen + ' · ' + esc(best(x.name)) + ' <small>(' + esc(k) + ')</small></h3>' +
+          '<div class="meta" style="max-width:520px"><div><label>Booklet page</label><input type="number" min="1" data-fp="' + esc(k) + '" value="' + esc(x.bookletPage || '') + '"></div>' +
+          '<div><label><input type="checkbox" data-fd="' + esc(k) + '"' + (draft ? ' checked' : '') + '> Provisional text (not from the booklet yet)</label></div></div>' +
+          '<table class="tx">' + head() + fields.map(function (fd) {
+            return '<tr><th class="field">' + esc(fd[1]) + '</th>' + S.showLangs.map(function (l) {
+              var v = txt(x[fd[0]], l), missing = !v && (l === src() || !!txt(x[fd[0]], src()));
+              return '<td><textarea rows="' + (fd[2] ? 8 : fd[0] === 'keyNotes' ? 2 : 1) + '" data-fk="' + esc(k) + '" data-ff="' + fd[0] + '" data-l="' + l + '"' + (missing ? ' class="missing"' : '') + '>' + esc(v) + '</textarea></td>';
+            }).join('') + '</tr>';
+          }).join('') + '</table>';
+      }).join('') + '</div>';
+    bindLangPicker(main, function () { renderFacets(main); });
+    main.querySelectorAll('[data-fk]').forEach(function (el) {
+      el.oninput = function () {
+        var x = f[el.dataset.fk], fd = el.dataset.ff, l = el.dataset.l;
+        if (!x[fd] || typeof x[fd] !== 'object') { x[fd] = {}; x[fd][src()] = null; }
+        x[fd][l] = el.value || null;
+        el.classList.toggle('missing', !el.value); touch();
+      };
+    });
+    main.querySelectorAll('[data-fp]').forEach(function (el) {
+      el.oninput = function () { var n = parseInt(el.value, 10); if (n > 0) f[el.dataset.fp].bookletPage = n; else delete f[el.dataset.fp].bookletPage; touch(); };
+    });
+    main.querySelectorAll('[data-fd]').forEach(function (el) {
+      el.onchange = function () {
+        var x = f[el.dataset.fd];
+        x.flags = (x.flags || []).filter(function (g) { return g !== 'description_draft'; });
+        if (el.checked) x.flags.push('description_draft');
+        touch();
+      };
+    });
   }
 
   /* ----- interface texts ----- */

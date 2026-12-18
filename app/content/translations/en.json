@@ -32,40 +32,64 @@
   },
   "facets": {
     "citrus": {
-      "name": "Citrus"
+      "name": "Citrus",
+      "keyNotes": "Lemon, bergamot, orange, mandarin, grapefruit, lime",
+      "description": "The citrus facet, also called hesperidic, brings together the cold-pressed essences of citrus peel. Sparkling, bright and fresh, it gives a perfume its first burst.\n\nVery volatile, it shows mostly as a top note: the first impression of a perfume, the one of eaux de Cologne and fresh fragrances."
     },
     "green": {
-      "name": "Green"
+      "name": "Green",
+      "keyNotes": "Cut grass, galbanum, violet leaf, blackcurrant bud, crushed leaves",
+      "description": "The green facet evokes living nature: freshly cut grass, stems and leaves crushed between the fingers. It is lively, sometimes slightly bitter.\n\nIt is found mostly in the top and heart notes, to bring freshness and a natural feel to a perfume."
     },
     "aquatic": {
-      "name": "Aquatic"
+      "name": "Aquatic",
+      "keyNotes": "Sea spray, sea air, seaweed, fresh water, ozonic notes",
+      "description": "The aquatic (or marine) facet recalls a walk by the sea: salty air, sea spray, the coolness of water. It does not exist in nature as an essence: synthetic molecules recreate it.\n\nIt appeared in the 1990s and gives a feeling of cleanliness, space and freedom."
     },
     "aromatic": {
-      "name": "Aromatic"
+      "name": "Aromatic",
+      "keyNotes": "Lavender, rosemary, thyme, clary sage, mint, basil, bay leaf",
+      "description": "The aromatic facet gathers aromatic and medicinal plants, those of the medieval herb garden and the Mediterranean scrubland: lavender, rosemary, thyme, sage…\n\nFresh and herbal, often linked to a feeling of cleanliness, it is very present in men’s perfumes (fougères) and eaux de Cologne."
     },
     "spicy": {
-      "name": "Spicy"
+      "name": "Spicy",
+      "keyNotes": "Pepper, cinnamon, clove, cardamom, ginger, nutmeg",
+      "description": "The spicy facet comes from the spices of the old trade routes to the Indies. It can be fresh and peppery (pepper, ginger, cardamom) or warm and enveloping (cinnamon, clove, nutmeg).\n\nUsed in small touches, it livens up an accord and adds character and sensuality."
     },
     "floral": {
-      "name": "Floral"
+      "name": "Floral",
+      "keyNotes": "Rose, peony, jasmine, orange blossom, tuberose, lily of the valley",
+      "description": "The floral facet is the heart of perfumery: rose, jasmine, peony, orange blossom… A single romantic bouquet or a whole rose garden.\n\nIt shows mostly as a heart note, the dominant note that gives a perfume its personality. It is the most widely used family in perfumery."
     },
     "fruity": {
-      "name": "Fruity"
+      "name": "Fruity",
+      "keyNotes": "Strawberry, raspberry, peach, apple, pear, blackcurrant, red berries",
+      "description": "The fruity facet evokes juicy, delicious fruit: strawberry, raspberry, peach, apple, pear… Apart from citrus, fruits give no essence: their smells are recreated with accords and molecules.\n\nCheerful and colourful, it brings joy and youth to a perfume."
     },
     "woody": {
-      "name": "Woody"
+      "name": "Woody",
+      "keyNotes": "Cedar, sandalwood, vetiver, patchouli, guaiac wood",
+      "description": "The woody facet gathers woods and roots: dry cedar, creamy sandalwood, earthy and smoky vetiver, dark patchouli.\n\nWarm and long-lasting, it often forms the base note: it stays on the skin for a long time and gives the perfume its staying power and depth."
     },
     "mystic": {
-      "name": "Mystic"
+      "name": "Mystic",
+      "keyNotes": "Incense, myrrh, frankincense (olibanum), benzoin, smoky notes",
+      "description": "The mystic facet is that of the sacred resins: incense, myrrh, frankincense. Since Antiquity they have been burned in temples to speak to the gods; the word perfume even comes from the Latin per fumum, “through smoke”.\n\nSmoky, resinous and deep, it gives a spiritual and mysterious dimension to a perfume."
     },
     "amber": {
-      "name": "Amber"
+      "name": "Amber",
+      "keyNotes": "Vanilla, benzoin, labdanum, tonka bean, balsams, resins",
+      "description": "The amber (or oriental) facet evokes the typical notes of the Middle East: warm, sweet, powdery and enveloping. The traditional amber accord combines vanilla, balsams and labdanum.\n\nVery long-lasting, it sits in the base note and brings sensuality and mystery, especially to evening perfumes."
     },
     "gourmand": {
-      "name": "Gourmand"
+      "name": "Gourmand",
+      "keyNotes": "Caramel, burnt sugar, candy floss, praline, chocolate, cake",
+      "description": "The gourmand facet makes you want to take a bite: caramel, burnt sugar, candy floss, cake, praline… It recalls childhood treats and pastry shops.\n\nIt appeared in the 1990s, is round and comforting, and often sits in the base note."
     },
     "powdery": {
-      "name": "Powdery"
+      "name": "Powdery",
+      "keyNotes": "Iris, violet, heliotrope, white musk, rice powder",
+      "description": "The powdery facet recalls rice powder, old-fashioned make-up and the softness of clean skin. Iris, violet and heliotrope are its typical notes.\n\nTender, elegant and reassuring, it softens a floral accord and makes the perfume last on the skin."
     }
   },
   "perfumeFamilies": {

@@ -1,5 +1,8 @@
 {
-  "_meta": { "language": "en", "note": "UI strings only. Card content lives in the question bank and content/translations." },
+  "_meta": {
+    "language": "en",
+    "note": "UI strings only. Card content lives in the question bank and content/translations."
+  },
   "tagline": "The olfactory game · digital edition",
   "heroTitle": "Play. Smell. Create.",
   "heroText": "Explore the world of perfume and put your knowledge to the test, alone or passing one phone around the table.",
@@ -87,6 +90,12 @@
   "rules4": "Each mode has its own goal: most points after a number of rounds, or first to fill every gauge. Discovery mode has no timer and no score.",
   "facetsTitle": "The 12 facets",
   "facetsText": "Each scented pen of the Deluxe box carries one olfactory facet.",
+  "facetsTap": "Tap a facet to discover it.",
+  "penLabel": "Pen {n}",
+  "bookletPage": "Booklet p. {n}",
+  "facetLabel": "{name} facet",
+  "keyNotes": "Typical notes:",
+  "facetNoText": "The text for this facet is not available yet.",
   "loading": "Loading…",
   "loadError": "The game content could not be loaded.",
   "loadErrorHint": "If you opened the file directly, use the single-file version or serve the folder over http.",

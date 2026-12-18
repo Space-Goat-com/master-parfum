@@ -168,3 +168,18 @@ main { flex: 1; }
 .btn.validate { margin-top: 14px; width: 100%; }
 .btn.validate:disabled { opacity: .45; }
 [hidden] { display: none !important; }
+
+/* facet list and facet detail (booklet page) */
+button.facet { font: inherit; color: inherit; border: 0; text-align: left; cursor: pointer; width: 100%; }
+button.facet:active { transform: scale(.98); }
+button.facet:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.facet .facet-name { flex: 1; }
+.facet .chev { color: var(--muted); font-size: 20px; line-height: 1; }
+.facet-detail header { display: flex; align-items: center; gap: 14px; border-bottom: 4px solid var(--c); padding-bottom: 10px; margin-bottom: 12px; }
+.facet-detail header h2 { margin: 0; }
+.facet-detail header .kicker { margin: 0; }
+.pen-dot.big { width: 52px; height: 52px; font-size: 22px; }
+.facet-detail .key-notes { background: #f8f3ec; border-radius: 14px; padding: 10px 14px; }
+.facet-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 14px; }
+.facet-nav .btn { margin: 0; display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 14px; }
+.facet-nav .pen-dot { width: 22px; height: 22px; font-size: 11px; }

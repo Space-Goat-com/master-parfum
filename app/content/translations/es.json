@@ -32,40 +32,64 @@
   },
   "facets": {
     "citrus": {
-      "name": "Cítrica"
+      "name": "Cítrica",
+      "keyNotes": "Limón, bergamota, naranja, mandarina, pomelo, lima",
+      "description": "La faceta cítrica, también llamada hesperidada, reúne las esencias de la piel de los cítricos prensadas en frío. Chispeante, luminosa y fresca, da el impulso inicial.\n\nMuy volátil, se expresa sobre todo en nota de salida: es la primera impresión de un perfume, la de las aguas de colonia y los perfumes frescos."
     },
     "green": {
-      "name": "Verde"
+      "name": "Verde",
+      "keyNotes": "Hierba cortada, gálbano, hoja de violeta, yema de grosella negra, hojas estrujadas",
+      "description": "La faceta verde evoca la naturaleza viva: la hierba recién cortada, los tallos y las hojas estrujadas entre los dedos. Es vivaz, a veces algo amarga.\n\nSe encuentra sobre todo en las notas de salida y de corazón, para dar frescor y naturalidad a un perfume."
     },
     "aquatic": {
-      "name": "Acuática"
+      "name": "Acuática",
+      "keyNotes": "Espuma marina, brisa marina, algas, agua fresca, notas ozónicas",
+      "description": "La faceta acuática (o marina) recuerda un paseo junto al mar: el aire yodado, la espuma, el frescor del agua. No existe en la naturaleza como esencia: la recrean moléculas de síntesis.\n\nAparecida en los años 1990, transmite una sensación de limpieza, espacio y libertad."
     },
     "aromatic": {
-      "name": "Aromática"
+      "name": "Aromática",
+      "keyNotes": "Lavanda, romero, tomillo, salvia esclarea, menta, albahaca, laurel",
+      "description": "La faceta aromática reúne las plantas aromáticas y medicinales, las del huerto de simples medieval y del monte mediterráneo: lavanda, romero, tomillo, salvia…\n\nFresca y herbácea, a menudo asociada a la limpieza, está muy presente en los perfumes masculinos (los fougère) y en las aguas de colonia."
     },
     "spicy": {
-      "name": "Especiada"
+      "name": "Especiada",
+      "keyNotes": "Pimienta, canela, clavo, cardamomo, jengibre, nuez moscada",
+      "description": "La faceta especiada procede de las especias de la ruta de las Indias. Puede ser fresca y picante (pimienta, jengibre, cardamomo) o cálida y envolvente (canela, clavo, nuez moscada).\n\nUsada en pequeños toques, despierta un acorde y aporta carácter y sensualidad."
     },
     "floral": {
-      "name": "Floral"
+      "name": "Floral",
+      "keyNotes": "Rosa, peonía, jazmín, azahar, nardo, muguete",
+      "description": "La faceta floral es el corazón de la perfumería: rosa, jazmín, peonía, azahar… Un ramo romántico o toda una rosaleda.\n\nSe expresa sobre todo en nota de corazón, la nota dominante que da su personalidad al perfume. Es la familia más representada en perfumería."
     },
     "fruity": {
-      "name": "Afrutada"
+      "name": "Afrutada",
+      "keyNotes": "Fresa, frambuesa, melocotón, manzana, pera, grosella negra, frutos rojos",
+      "description": "La faceta afrutada evoca frutas jugosas y golosas: fresa, frambuesa, melocotón, manzana, pera… Salvo los cítricos, las frutas no dan esencia: sus olores se recrean con acordes y moléculas.\n\nAlegre y colorida, aporta alegría y juventud a un perfume."
     },
     "woody": {
-      "name": "Amaderada"
+      "name": "Amaderada",
+      "keyNotes": "Cedro, sándalo, vetiver, pachulí, madera de guayaco",
+      "description": "La faceta amaderada reúne maderas y raíces: cedro seco, sándalo cremoso, vetiver terroso y ahumado, pachulí oscuro.\n\nCálida y duradera, suele formar la nota de fondo: es la que permanece en la piel y da al perfume su persistencia y su profundidad."
     },
     "mystic": {
-      "name": "Mística"
+      "name": "Mística",
+      "keyNotes": "Incienso, mirra, olíbano, benjuí, notas ahumadas",
+      "description": "La faceta mística es la de las resinas sagradas: incienso, mirra, olíbano. Desde la Antigüedad se queman en los templos para hablar con los dioses; la palabra perfume viene del latín per fumum, «a través del humo».\n\nAhumada, resinosa y profunda, da una dimensión espiritual y misteriosa a un perfume."
     },
     "amber": {
-      "name": "Ámbar"
+      "name": "Ámbar",
+      "keyNotes": "Vainilla, benjuí, láudano, haba tonka, bálsamos, resinas",
+      "description": "La faceta ambarada (u oriental) evoca las notas típicas de Oriente Medio: cálidas, dulces, empolvadas y envolventes. El acorde ámbar tradicional une vainilla, bálsamos y láudano.\n\nMuy tenaz, se sitúa en la nota de fondo y aporta sensualidad y misterio, sobre todo a los perfumes de noche."
     },
     "gourmand": {
-      "name": "Gourmand"
+      "name": "Gourmand",
+      "keyNotes": "Caramelo, azúcar quemado, algodón de azúcar, praliné, chocolate, pastel",
+      "description": "La faceta golosa da ganas de morder: caramelo, azúcar quemado, algodón de azúcar, pastel, praliné… Recuerda los dulces de la infancia y la pastelería.\n\nAparecida en los años 1990, es redonda y reconfortante, y suele situarse en la nota de fondo."
     },
     "powdery": {
-      "name": "Empolvada"
+      "name": "Empolvada",
+      "keyNotes": "Iris, violeta, heliotropo, almizcle blanco, polvo de arroz",
+      "description": "La faceta empolvada recuerda los polvos de arroz, el maquillaje de antaño y la suavidad de una piel limpia. Iris, violeta y heliotropo son sus notas típicas.\n\nTierna, elegante y reconfortante, suaviza un acorde floral y prolonga el perfume sobre la piel."
     }
   },
   "perfumeFamilies": {

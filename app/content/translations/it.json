@@ -32,40 +32,64 @@
   },
   "facets": {
     "citrus": {
-      "name": "Agrumi"
+      "name": "Agrumi",
+      "keyNotes": "Limone, bergamotto, arancia, mandarino, pompelmo, lime",
+      "description": "La sfaccettatura agrumata, detta anche esperidata, riunisce le essenze spremute a freddo dalla scorza degli agrumi. Frizzante, luminosa e fresca, dà lo slancio iniziale.\n\nMolto volatile, si esprime soprattutto come nota di testa: è la prima impressione di un profumo, quella delle acque di Colonia e delle fragranze fresche."
     },
     "green": {
-      "name": "Verde"
+      "name": "Verde",
+      "keyNotes": "Erba tagliata, galbano, foglia di violetta, gemma di ribes nero, foglie stropicciate",
+      "description": "La sfaccettatura verde evoca la natura viva: l’erba appena tagliata, gli steli e le foglie stropicciate tra le dita. È vivace, a volte un po’ amara.\n\nSi trova soprattutto nelle note di testa e di cuore, per dare freschezza e naturalezza a un profumo."
     },
     "aquatic": {
-      "name": "Acquatica"
+      "name": "Acquatica",
+      "keyNotes": "Spruzzi marini, aria di mare, alghe, acqua fresca, note ozoniche",
+      "description": "La sfaccettatura acquatica (o marina) ricorda una passeggiata in riva al mare: l’aria salmastra, gli spruzzi, la freschezza dell’acqua. In natura non esiste come essenza: la ricreano molecole di sintesi.\n\nComparsa negli anni Novanta, dà una sensazione di pulizia, spazio e libertà."
     },
     "aromatic": {
-      "name": "Aromatica"
+      "name": "Aromatica",
+      "keyNotes": "Lavanda, rosmarino, timo, salvia sclarea, menta, basilico, alloro",
+      "description": "La sfaccettatura aromatica riunisce le piante aromatiche e medicinali, quelle dell’orto dei semplici medievale e della macchia mediterranea: lavanda, rosmarino, timo, salvia…\n\nFresca ed erbacea, spesso associata a un’idea di pulito, è molto presente nei profumi maschili (i fougère) e nelle acque di Colonia."
     },
     "spicy": {
-      "name": "Speziata"
+      "name": "Speziata",
+      "keyNotes": "Pepe, cannella, chiodo di garofano, cardamomo, zenzero, noce moscata",
+      "description": "La sfaccettatura speziata viene dalle spezie della via delle Indie. Può essere fresca e pungente (pepe, zenzero, cardamomo) o calda e avvolgente (cannella, chiodo di garofano, noce moscata).\n\nUsata a piccoli tocchi, risveglia un accordo e dà carattere e sensualità."
     },
     "floral": {
-      "name": "Floreale"
+      "name": "Floreale",
+      "keyNotes": "Rosa, peonia, gelsomino, fiori d’arancio, tuberosa, mughetto",
+      "description": "La sfaccettatura floreale è il cuore della profumeria: rosa, gelsomino, peonia, fiori d’arancio… Un bouquet romantico o un intero roseto.\n\nSi esprime soprattutto come nota di cuore, la nota dominante che dà personalità al profumo. È la famiglia più rappresentata in profumeria."
     },
     "fruity": {
-      "name": "Fruttata"
+      "name": "Fruttata",
+      "keyNotes": "Fragola, lampone, pesca, mela, pera, ribes nero, frutti rossi",
+      "description": "La sfaccettatura fruttata evoca frutti succosi e golosi: fragola, lampone, pesca, mela, pera… A parte gli agrumi, i frutti non danno essenze: i loro odori sono ricreati con accordi e molecole.\n\nAllegra e colorata, porta gioia e giovinezza a un profumo."
     },
     "woody": {
-      "name": "Legnosa"
+      "name": "Legnosa",
+      "keyNotes": "Cedro, sandalo, vetiver, patchouli, legno di guaiaco",
+      "description": "La sfaccettatura legnosa riunisce legni e radici: cedro secco, sandalo cremoso, vetiver terroso e affumicato, patchouli scuro.\n\nCalda e persistente, forma spesso la nota di fondo: è quella che resta a lungo sulla pelle e dà al profumo tenuta e profondità."
     },
     "mystic": {
-      "name": "Mistica"
+      "name": "Mistica",
+      "keyNotes": "Incenso, mirra, olibano, benzoino, note affumicate",
+      "description": "La sfaccettatura mistica è quella delle resine sacre: incenso, mirra, olibano. Fin dall’Antichità si bruciano nei templi per parlare agli dèi; la parola profumo viene proprio dal latino per fumum, «attraverso il fumo».\n\nAffumicata, resinosa e profonda, dà una dimensione spirituale e misteriosa a un profumo."
     },
     "amber": {
-      "name": "Ambrata"
+      "name": "Ambrata",
+      "keyNotes": "Vaniglia, benzoino, labdano, fava tonka, balsami, resine",
+      "description": "La sfaccettatura ambrata (o orientale) evoca le note tipiche del Medio Oriente: calde, dolci, cipriate e avvolgenti. L’accordo ambrato tradizionale unisce vaniglia, balsami e labdano.\n\nMolto tenace, si colloca nella nota di fondo e dà sensualità e mistero, soprattutto ai profumi da sera."
     },
     "gourmand": {
-      "name": "Gourmand"
+      "name": "Gourmand",
+      "keyNotes": "Caramello, zucchero bruciato, zucchero filato, pralinato, cioccolato, torta",
+      "description": "La sfaccettatura golosa fa venire voglia di assaggiare: caramello, zucchero bruciato, zucchero filato, torta, pralinato… Ricorda i dolci dell’infanzia e la pasticceria.\n\nComparsa negli anni Novanta, è rotonda e confortante, e si colloca spesso nella nota di fondo."
     },
     "powdery": {
-      "name": "Cipriata"
+      "name": "Cipriata",
+      "keyNotes": "Iris, violetta, eliotropio, muschio bianco, cipria di riso",
+      "description": "La sfaccettatura cipriata ricorda la cipria di riso, il trucco di una volta e la morbidezza di una pelle pulita. Iris, violetta ed eliotropio ne sono le note tipiche.\n\nTenera, elegante e rassicurante, ammorbidisce un accordo floreale e prolunga il profumo sulla pelle."
     }
   },
   "perfumeFamilies": {

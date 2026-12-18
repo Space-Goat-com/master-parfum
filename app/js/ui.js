@@ -87,10 +87,10 @@
     var sel = $('#lang', root);
     if (sel) sel.addEventListener('change', function () { setLang(sel.value); });
     on(root, {
-      home: function () { app.overlay = null; app.screen = 'home'; render(); },
+      home: function () { app.overlay = null; app.facetKey = null; app.screen = 'home'; render(); },
       scores: function () { app.overlay = scoresSheet(); render(); },
       menu: function () { app.endArmed = false; app.overlay = menuSheet(); render(); },
-      closeOverlay: function () { app.overlay = null; render(); },
+      closeOverlay: function () { app.overlay = null; app.facetKey = null; render(); },
       endGame: function (a, el) {
         if (!app.endArmed) { app.endArmed = true; el.textContent = t('endGameConfirm'); el.classList.add('armed'); return; }
         app.endArmed = false; app.overlay = null; stopTimer(); dispatch({ type: 'END_GAME' });
@@ -190,12 +190,40 @@
       '<button class="btn" data-action="home">' + esc(t('back')) + '</button>';
   }
 
+  function sortedFacetKeys() {
+    var f = app.content.bank.facets;
+    return Object.keys(f).sort(function (a, b) { return f[a].pen - f[b].pen; });
+  }
+
   function facetsScreen() {
     var f = app.content.bank.facets, colors = app.content.config.facetColors || {};
-    return '<h2>' + esc(t('facetsTitle')) + '</h2><p>' + esc(t('facetsText')) + '</p><div class="facets">' +
-      Object.keys(f).sort(function (a, b) { return f[a].pen - f[b].pen; }).map(function (k) {
-        return '<div class="facet"><span class="pen-dot" style="--c:' + esc(colors[k] || '#999') + '">' + f[k].pen + '</span>' + esc(c(f[k].name)) + '</div>';
+    return '<h2>' + esc(t('facetsTitle')) + '</h2><p>' + esc(t('facetsText')) + ' ' + esc(t('facetsTap')) + '</p><div class="facets">' +
+      sortedFacetKeys().map(function (k) {
+        return '<button class="facet" data-action="facet" data-arg="' + esc(k) + '"><span class="pen-dot" style="--c:' + esc(colors[k] || '#999') + '">' + f[k].pen + '</span>' +
+          '<span class="facet-name">' + esc(c(f[k].name)) + '</span><span class="chev" aria-hidden="true">›</span></button>';
       }).join('') + '</div><button class="btn" data-action="home">' + esc(t('back')) + '</button>';
+  }
+
+  /** Detail of one facet (the booklet page), shown in the bottom sheet. */
+  function facetSheet(key) {
+    var f = app.content.bank.facets[key], keys = sortedFacetKeys(), i = keys.indexOf(key);
+    var col = (app.content.config.facetColors || {})[key] || '#999';
+    var prev = keys[(i + keys.length - 1) % keys.length], next = keys[(i + 1) % keys.length];
+    var paras = String(c(f.description) || '').split(/\n\s*\n/).filter(function (x) { return x.trim(); });
+    var nav = function (k, cls, arrow) {
+      var o = app.content.bank.facets[k];
+      return '<button class="btn ghost ' + cls + '" data-action="facet" data-arg="' + esc(k) + '">' +
+        (cls === 'prev' ? arrow + ' ' : '') + '<span class="pen-dot" style="--c:' + esc((app.content.config.facetColors || {})[k] || '#999') + '">' + o.pen + '</span> ' +
+        esc(c(o.name)) + (cls === 'next' ? ' ' + arrow : '') + '</button>';
+    };
+    return '<article class="facet-detail" style="--c:' + esc(col) + '">' +
+      '<header><span class="pen-dot big" style="--c:' + esc(col) + '">' + f.pen + '</span><div>' +
+      '<p class="kicker">' + esc(t('penLabel', { n: f.pen })) + (f.bookletPage ? ' · ' + esc(t('bookletPage', { n: f.bookletPage })) : '') + '</p>' +
+      '<h2>' + esc(t('facetLabel', { name: c(f.name) })) + '</h2></div></header>' +
+      (f.keyNotes ? '<p class="key-notes"><strong>' + esc(t('keyNotes')) + '</strong> ' + esc(c(f.keyNotes)) + '</p>' : '') +
+      (paras.length ? paras.map(function (x) { return '<p>' + MP.util.escBr(x.trim()) + '</p>'; }).join('') : '<p class="hint">' + esc(t('facetNoText')) + '</p>') +
+      '</article><div class="facet-nav">' + nav(prev, 'prev', '‹') + nav(next, 'next', '›') + '</div>' +
+      '<button class="btn" data-action="closeOverlay">' + esc(t('back')) + '</button>';
   }
 
   /* ---------------- game ---------------- */
@@ -397,6 +425,7 @@
     var root = document.getElementById('app');
     if (app.screen === 'loading' || app.screen === 'error') return;
     if (app.screen === 'game' && !app.game) app.screen = 'home';
+    if (app.screen === 'facets' && app.facetKey) app.overlay = facetSheet(app.facetKey);
     var inner = { home: homeScreen, setup: setupScreen, rules: rulesScreen, facets: facetsScreen, game: gameScreen }[app.screen]();
     root.innerHTML = shell(inner, { cls: 'screen-' + app.screen + (app.game ? ' phase-' + app.game.phase : '') });
     window.scrollTo(0, 0);
@@ -407,6 +436,9 @@
       setup: function () { app.screen = 'setup'; render(); },
       facets: function () { app.screen = 'facets'; render(); }
     });
+    if (app.screen === 'facets') {
+      on(root, { facet: function (k) { if (app.content.bank.facets[k]) { app.facetKey = k; render(); } } });
+    }
     if (app.screen === 'setup') bindSetup(main);
     if (app.screen === 'game') bindGame(main);
   }
