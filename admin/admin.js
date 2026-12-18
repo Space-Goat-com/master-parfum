@@ -675,16 +675,20 @@
     var chs = (S.bank.booklet && S.bank.booklet.chapters) || [];
     var byId = function (id) { return chs.filter(function (c) { return c.id === id; })[0]; };
     main.innerHTML = '<div class="panel"><p class="help">The chapters shown under “The booklet”, in this order. ' + MARKUP_HELP +
-      ' Picture captions (alt text) are read aloud by screen readers.</p>' + langPicker() + chs.map(function (ch) {
+      ' Picture captions (alt text) are read aloud by screen readers. Labels are the words written over a diagram.</p>' + langPicker() + chs.map(function (ch) {
         var imgs = ch.images || {};
         return '<h3>' + esc(best(ch.title)) + ' <small>(' + esc(ch.id) + ', p. ' + esc(ch.pages || '') + ')</small></h3>' +
           '<table class="tx">' + head() + locRows([['title', 'Title', 1], ['text', 'Text', 18]], ch, ch.id) +
-          Object.keys(imgs).map(function (k) { return locRows([['alt', 'Picture “' + k + '” (' + imgs[k].src + ')', 2]], imgs[k], ch.id + '::' + k); }).join('') +
+          Object.keys(imgs).map(function (k) {
+            return locRows([['alt', 'Picture “' + k + '” (' + imgs[k].src + ')', 2]], imgs[k], ch.id + '::' + k) +
+              (imgs[k].labels || []).map(function (lb) { return locRows([['text', 'Label on “' + k + '”: ' + lb.id, 1]], lb, ch.id + '::' + k + '::' + lb.id); }).join('');
+          }).join('') +
           '</table>';
       }).join('') + '</div>';
     bindLangPicker(main, function () { renderBooklet(main); });
     bindLocRows(main, function (ref) {
       var p = ref.split('::'), ch = byId(p[0]);
+      if (p[2]) return ch.images[p[1]].labels.filter(function (lb) { return lb.id === p[2]; })[0];
       return p[1] ? ch.images[p[1]] : ch;
     });
   }

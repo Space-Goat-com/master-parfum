@@ -38,6 +38,7 @@ app/
   rules/<mode>.json        one file per game mode
   assets/                  logos and background from the prototype
   tools/build_standalone.py  builds dist/master-parfums.html and dist/back-office.html
+  tools/check_translations.py  reports untranslated texts per language
   dist/master-parfums.html  single-file build of the game
   dist/back-office.html    single-file build of the back-office (../admin/)
 ```
@@ -73,6 +74,10 @@ A translation file mirrors the bank but holds plain strings. Quiz choices are ke
 ```
 
 Translators never touch the bank, ids or answers, so a translation cannot break which answer is right. The translations can also be written straight into the bank as `"de": "…"` keys; both ways work.
+
+### Checking translations
+
+`python3 app/tools/check_translations.py` lists, per language and per area (quiz cards, facet pages, booklet chapters, interface, game modes…), how many texts would fall back to another language on screen. Add `-v` to list each one, `--strict` to exit with an error when anything is missing (for a CI step). It also flags translations that lost a `{placeholder}` or an `[[image:…]]` / `[[widget:…]]` tag. Run it after adding a language or new content.
 
 ### New questions
 
@@ -123,7 +128,7 @@ Register it in a new script with `MP.cardTypes.register({ id, isPlayable, isTran
 - **120 quiz questions are playable**: 4 categories × 10 printed cards × 3 levels, with the questions from the card fronts and the answers and fun facts from the answer cards.
 - The English, Spanish, Italian and German texts (cards and interface) are **machine drafts** and need a native speaker's review before release. The back-office is the place to do it.
 - Deluxe: 15 of the 21 smell challenges are checked by the app (pick the right pen). The other 6 are judged by the table. **Create a perfume** guides the player line by line: the pens ticked on the family's row of the booklet table (p.22–23, `tablePens` on each card, `dominantPen` on each family) are sorted into top (pens 1–4), heart (5–8) and base (9–12) notes; the player picks one per line and a blotter fills in. The table still judges the result. The full table is in the booklet chapter “Créez un parfum !”. Some cards still say "see booklet p.xx". The mystery and temporary anosmia cards are still missing their card faces.
-- **The booklet** (home → “Le livret”): the first chapters of the printed booklet (foreword, the 5th sense, the sense of smell, perfume through the ages, how a perfume is built, the olfactory pyramid, pages 4–15) and **the 12 facets**, one page per pen (booklet pages 24–35) with its photo, pyramid level, ingredients, use and words to describe it. Each page has its own address (`#/booklet/smell`, `#/facets/citrus`), so the phone's Back button works. Texts are in the bank (`booklet.chapters`, `facets`) in French, with an English translation; Spanish, Italian and German fall back to English until translated in the back-office (tabs “Facets (pens)” and “Booklet chapters”). Pictures are in `question-bank/media/booklet/`. Chapter texts use a small markup described in `js/booklet.js`.
+- **The booklet** (home → “Le livret”): the first chapters of the printed booklet (foreword, the 5th sense, the sense of smell, perfume through the ages, how a perfume is built, the olfactory pyramid, pages 4–15) and **the 12 facets**, one page per pen (booklet pages 24–35) with its photo, pyramid level, ingredients, use and words to describe it. Each page has its own address (`#/booklet/smell`, `#/facets/citrus`), so the phone's Back button works. Texts are in the bank (`booklet.chapters`, `facets`) in French, with English, Spanish, Italian and German translations (machine drafts, editable in the back-office tabs “Facets (pens)” and “Booklet chapters”). Words on a diagram are not part of the picture: they are `labels` of the image (position in % plus a translated text), drawn over it by the app, so the olfaction diagram reads in every language. Pictures are in `question-bank/media/booklet/`. Chapter texts use a small markup described in `js/booklet.js`.
 - Card photos are cropped from the print files into `question-bank/media/`.
 
 ## Later

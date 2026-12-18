@@ -32,40 +32,102 @@
   },
   "facets": {
     "citrus": {
-      "name": "Zitrus"
+      "name": "Zitrus",
+      "title": "Zitrusfacette",
+      "lead": "Eine „Kölnisch-Wasser“-Facette, die an einen Spaziergang durch einen Orangenhain erinnert: ein Akkord aus Bergamotte, Zitrone und Mandarine, spritzig, prickelnd und voller Energie. Sie kann an Eaux de Cologne erinnern.",
+      "intro": "Man spricht auch von der hesperidischen Facette:\n\nHesperidisch stammt aus der griechischen Mythologie: Der Garten der Hesperiden beherbergte die Bäume mit den goldenen Äpfeln, und das waren Orangenbäume.",
+      "ingredients": "Bergamotte, Zitrone, Mandarine, Orange, Petitgrain (Essenz aus den Zweigen und Blättern der Bitterorange), Zedrat-Zitrone, Grapefruit, Yuzu, Calamansi, Fingerlimette, Verbene (die Verbene ist zwar keine Zitrusfrucht, sondern eine Pflanze, aber ihr Duft ist hesperidisch, deshalb gehört sie zu dieser Facette)…",
+      "usage": "Diese Facette findet man in den Kopfnoten.\n\nDiese Rohstoffe sind meist intensiv, aber sehr flüchtig.\n\nSie sind die Basis der frischen Wässer und der Eaux de Cologne, denen man aromatische, Chypre-* und/oder blumige Facetten hinzufügt.",
+      "words": "Frisch, prickelnd, fröhlich, belebend, säuerlich, lebhaft, sonnig, dezent…",
+      "footnote": "Chypre: Die Chypre-Facette (auch eine Duftfamilie) ist nach dem Parfum Chypre von Coty (1917) benannt. Es enthielt einen Akkord aus Rohstoffen, der zur Basis der Chypre-Parfums wurde (Bergamotte, Rose/Jasmin, Geranie, Eichenmoos, Patchouli, Labdanum), mit sehr glamourösem Charakter."
     },
     "green": {
-      "name": "Grün"
+      "name": "Grün",
+      "title": "grüne Facette",
+      "lead": "Eine lebendige, pflanzliche Facette, die an frisch gemähtes Gras und zerriebene Blätter erinnert.",
+      "ingredients": "Galbanum, Schwarze-Johannisbeer-Knospe, Hyazinthe, Veilchen, Rhabarber, geschnittenes Gras (cis-3-Hexenol, ein Molekül, das in den meisten Pflanzen natürlich vorkommt)…",
+      "usage": "Diese Facette findet man in den Kopfnoten.\n\nGrüne Parfums kamen nach dem Zweiten Weltkrieg in Mode und feierten ein Gefühl von Freiheit und Leichtigkeit mit frühlingshafteren Düften, ein Zeichen des Neubeginns: Düfte mit dynamischen grünen Noten und Anklängen blühender Natur.\n\nDas ökologische Bewusstsein zu Beginn des 21. Jahrhunderts hat grüne Düfte wieder in Mode gebracht.",
+      "words": "natürlich, frisch, jung, dynamisch, spritzig, pflanzlich, Blumenladen, frühlingshaft, leicht, knackig, dezent…"
     },
     "aquatic": {
-      "name": "Aquatisch"
+      "name": "Aquatisch",
+      "title": "aquatische Facette",
+      "lead": "Ein salziger aquatischer Akkord. Ein leichter Duft nach Algen, der an einen Spaziergang am Meeresstrand erinnert, wenn die Gischt das Gesicht streichelt.",
+      "ingredients": "Es gibt zwar einige Algen-Absolues, doch Parfümeure verwenden vor allem synthetische Moleküle: Calone (die erste Meeresnote in der Geschichte der Parfümerie, 1966 entwickelt), Helional (eher aquatisch als marin, weniger „jodig“)…",
+      "usage": "Die marine/aquatische Facette kam in den 1990er-Jahren in Mode. Eine neue Generation von „Wässern“ entstand. Mit dem wachsenden Blick auf den Schutz des Planeten wuchs das Bedürfnis nach Natur, Wohlbefinden und Reinigung durch Wasser (der Aufschwung der Spas).\n\nIn der Damen- wie in der Herrenparfümerie entstand ein neuer Zugang zu purer Frische, mit marinen und aquatischen Noten.",
+      "words": "marin, jodig, salzig, aquatisch, transparent, frisch, natürlich, sportlich, belebend, erfrischend, Strandduft, Meeresbrise, Algen, Austern, See, Süßwasser-Wasserfall…"
     },
     "aromatic": {
-      "name": "Aromatisch"
+      "name": "Aromatisch",
+      "title": "aromatische Facette",
+      "lead": "Ein Akkord aus aromatischen Pflanzen, der Frische, Wohlbefinden und Reinheit vermittelt.",
+      "ingredients": "Lavendel, Lavandin, Rosmarin, Kampfer, Muskatellersalbei, Beifuß, Minze, Anis, Thymian, Basilikum…",
+      "usage": "Die aromatische Facette ist eine der ältesten in der Geschichte der Parfümerie. In der Antike schrieb man diesen aromatischen Kräutern göttliche Kräfte zu.\n\nIm Mittelalter gediehen diese Heilpflanzen in den Klostergärten (den „Simplizia-Gärten“, weil jeder Pflanze ein Leiden entsprach), wo die Mönche daraus Tees, Abkochungen und andere Heilelixiere herstellten. Über Rasierwasser fand die aromatische Facette Eingang in die Parfümerie, wegen der antiseptischen und beruhigenden Eigenschaften ihrer Zutaten. Folgerichtig wurde sie zu einer klassischen Basis der Herrenparfums: ein Gefühl, das zugleich frisch und männlich ist.",
+      "words": "Sauber, Kräutersäckchen, Garrigue, rustikal, Macchia, Provence, belebend, tonisierend, beruhigend, reinigend, medizinisch, kampferartig…"
     },
     "spicy": {
-      "name": "Würzig"
+      "name": "Würzig",
+      "title": "frisch-würzige Facette",
+      "lead": "Ein Akkord aus frischen Gewürzen, lebhaft und voller Schwung. Eine Einladung zu einer exotischen Reise.",
+      "ingredients": "Es gibt warme Gewürze (Zimt, Gewürznelke, Muskatnuss, Ingwer, schwarzer Pfeffer) und frische Gewürze (Kardamom, Ingwer, Koriander…). Dieser Stift ist ein Akkord aus frischen Gewürzen.",
+      "usage": "Gewürze, die in Medizin und Küche verwendet wurden, galten lange als Waren geheimnisvoller Herkunft und waren die Quelle eines sehr einträglichen Handels.\n\nDie frisch-würzige Facette bringt eine Helligkeit ähnlich der Zitrusfrische, doch statt einer säuerlichen Note bringt sie eine leicht pikante, exotische Lebendigkeit.",
+      "words": "Pikant, prägnant, frisch, lebhaft, exotisch, aphrodisierend, würzig, selbstbewusst, scharf, erfrischend, appetitanregend…"
     },
     "floral": {
-      "name": "Blumig"
+      "name": "Blumig",
+      "title": "blumige Facette",
+      "lead": "Eine unschuldige, romantische Note rund um eine luftige Rose, umhüllt von fruchtigen Facetten (Schwarze Johannisbeere, Himbeere).",
+      "ingredients": "Blumige Noten haben mehrere Facetten. Dieser Stift ist die rosige blumige Facette (Rose, Pfingstrose…), mit dem zarten Duft eines romantischen Blumenstraußes.\n\nEs gibt weitere blumige Facetten: frühlingshaft blumig (mit grünen Anklängen von Maiglöckchen, Hyazinthe, Veilchenblatt…), weiße Blüten (betörende Blüten wie Jasmin, Orangenblüte, Tuberose…), würzig blumig (Nelke, Lilie…), sonnig blumig (Ylang-Ylang, Tiaré, Frangipani…).",
+      "usage": "Blumige Facetten werden in den Herznoten verwendet und prägen die Persönlichkeit eines Parfums.\n\nBlumige Parfums machen den Großteil der weltweit verkauften Parfums aus. In der westlichen Kultur gelten die meisten blumigen Parfums seit dem letzten Jahrhundert als ausschließlich weiblich. Im Nahen Osten dagegen schätzen Männer zum Beispiel die Rose sehr.",
+      "words": "Blumig, romantischer Strauß, strahlend, weiblich, anmutig, sinnlich, elegant, zart, zärtlich, sanft, dezent, subtil, raffiniert, verführerisch…"
     },
     "fruity": {
-      "name": "Fruchtig"
+      "name": "Fruchtig",
+      "title": "fruchtige Facette",
+      "lead": "Ein bunter Cocktail aus reifen roten Beeren, oder ein Löffel Marmelade, stibitzt aus dem noch warmen Topf…",
+      "ingredients": "Fruchtige Noten haben mehrere Facetten. Dieser Stift ist die fruchtige Facette der roten Beeren (Erdbeere, Granatapfel, Himbeere).\n\nEs gibt weitere fruchtige Facetten: Obstgartenfrüchte (Apfel, Birne, Pfirsich, Feige, Pflaume…), wasserreiche Früchte (Melone, Wassermelone…), tropische Früchte (Passionsfrucht, Mango, Ananas, Kokosnuss…). Manche natürlichen Rohstoffe haben auch fruchtige Noten, ohne Früchte zu sein, etwa Osmanthus, eine kleine chinesische Blüte mit Aprikosenakzenten.",
+      "usage": "Fruchtige Facetten findet man meist in den Herznoten, wo sie eine andere Note „einkleiden“ (blumig, Gourmand…).\n\nSo appetitlich sie auch sind, die meisten Früchte bestehen größtenteils aus Wasser und liefern keine Essenz. Ihr Duft muss daher im Labor mit synthetischen Rohstoffen nachgebildet werden. Ausgehend von Brasilien, wo fruchtige Noten sehr beliebt sind, haben fruchtig-blumige Parfums in den letzten Jahrzehnten den Trend bestimmt, neben den Gourmand-Parfums.",
+      "words": "Fruchtig, Marmelade, Bonbons, saftig, fleischig, appetitlich, verlockend, sanft, bunt, köstlich, süß, saftig-zart, lecker, fröhlich, samtig, sonnig, Sommercocktail, tröstliche Kindheit…"
     },
     "woody": {
-      "name": "Holzig"
+      "name": "Holzig",
+      "title": "holzige Facette",
+      "lead": "Ein holziges Gefühl, das die Sanftheit von Zedernholzspänen mit der nervösen Energie der Vetiverwurzeln verbindet. Die Gemütlichkeit eines Chalets, die Wärme einer Sauna…",
+      "ingredients": "Holzige Noten haben mehrere Facetten. Dieser Stift ist die Facette der trockenen Hölzer (Zeder, Vetiver, Kiefer).\n\nEs gibt weitere holzige Facetten: warme Hölzer (Sandelholz, Cashmeran®…), rauchige/ledrige Hölzer (Guajak, Libanon-Zeder, Oud), Waldboden (Patchouli, Eichenmoos), pudriges Holz (Iris: verwendet wird das Rhizom der Iris).",
+      "usage": "Die holzige Facette kann je nach Rohstoff an der Grenze zwischen Herz- und Basisnoten liegen. Im Allgemeinen wärmen diese Noten das Parfum aber von der Basis her. Seit der Antike wurden Hölzer bei religiösen Zeremonien verbrannt. Es sind intensive, tiefe Noten. Sie bilden auch eine eigene Duftfamilie. Holzige Parfums werden oft Männern zugeordnet, doch diese warmen, intensiven Noten können durchaus unisex sein.",
+      "words": "warm, intensiv, behaglich, beruhigend, rund, edel, Bleistiftspäne, Sauna, raffiniert, gedämpft…"
     },
     "mystic": {
-      "name": "Mystisch"
+      "name": "Mystisch",
+      "title": "mystische Facette",
+      "lead": "Ein mystischer Akkord, der an den Duft einer Kirche voller Weihrauchschwaden erinnert.",
+      "ingredients": "Die mystische Facette stammt von dem, was Parfümeure balsamische Noten nennen: Noten aus Balsamen (Perubalsam, Tolubalsam), Harzen (Weihrauch/Olibanum, Myrrhe, Benzoe, Styrax) und Gummiharzen (Opoponax). Diese Stoffe stammen von Bäumen, deren Stamm eingeschnitten wird, damit der dicke, klebrige Saft bzw. das Harz austritt und an der Luft aushärtet.",
+      "usage": "Seit Urzeiten werden Harze verbrannt, um mit den Göttern in Verbindung zu treten, wobei ihr Rauch zum Himmel steigt.\n\nIm alten Ägypten wurden die Pharaonen mit Stoffbinden einbalsamiert, die mit einer harzigen Mischung getränkt waren, damit der Körper auf seiner Reise in die Welt der Götter nicht verfiel.\n\nMyrrhe und Weihrauch sind zwei der drei Gaben, die dem Jesuskind dargebracht wurden. Diese Facette wird meist in Amber-/orientalischen Parfums verwendet und verleiht ihnen Geheimnis und Sinnlichkeit.",
+      "words": "mystisch, geheimnisvoll, intensiv, religiös, sinnlich, warm, orientalisch, Helldunkel, spirituell, heilig, durchdringend…"
     },
     "amber": {
-      "name": "Amber"
+      "name": "Amber",
+      "title": "Amber-Facette",
+      "lead": "Ein sanfter Amber-Akkord, in dem die sinnliche Rundheit der Vanillenoten mit der üppigen Wärme des Orients verschmilzt.",
+      "ingredients": "Patchouli, Vanille, Sandelholz, Zistrosen-Labdanum, Ambra, Myrrhe, Ambroxan®…",
+      "usage": "Die Amber-Facette wird in den sogenannten orientalischen Parfums verwendet, in Anlehnung an die Akkorde der traditionellen arabischen Parfümerie, in der graue Ambra eine der wichtigsten Zutaten war. Dieser Duftstoff stammt aus einer Ausscheidung des Pottwals, die auf dem Meer treibt, wo Salz und Sonne sie trocknen, und sich in eine Art grauen Stein mit warmem, animalischem Duft verwandelt. Graue Ambra darf nicht mit gelbem Bernstein verwechselt werden, einem fossilen Harz für Schmuck, das überhaupt nicht riecht. Die Verwechslung kommt von der Farbe des Bernsteins, die bis heute den Amber-Akkord illustriert… Graue Ambra ist selten und teuer, deshalb wird sie oft durch synthetische Stoffe wie Ambroxan® ersetzt…\n\nDie Amber-Facette bringt Wärme, Sanftheit und Sinnlichkeit in die Basisnoten.",
+      "words": "sinnlich, warm, üppig, orientalisch, körperlich, umhüllend, sanft, opulent, animalisch, rund, sexy, samtig, betörend, berauschend, aphrodisierend…"
     },
     "gourmand": {
-      "name": "Gourmand"
+      "name": "Gourmand",
+      "title": "Gourmand-Facette",
+      "lead": "Ein tröstlicher Akkord aus geschmolzenem Zucker, der uns direkt in die Kindheit zurückversetzt.",
+      "ingredients": "Die Gourmand-Facette umfasst mehrere Arten von Noten. Dieser Stift ist die Karamell-Gourmand-Facette, nachgebildet mit synthetischen Molekülen wie Ethylmaltol, die an Karamell, Zuckerwatte, kandierte Äpfel, Tarte Tatin, Weichkaramellen erinnern…\n\nWeitere Gourmand-Noten können kandierte Früchte sein, geröstete Nüsse (Mandel, geröstete Haselnuss), Trockenfrüchte (Dattel, Feige…), Mokka (Kaffee, Schokolade, Sahne), Lebkuchen (Honig, Zimt, Anis…), Kekse (Butter, Vanille…), warme Milch…",
+      "usage": "Die Gourmand-Facette spendet Trost durch ihre Seite der Kindheitserinnerung und auch eine gewisse „sexy“ Sinnlichkeit durch ihre appetitliche Seite.\n\nGourmand-(fruchtige) Noten kamen Anfang des 20. Jahrhunderts dank neu entdeckter synthetischer Noten (die an Pflaume, Pfirsich, Vanille erinnern…) auf. Doch vor allem ab den 1990er-Jahren, mit synthetischen Stoffen, die an Karamell erinnern, explodierte die Facette regelrecht, bis hin zu einer neuen Duftfamilie. Thierry Mugler begründete diesen Trend der „Gourmand“-Parfums 1992 mit Angel, einem vielfach nachgeahmten Vorreiter. Gourmand-Parfums sind bis heute der wichtigste Trend der Parfümerie.",
+      "words": "appetitlich, rund, Karamell, süß, beruhigend, sanft, sinnlich, sexy, schmelzend, köstlich, tröstlich, opulent, exquisit, lecker, saftig…"
     },
     "powdery": {
-      "name": "Pudrig"
+      "name": "Pudrig",
+      "title": "pudrige Facette",
+      "lead": "Ein pudriger Akkord, der mit seiner Zartheit und Sanftheit beruhigt, wie der Duft von altmodischem Reispuder.",
+      "ingredients": "Rose, Veilchen, Iris, Reis, weiße Moschusnoten…",
+      "usage": "Die pudrige Facette rundet blumige, holzige oder orientalische Parfums ab und macht sie weicher. Ihre talkumartigen, moschusartigen Noten erzeugen einen Effekt samtiger Haut. Synthetische Moschusnoten, auch weiße Moschusnoten genannt, bringen diesen transparenten, wattigen, beruhigenden „Cocooning“-Effekt. Die rosige Veilchennote erinnert an die leicht nostalgische Seite altmodischer Gesichtspuder. Sehr zärtliche, sanfte und intime Noten.",
+      "words": "Zärtlich, samtig, wattig, umhüllend, beruhigend, moschusartig, rund, rein, tröstlich, intim, sinnlich, Cocooning, subtil, zart, Liebkosung, Reispuder…"
     }
   },
   "perfumeFamilies": {
@@ -103,6 +165,63 @@
     },
     "anosmia": {
       "name": "Vorübergehende Anosmie"
+    }
+  },
+  "booklet": {
+    "chapters": {
+      "foreword": {
+        "title": "Vorwort",
+        "text": "**Dem 5. Sinn seinen verdienten Platz zurückgeben und spielerisch in die Welt des Parfums eintauchen: Das ist das Ziel von Master Parfums®, Lernspielen für alle, die Sie „ins Bild setzen“ und dabei Geruchssinn und Kreativität anregen.**\n\nWir leben in einer überparfümierten Welt, und paradoxerweise ist der Geruchssinn unser am wenigsten genutzter Sinn. Dabei fasziniert uns das Parfum, unsichtbar und Quelle unwiderstehlicher Gefühle.\n\nHeute haben Verbraucherinnen und Verbraucher, überflutet von Neuheiten, die alle gleich wirken, die Orientierung verloren.\n\nUnd die Schulung des Verkaufspersonals zu diesen vielen Neuheiten hat Vorrang vor dem, was die Grundlage ihres Fachwissens sein sollte: der Parfumkultur. Das erklärt zum Teil den Aufstieg der alternativen Parfümerie, der sogenannten Nischenparfümerie…\n\nSeit meiner Kindheit liebe ich Parfum, habe 20 Jahre Erfahrung in internationalen Schulungen für große Parfumhäuser und jongliere mit Leidenschaft zwischen der Welt des Parfums, seiner Kultur und seinen Marken.\n\nDa dachte ich mir: Wenn die Parfumkultur es so schwer hat, in die Parfümerien zu gelangen, warum bringe ich sie nicht direkt zu den Parfumliebhabern?\n\nIch spürte eine Mission: Parfumwissen einfach zu machen und seine Kultur mit allen zu teilen.\n\nSo beschloss ich, eine Reihe von Lernspielen für Parfumliebhaber zu entwickeln, für Einsteiger und Kenner, für Begeisterte und solche, die es noch werden.\n\nSie lassen Einsteiger die Parfumkultur entdecken und die anderen ihr Wissen testen, und es vielleicht sogar vertiefen.\n\nNun, darf ich Sie ins Bild setzen?…\n\n*Anne-Laure Hennequin*"
+      },
+      "fifth-sense": {
+        "title": "Der 5. Sinn, das fünfte Rad am Wagen…",
+        "text": "## Eine überparfümierte Welt?\n\nAlles um uns herum ist parfümiert, nichts entgeht dem: von Pflegeprodukten bis zu Parkhäusern, von der U-Bahn bis zu Geschäften wird unsere Nase ständig angeregt, manchmal sogar überreizt.\n\nKörpergeruch wiederum bleibt ein Faktor in menschlichen Beziehungen, der viele Menschen beschäftigt: Unabhängig von Einkommen und Beweggründen tragen die meisten Menschen Parfum…\n\n## Der am meisten vergessene Sinn…\n\nOhne Geruchserziehung wird der Geruchssinn meist passiv und fast immer unbewusst genutzt, denn die Nase ist auch das Organ, mit dem wir atmen!\n\nDer Beweis: Von Kindheit an lehrt uns die Schule Kunst, Musik und Gesang, Literatur, Theater, manchmal Kochen, aber es gibt keinen Unterricht über Parfum und Gerüche…\n\nJedes Jahr prüft die Schule unser Sehen, unser Hören (bei Vorsorgeuntersuchungen), unseren Tastsinn (durch Werken), aber was ist mit dem Geruchssinn?…\n\nEinige Schulen haben sich vor Kurzem dem Geschmack geöffnet, aber zum Geruchssinn wurden nur wenige Workshops angeboten… weit entfernt von dem Interesse, das die anderen Sinne wecken können.\n\n[[image:perfume-hand]]\n\n## Ein unterschätzter Sinn…\n\nDabei kann das Leben ohne Geruchssinn sehr fade werden: mehr Geruch bedeutet mehr Geschmack, mehr Gefühle, ausgelöst von Düften, die uns große innere Freude bereiten.\n\n„Nichts schmeckt mehr nach irgendwas.“ Das sagen Menschen mit Anosmie nach einem Unfall oder einer Krankheit. Sie verlieren nicht nur viele Freuden und Empfindungen: Bestimmte Gerüche nicht wahrnehmen zu können, kann auch zu Unfällen führen, die tödlich enden können (Rauch, Angebranntes, Gas, verdorbene Lebensmittel…).",
+        "images": {
+          "perfume-hand": {
+            "alt": "Eine Hand sprüht ein Parfum, umgeben von farbigen Wirbeln."
+          }
+        }
+      },
+      "smell": {
+        "title": "Der Geruchssinn",
+        "text": "## Die 2 Wege des Riechens\n\n**Der orthonasale Weg: durch die Nasenlöcher.** Duftmoleküle in der Atemluft steigen durch die Nasenlöcher zum Riechepithel auf, wo eine Informationsstaffel zum Gehirn beginnt, um zu analysieren, was wir riechen.\n\n**Der retronasale Weg: über den Rachen.** Der Geschmackssinn lässt uns Geschmacksrichtungen unterscheiden (süß, salzig, sauer, bitter, umami) sowie Temperatur und Textur dessen, was wir in den Mund nehmen. Die Duftstoffe dessen, was wir kauen, gelangen über den Rachen (Pharynx) in die Nase bis zum Riechepithel: Das nennt man retronasales Riechen. Wenn unsere Nase verstopft ist, erkennen wir die Aromen von Speisen und Getränken nur schwer.\n\n[[image:olfaction]]\n\n**Das Riechepithel** oben in der Nasenhöhle (zwischen den Augen) wird auch „Riechschleimhaut“ genannt, weil es mit Schleim bedeckt ist (dem Schleim, der uns bei Schnupfen aus der Nase läuft).\n\nEs enthält **die Riechneuronen**, deren Aufgabe es ist:\n\n- Duftmoleküle einzufangen (mit ihren Zilien)\n- Duftmoleküle zu erkennen (mit ihren Riechrezeptoren)\n- die chemische Botschaft der Duftmoleküle in eine Nervenbotschaft zu übersetzen, die das Gehirn versteht\n- diese Botschaften an den Riechkolben im Gehirn zu senden\n\nIn der menschlichen Riechschleimhaut gibt es etwa 5 Millionen Riechneuronen!\n\n## Die Duftreise im Gehirn\n\nSobald die Duftmoleküle von den Riechzilien eingefangen sind, beginnt ein Staffellauf: Die Geruchsbotschaft geht durch mehrere „Hände“, bevor sie bewusst erkannt werden kann. Dieser Lauf dauert nicht länger als 1 Sekunde!\n\n**Etappe 1: der Riechkolben**\n\n> „Ich rieche etwas…“\n\nDuftmoleküle bleiben an den Zilien der Riechschleimhaut hängen. Sobald die chemische Botschaft in einen Nervenimpuls übersetzt ist, wird sie zum Riechkolben geleitet, der den „Barcode“ (Nervenimpuls) der Neuronen liest und einen Geruchs-Personalausweis erstellt.\n\nDann senden die Neuronen des Riechkolbens diesen „Geruchs-Personalausweis“ an den olfaktorischen Cortex…\n\n**Etappe 2: der olfaktorische Cortex**\n\n> „Mmmm! Das mag ich! Das erinnert mich an etwas… es liegt mir auf der Zunge!“\n\nEr gehört zum limbischen System, dem Sitz der Gefühle und des instinktiven Verhaltens. Es ist ein „unbewusster“ Bereich: Wir nehmen etwas wahr (Empfindungen, Gefühle), können es aber noch nicht analysieren.\n\n**Etappe 3: der orbitofrontale Cortex**\n\n> „Na klar, das ist es!!!“\n\nIn diesem Teil des Gehirns werden wir uns unserer Empfindungen bewusst, können sie analysieren und ihnen einen Namen geben.\n\n## Das Gefühl kommt vor dem Erkennen\n\nDer Geruchssinn gilt als „primärer“ Sinn, weil er direkt mit den Gefühlen verbunden ist. Und da die Nase dasselbe Organ ist, mit dem wir atmen und riechen, können wir ihm nicht entkommen: Wenn wir aufhören zu atmen, sterben wir! Unser Geruchssinn wird also ständig angeregt.",
+        "images": {
+          "olfaction": {
+            "alt": "Querschnitt des Kopfes: Riechkolben, Riechepithel, Riechzilien, orthonasaler und retronasaler Weg.",
+            "labels": {
+              "bulb": "RIECHKOLBEN",
+              "epithelium": "RIECHEPITHEL",
+              "cilia": "RIECHZILIEN",
+              "orthonasal": "ORTHONASALER WEG",
+              "retronasal": "RETRONASALER WEG"
+            }
+          }
+        }
+      },
+      "history": {
+        "title": "Parfum im Wandel der Zeit",
+        "text": "Parfum gehört seit Urzeiten zum Leben der Menschen.\n\nDas Wort Parfum kommt vom lateinischen **per fumum** (durch den Rauch), denn Parfum wurde zuerst durch das Verbrennen von Weihrauch verwendet, vor fast 7000 Jahren v. Chr.\n\nDann kamen Öle und Salben aus Blüten, aromatischen Pflanzen und Harzen, die Haut und Haar parfümierten, aber auch dazu dienten, Tote einzubalsamieren und Statuen zu parfümieren, um die Götter zu ehren.\n\n[[image:egypt-1]]\n\nDas Prinzip der Destillation, mit dem man Pflanzen- und Blütenwässer gewinnen konnte, wurde um 3500 v. Chr. von den Arabern entwickelt, die den Destillierkolben erfanden. Große Entdecker und Kreuzfahrer brachten neue Rohstoffe nach Europa und bereicherten so die Palette des Parfümeurs, und das Parfum, wie wir es kennen, entstand im Mittelalter mit der Verwendung von Alkohol.\n\nDie Rolle des Parfums hat sich im Lauf der Zeit gewandelt und folgte gesellschaftlichen und kulturellen Strömungen, als fester Bestandteil der Sitten der Völker.\n\nNachdem Parfum lange ein Luxus war, der in kleinen Mengen für die Elite hergestellt wurde, wurde es mit der europäischen industriellen Revolution Ende des 19. Jahrhunderts breiten Kreisen zugänglich.\n\nDer wissenschaftliche Fortschritt brachte neue Moleküle hervor, große Fabriken ermöglichten es, Düfte und Flakons in größeren Mengen herzustellen, und die Werbung machte Parfums einer neuen Kundschaft bekannt.\n\n[[image:egypt-2]]\n\nIn den 1980er-Jahren verbreitete die Globalisierung den Gebrauch von Parfum in der ganzen Welt und ermöglichte es, verschiedene Duftstile, Rohstoffe und Arten, Parfum zu tragen, zu entdecken und zu teilen.\n\nAuch wenn Parfum nicht in jeder Kultur auf dieselbe Weise verwendet oder geschätzt wird, ist es überall präsent, in unterschiedlichen Formen, Stilen und Intensitäten.\n\nOb als persönliche Duftnote, als beruhigender Trostspender, um sich abzuheben, zu verführen, zu entspannen, zu heilen, zu beten oder einfach als Teil einer gesunden Lebensweise: Parfum war schon immer ein fester Bestandteil unseres Lebens und unserer Geschichte.",
+        "images": {
+          "egypt-1": {
+            "alt": "Ägyptisches Fresko: Eine Frau riecht an einer Lotusblüte."
+          },
+          "egypt-2": {
+            "alt": "Ägyptisches Fresko: zwei Frauen mit Lotusblüten."
+          }
+        }
+      },
+      "construction": {
+        "title": "Wie ein Parfum aufgebaut ist",
+        "text": "Wie ein Komponist, der die Musik zuerst im Kopf erschafft, komponiert der Parfümeur den Duft mit Noten (den Rohstoffen/Gerüchen). Er setzt diese Noten zu Akkorden zusammen (Akkorde/Facetten). Und aus der Art, wie diese Facetten kombiniert werden, entsteht der Stil (die Duftfamilie) der Komposition.\n\n## Pyramide und Duftfacetten\n\nWährend ein Musiker nach einer Partitur komponiert, baut ein Parfümeur Parfums nach einem Schema in Form einer Pyramide auf. Diese Pyramide, **„die Duftpyramide“** genannt, zeigt, wie ein Parfum zusammengesetzt ist, je nachdem, wie sich sein Duft mit der Zeit entwickelt.\n\nDie Anordnung dieser Pyramide gibt einem Duft seine Tiefe und einem Parfum seine Persönlichkeit.\n\nSo wie ein Maler hellere Farben für Licht und dunklere für Schatten und Tiefe einsetzt, nutzt der Parfümeur die unterschiedlichen Intensitäten und die Haftdauer der Stoffe, um Parfums Relief zu geben.\n\nDie Pyramide hat 3 Teile: die Kopfnote, die Herznote und die Basisnote (siehe das Kapitel „Die Duftpyramide“).\n\n## Duftfamilien\n\nZur Orientierung werden Düfte in Kategorien eingeteilt, die „Duftfamilien“ heißen.\n\nUm beim Bild der Musik zu bleiben: Die Duftfamilie lässt sich mit dem Stil eines Musikstücks vergleichen. Im Nu unterscheidet unser Ohr lateinamerikanische von arabischer oder asiatischer Musik… Genauso erkennt man mit etwas Übung leicht ein orientalisches, blumiges oder holziges Parfum…\n\nFacetten oder Unterfamilien lassen sich mit dem Rhythmus der Musik vergleichen. In der lateinamerikanischen Musik unterscheiden wir Salsa, Samba oder Tango an Rhythmus und Instrumenten. Genauso kann ein blumiges Parfum eine fruchtige Facette haben: Man nennt es dann fruchtig BLUMIG. Hat es eine holzige Facette, ist es holzig BLUMIG.\n\nJe nach gewähltem Rhythmus erschafft der Komponist Melodien, indem er verschiedene Noten, Akkorde und Facetten zusammenfügt. Das ist die persönliche, einzigartige Note des Werks.\n\nEs gibt eine offizielle akademische Einteilung in 7 Duftfamilien (die der Société Française des Parfumeurs), doch heute gibt es viele Varianten dieser ursprünglichen Einteilung.\n\nDie folgende Einteilung ist eine vereinfachte Version mit fünf Familien. Sie verwendet einfache, anschauliche Wörter, die leicht zu verstehen und sich als Duft vorzustellen sind. Je nach den Facetten, die für das Parfum gewählt werden, lassen sich diese Familien mit Adjektiven beschreiben.\n\n| Frisch | Blumig | Holzig | Gourmand | Orientalisch |\n| Spritzig | Frisch | Frisch | Fruchtig | Frisch |\n| Natürlich | Aquatisch | Trocken | Karamell | Floriental (blumig + orientalisch) |\n| Sportlich | Fruchtig | Umhüllend | Cremig | Gourmand |\n| Sauber | Romantisch | | | Umhüllend |\n| | Sinnlich | | | |"
+      },
+      "pyramid": {
+        "title": "Die Duftpyramide",
+        "text": "## Kopfnote\n\n- Vermittelt den ersten Eindruck des Parfums.\n- Diese Facetten nimmt man von den ersten Augenblicken an etwa 30 Minuten lang wahr, dann verfliegen sie nach und nach.\n- Es sind frische Facetten.\n\n## Herznote\n\n- Gibt dem Parfum seine „Duftspur“ (Sillage).\n- Diese Facetten nimmt man von den ersten Augenblicken an bis zu 3 bis 5 Stunden lang wahr, je nach verwendeten Stoffen.\n- Diese Facetten geben dem Parfum seinen Körper.\n\n## Basisnote\n\n- Gibt dem Parfum Tiefe und Haftdauer.\n- Diese Facetten riecht man noch nach Tagen.\n- Es sind wärmere Facetten.\n\n## Die 12 Facetten in der Pyramide\n\n[[widget:pyramid]]"
+      },
+      "create": {
+        "title": "Kreiere ein Parfum!",
+        "text": "1. Wähle die Duftfamilie (erste Spalte links). Z. B. BLUMIG Romantisch.\n\n2. Nimm den Stift der dominanten Note (Herznote), Blumig (Stift Nr. 6). Ziehe 2 duftende Linien auf den Duftstreifen, entlang der gepunkteten Linien der 2 mittleren Striche.\n\n3. Wähle 2 Stifte für die Nebennoten (Punkte in der Zeile Romantisch):\n\n- 1 Stift für die Kopfnote (frischer: Zitrus Nr. 1 / Grün Nr. 2), und ziehe eine Linie entlang der oberen gepunkteten Linie.\n- 1 Stift für die Basisnote (z. B. Pudrig Nr. 12), und ziehe eine Linie entlang der unteren gepunkteten Linie.\n\nDie folgenden Beispiele sind nicht vollständig, nur Anhaltspunkte, die deine Kreativität bereichern kann.\n\n**Achtung!** Wenn du die duftenden Linien auf die Duftstreifen ziehst, um „Parfums zu kreieren“, folge den gepunkteten Linien. Ziehe die Linien untereinander! Nie übereinander, damit die Stifte nicht mit fremden Gerüchen verunreinigt werden.\n\n## Die Tabelle\n\n★ = dominante Note der Familie. Tippe auf eine Zeile, um sie hervorzuheben.\n\n[[widget:perfume-table]]"
+      }
     }
   },
   "items": {

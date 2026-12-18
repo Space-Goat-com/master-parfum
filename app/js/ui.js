@@ -495,7 +495,12 @@
   function chapterScreen() {
     var list = chapters(), ch = chapterById(app.chapterId), i = list.indexOf(ch);
     var imgs = ch.images || {};
-    var image = function (k) { var im = imgs[k]; return im ? { src: media(im.src), alt: c(im.alt) } : null; };
+    var image = function (k) {
+      var im = imgs[k];
+      return im ? { src: media(im.src), alt: c(im.alt), labels: (im.labels || []).map(function (l) {
+        return { x: l.x, y: l.y, align: l.align, strong: l.strong, text: c(l.text) };
+      }) } : null;
+    };
     var prev = list[i - 1], next = list[i + 1];
     return '<article class="chapter">' + crumb('#/booklet', t('bookletTitle')) +
       '<p class="kicker">' + esc(t('bookletPage', { n: ch.pages })) + '</p><h1>' + esc(c(ch.title)) + '</h1>' +
@@ -835,8 +840,17 @@
     }).catch(function (e) {
       console.error(e);
       app.screen = 'error';
+      // The interface strings could not be loaded either, so this one message carries its own translations.
+      var msg = {
+        fr: 'Le contenu du jeu n’a pas pu être chargé. Si vous avez ouvert le fichier directement, utilisez la version en un seul fichier ou servez le dossier en http.',
+        en: 'The game content could not be loaded. If you opened the file directly, use the single-file version or serve the folder over http.',
+        es: 'No se ha podido cargar el contenido del juego. Si has abierto el archivo directamente, usa la versión de un solo archivo o sirve la carpeta por http.',
+        it: 'Non è stato possibile caricare il contenuto del gioco. Se hai aperto il file direttamente, usa la versione a file unico o servi la cartella via http.',
+        de: 'Die Spielinhalte konnten nicht geladen werden. Wenn du die Datei direkt geöffnet hast, nutze die Einzeldatei-Version oder stelle den Ordner über http bereit.'
+      };
+      var code = ((/[?&]lang=([a-z]{2})/.exec(location.search) || [])[1] || (navigator.language || 'en')).slice(0, 2).toLowerCase();
       root.innerHTML = '<main id="screen"><section class="card"><h2>Master Parfums</h2><p>' + esc(e.message) +
-        '</p><p>The game content could not be loaded. If you opened the file directly, use the single-file version or serve the folder over http.</p></section></main>';
+        '</p><p>' + esc(msg[code] || msg.en) + '</p></section></main>';
     });
   }
 

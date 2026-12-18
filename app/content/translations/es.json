@@ -32,40 +32,102 @@
   },
   "facets": {
     "citrus": {
-      "name": "Cítrica"
+      "name": "Cítrica",
+      "title": "faceta cítrica",
+      "lead": "Una faceta «colonia» que evoca un paseo por un naranjal: un acorde de bergamota, limón y mandarina, chispeante, burbujeante y lleno de energía. Puede recordar a las aguas de colonia.",
+      "intro": "También se habla de faceta hesperidada:\n\nHesperidado viene de la mitología griega: el jardín de las Hespérides albergaba los árboles de manzanas de oro, que eran naranjos.",
+      "ingredients": "Bergamota, limón, mandarina, naranja, petitgrain (esencia de las ramitas y hojas del naranjo amargo), cidra, pomelo, yuzu, calamansi, lima caviar, verbena (aunque la verbena no es un cítrico sino una planta, su aroma es hesperidado y por eso se clasifica en esta faceta)…",
+      "usage": "Esta faceta se encuentra en las notas de salida.\n\nEstas materias primas suelen ser intensas pero muy fugaces.\n\nEs la base de las aguas frescas y de las aguas de colonia, a las que se añaden facetas aromáticas, chipre* y/o florales.",
+      "words": "Fresco, chispeante, alegre, revitalizante, ácido, vivo, soleado, discreto…",
+      "footnote": "chipre: la faceta (y también familia) chipre debe su nombre al perfume Chypre de Coty (1917). Contenía un acorde de materias primas que se convirtió en la base de los perfumes chipre (bergamota, rosa/jazmín, geranio, musgo de roble, pachulí, láudano), con connotaciones muy glamurosas."
     },
     "green": {
-      "name": "Verde"
+      "name": "Verde",
+      "title": "faceta verde",
+      "lead": "Una faceta vegetal y viva que evoca la hierba recién cortada y las hojas estrujadas.",
+      "ingredients": "Gálbano, yema de grosella negra, jacinto, violeta, ruibarbo, hierba cortada (cis-3-hexenol, una molécula presente de forma natural en la mayoría de las plantas)…",
+      "usage": "Esta faceta se encuentra en las notas de salida.\n\nLos perfumes verdes se pusieron de moda tras la Segunda Guerra Mundial, celebrando una sensación de libertad y de ligereza de vivir con fragancias más primaverales, signo de renovación: fragancias de notas verdes dinámicas y toques de naturaleza en flor.\n\nLa conciencia ecológica de principios del siglo XXI volvió a poner de moda las fragancias verdes.",
+      "words": "natural, fresco, joven, dinámico, chispeante, vegetal, floristería, primaveral, ligero, crujiente, discreto…"
     },
     "aquatic": {
-      "name": "Acuática"
+      "name": "Acuática",
+      "title": "faceta acuática",
+      "lead": "Un acorde acuático salado. Un ligero olor a algas que evoca un paseo por una playa del océano, cuando la espuma del mar te acaricia la cara.",
+      "ingredients": "Aunque existen algunos absolutos de algas, los perfumistas utilizan sobre todo moléculas sintéticas: la calona (la primera nota marina de la historia de la perfumería, creada en 1966), el helional (más acuático que marino, menos «yodado»)…",
+      "usage": "La faceta marina/acuática se puso de moda en los años 90. Nació una nueva generación de «aguas». Con la atención puesta en la protección del planeta, surgió una necesidad de naturaleza, de plenitud y de purificación a través del agua (el auge de los spas).\n\nApareció un nuevo enfoque de la frescura pura, tanto en la perfumería femenina como en la masculina, con notas marinas y acuáticas.",
+      "words": "marino, yodado, salado, acuático, transparente, fresco, natural, deportivo, revitalizante, tonificante, aromas de playa, brisa marina, algas, ostras, lago, cascada de agua dulce…"
     },
     "aromatic": {
-      "name": "Aromática"
+      "name": "Aromática",
+      "title": "faceta aromática",
+      "lead": "Un acorde de plantas aromáticas que evoca frescura, bienestar y pureza.",
+      "ingredients": "Lavanda, lavandín, romero, alcanfor, salvia esclarea, artemisa, menta, anís, tomillo, albahaca…",
+      "usage": "La faceta aromática es una de las más antiguas de la historia de la perfumería. En la Antigüedad se atribuían poderes divinos a estas hierbas aromáticas.\n\nEn la Edad Media, estas plantas medicinales florecían en los «jardines de simples» de los monasterios («simples» porque a una planta le correspondía una dolencia), que los monjes transformaban en infusiones, decocciones y otros elixires curativos. La faceta aromática entró en la perfumería a través de las lociones para después del afeitado, por las propiedades antisépticas y calmantes de sus ingredientes. Lógicamente se convirtió en una base clásica de los perfumes masculinos: una sensación a la vez fresca y viril.",
+      "words": "Limpio, saquitos de hierbas, garriga, rústico, maquis, Provenza, energizante, tonificante, calmante, purificante, medicinal, alcanforado…"
     },
     "spicy": {
-      "name": "Especiada"
+      "name": "Especiada",
+      "title": "faceta especiada fresca",
+      "lead": "Un acorde de especias frescas, vivo y lleno de impulso. Una invitación a un viaje exótico.",
+      "ingredients": "Hay especias cálidas (canela, clavo, nuez moscada, jengibre, pimienta negra) y especias frescas (cardamomo, jengibre, cilantro…). Este rotulador es un acorde de especias frescas.",
+      "usage": "Utilizadas en medicina y en cocina, las especias se consideraron durante mucho tiempo productos de origen misterioso, y fueron la fuente de un comercio muy lucrativo.\n\nLa faceta especiada fresca aporta una luminosidad parecida a la frescura cítrica, pero en lugar de un toque ácido aporta una viveza ligeramente picante y exótica.",
+      "words": "Picante, incisivo, fresco, vivo, exótico, afrodisíaco, especiado, decidido, mordiente, tonificante, apetitoso…"
     },
     "floral": {
-      "name": "Floral"
+      "name": "Floral",
+      "title": "faceta floral",
+      "lead": "Una nota inocente y romántica construida en torno a una rosa aérea vestida de facetas afrutadas (grosella negra, frambuesa).",
+      "ingredients": "Las notas florales tienen varias facetas. Este rotulador es la faceta floral rosa (rosa, peonía…), con el delicado aroma de un ramo romántico.\n\nHay otras facetas florales: floral primaveral (con toques verdes de lirio de los valles, jacinto, hoja de violeta…), flores blancas (flores embriagadoras como el jazmín, el azahar, el nardo…), floral especiado (clavel, lirio…), floral solar (ylang-ylang, tiaré, frangipani…).",
+      "usage": "Las facetas florales se usan en las notas de corazón y dan forma a la personalidad de un perfume.\n\nLos perfumes florales representan la mayoría de los perfumes vendidos en el mundo. En la cultura occidental, desde el siglo pasado, la mayoría de los perfumes florales se consideran exclusivamente femeninos. En Oriente Medio, en cambio, los hombres aprecian mucho la rosa, por ejemplo.",
+      "words": "Florido, ramo romántico, luminoso, femenino, gracioso, voluptuoso, elegante, delicado, tierno, suave, discreto, sutil, refinado, seductor…"
     },
     "fruity": {
-      "name": "Afrutada"
+      "name": "Afrutada",
+      "title": "faceta afrutada",
+      "lead": "Un cóctel colorido de frutos rojos maduros, o una cucharada de mermelada robada del cazo todavía caliente…",
+      "ingredients": "Las notas afrutadas tienen varias facetas. Este rotulador es la faceta afrutada de frutos rojos (fresa, granada, frambuesa).\n\nHay otras facetas afrutadas: frutas de huerto (manzana, pera, melocotón, higo, ciruela…), frutas de agua (melón, sandía…), frutas tropicales (maracuyá, mango, piña, coco…). Algunas materias primas naturales también tienen notas afrutadas sin ser frutas, como el osmanto, una pequeña flor china con acentos de albaricoque.",
+      "usage": "Las facetas afrutadas suelen estar en las notas de corazón, para «vestir» otra nota (floral, gourmand…).\n\nPor apetitosas que sean, la mayoría de las frutas están llenas de agua y no pueden dar una esencia. Por eso su olor debe reproducirse en el laboratorio con materias primas sintéticas. Empezando por Brasil, donde las notas afrutadas son muy populares, los perfumes florales afrutados han marcado la tendencia de las últimas décadas, junto con los perfumes gourmand.",
+      "words": "Afrutado, mermelada, golosinas, jugoso, carnoso, apetitoso, tentador, suave, colorido, delicioso, dulce, suculento, sabroso, alegre, aterciopelado, soleado, cóctel de verano, infancia reconfortante…"
     },
     "woody": {
-      "name": "Amaderada"
+      "name": "Amaderada",
+      "title": "faceta amaderada",
+      "lead": "Una sensación amaderada que combina la suavidad de las virutas de cedro y la energía nerviosa de las raíces de vetiver. El confort de un chalet, el calor de una sauna…",
+      "ingredients": "Las notas amaderadas tienen varias facetas. Este rotulador es la faceta de maderas secas (cedro, vetiver, pino).\n\nHay otras facetas amaderadas: maderas cálidas (sándalo, cashmeran®…), maderas ahumadas/cueros (guayaco, cedro del Líbano, oud), sotobosque (pachulí, musgo de roble), madera empolvada (iris: se utiliza el rizoma del iris).",
+      "usage": "La faceta amaderada puede situarse en la frontera entre las notas de corazón y las notas de fondo, según las materias primas. Pero en general estas notas dan calor al perfume desde el fondo. Usadas desde la Antigüedad, las maderas se quemaban durante las ceremonias religiosas. Son notas intensas y profundas. También forman una familia olfativa por sí mismas. Los perfumes amaderados suelen reservarse a los hombres, pero estas notas cálidas e intensas pueden ser perfectamente unisex.",
+      "words": "cálido, intenso, confortable, tranquilizador, redondo, noble, virutas de lápiz, sauna, refinado, aterciopelado…"
     },
     "mystic": {
-      "name": "Mística"
+      "name": "Mística",
+      "title": "faceta mística",
+      "lead": "Un acorde místico que recuerda el olor de una iglesia llena de humo de incienso.",
+      "ingredients": "La faceta mística procede de lo que los perfumistas llaman notas balsámicas: notas de bálsamos (bálsamo del Perú, bálsamo de Tolú), resinas (incienso/olíbano, mirra, benjuí, estoraque) y gomas (opopónaco). Estas materias proceden de árboles cuyo tronco se corta para que la savia/resina espesa y pegajosa salga y se endurezca al aire.",
+      "usage": "Desde la noche de los tiempos, las resinas se han quemado para comunicarse con los dioses, con su humo elevándose hacia el cielo.\n\nEn el Antiguo Egipto, los faraones se embalsamaban con tiras de tela empapadas en una mezcla resinosa, para que el cuerpo no se descompusiera en su viaje al mundo de los dioses.\n\nLa mirra y el incienso son dos de los tres regalos ofrecidos al Niño Jesús. Esta faceta se usa en general en los perfumes ámbar/orientales, a los que aporta misterio y sensualidad.",
+      "words": "místico, misterioso, intenso, religioso, sensual, cálido, oriental, claroscuro, espiritual, sagrado, penetrante…"
     },
     "amber": {
-      "name": "Ámbar"
+      "name": "Ámbar",
+      "title": "faceta ámbar",
+      "lead": "Un suave acorde ámbar en el que la redondez sensual de las notas de vainilla se funde con la calidez voluptuosa de Oriente.",
+      "ingredients": "Pachulí, vainilla, sándalo, láudano de cistus, ámbar gris, mirra, ambroxan®…",
+      "usage": "La faceta ámbar se usa en los llamados perfumes orientales, en referencia a los acordes utilizados tradicionalmente en la perfumería árabe, donde el ámbar gris era uno de los ingredientes clave. Esta materia olorosa procede de una concreción del cachalote que, tras flotar en el mar donde la secan la sal y el sol, se convierte en una especie de piedra gris de olor cálido y animal. El ámbar gris no debe confundirse con el ámbar amarillo, una resina fósil usada en joyería que no tiene ningún olor. La confusión viene del color de la resina de ámbar, que todavía se utiliza para ilustrar el acorde ámbar… El ámbar gris es raro y caro, por eso a menudo se sustituye por materias sintéticas como el ambroxan®…\n\nLa faceta ámbar aporta calidez, suavidad y sensualidad a las notas de fondo.",
+      "words": "sensual, cálido, voluptuoso, oriental, carnal, envolvente, suave, opulento, animal, redondo, sexy, aterciopelado, hechizante, embriagador, afrodisíaco…"
     },
     "gourmand": {
-      "name": "Gourmand"
+      "name": "Gourmand",
+      "title": "faceta gourmand",
+      "lead": "Un acorde reconfortante de azúcar fundido que nos devuelve directamente a la infancia.",
+      "ingredients": "La faceta gourmand tiene varios tipos de notas. Este rotulador es la faceta gourmand caramelo, reproducida con moléculas sintéticas como el etil maltol, que evocan el caramelo, el algodón de azúcar, las manzanas de caramelo, la tarta tatin, los caramelos blandos…\n\nOtras notas gourmand pueden ser la fruta confitada, los frutos secos tostados (almendra, avellana tostada), las frutas secas (dátil, higo…), el moka (café, chocolate, nata), el pan de especias (miel, canela, anís…), las galletas (mantequilla, vainilla…), la leche caliente…",
+      "usage": "La faceta gourmand aporta confort por su lado de recuerdo de infancia, y también una cierta sensualidad «sexy» por su lado apetitoso.\n\nLas notas gourmand (afrutadas) empezaron a utilizarse a principios del siglo XX gracias a notas sintéticas recién descubiertas (que evocan la ciruela, el melocotón, la vainilla…). Pero fue sobre todo a partir de los años 90, con materias sintéticas que recuerdan el caramelo, cuando la faceta realmente explotó, hasta crear una nueva familia olfativa. Thierry Mugler lanzó esta tendencia de perfumes «gourmand» con Angel en 1992, un líder muy imitado. Los perfumes gourmand siguen siendo hoy la principal tendencia de la perfumería.",
+      "words": "apetitoso, redondo, caramelo, dulce, tranquilizador, suave, sensual, sexy, meloso, delicioso, reconfortante, opulento, exquisito, sabroso, suculento…"
     },
     "powdery": {
-      "name": "Empolvada"
+      "name": "Empolvada",
+      "title": "faceta empolvada",
+      "lead": "Un acorde empolvado que tranquiliza con su delicadeza y suavidad, como el aroma de los polvos de arroz de antaño.",
+      "ingredients": "Rosa, violeta, iris, arroz, almizcles blancos…",
+      "usage": "La faceta empolvada redondea y suaviza los perfumes florales, amaderados u orientales. Sus notas de talco y almizcle dan un efecto de piel aterciopelada. Los almizcles sintéticos, también llamados almizcles blancos, aportan ese efecto transparente, algodonoso, tranquilizador y «cocooning». La nota de violeta rosada evoca el lado un poco retro de los polvos faciales de antaño. Notas muy tiernas, suaves e íntimas.",
+      "words": "Tierno, aterciopelado, algodonoso, envolvente, tranquilizador, almizclado, redondo, puro, reconfortante, íntimo, sensual, cocooning, sutil, delicado, caricia, polvos de arroz…"
     }
   },
   "perfumeFamilies": {
@@ -103,6 +165,63 @@
     },
     "anosmia": {
       "name": "Anosmia temporal"
+    }
+  },
+  "booklet": {
+    "chapters": {
+      "foreword": {
+        "title": "Prólogo",
+        "text": "**Devolver al 5.º sentido el lugar que merece y sumergirse en el mundo del perfume divirtiéndose: ese es el objetivo de Master Parfums®, juegos educativos para todos que «te ponen al día» en perfume a la vez que estimulan el olfato y la creatividad.**\n\nVivimos en un mundo sobreperfumado y, paradójicamente, el olfato es el sentido que menos usamos. Sin embargo, el perfume, invisible y fuente de emociones irresistibles, nos intriga.\n\nHoy, los consumidores, ahogados en una avalancha de novedades que les parecen todas iguales, han perdido sus referencias.\n\nY la formación de los asesores de venta sobre estas numerosas novedades tiene prioridad sobre lo que debería ser la base de su experiencia: la cultura del perfume. Esto explica en parte el auge de la perfumería alternativa, llamada de nicho o confidencial…\n\nAmante del perfume desde la infancia, con 20 años de experiencia en formación internacional para grandes empresas de perfumería, me encanta hacer malabares con pasión entre el mundo del perfume, su cultura y sus marcas.\n\nAsí que pensé: ya que la cultura del perfume tiene dificultades para llegar a las perfumerías, ¿por qué no llevarla directamente a los amantes del perfume?\n\nSentí que tenía una misión: hacer sencilla la educación sobre el perfume y compartir su cultura con todo el mundo.\n\nAsí decidí crear una colección de juegos educativos para los amantes del perfume, principiantes o entendidos, apasionados o todavía no.\n\nPermitirán a los principiantes aprender la cultura del perfume, y a los demás poner a prueba sus conocimientos, e incluso profundizarlos.\n\nEntonces, ¿te pongo al día en perfume?…\n\n*Anne-Laure Hennequin*"
+      },
+      "fifth-sense": {
+        "title": "El 5.º sentido, el gran olvidado…",
+        "text": "## ¿Un mundo sobreperfumado?\n\nTodo a nuestro alrededor está perfumado, nada se escapa: de los productos de aseo a los aparcamientos, del metro a las tiendas, nuestra nariz está constantemente estimulada, a veces incluso saturada.\n\nEl olor corporal, por su parte, sigue siendo un factor de las relaciones humanas que interesa a mucha gente: sean cuales sean sus ingresos y sus motivos, la mayoría de las personas se perfuma…\n\n## El sentido más olvidado…\n\nSin educación olfativa, el olfato se usa sobre todo de forma pasiva y casi siempre involuntaria, ¡ya que la nariz es también el órgano con el que respiramos!\n\nPrueba de ello: desde la infancia, la escuela nos enseña artes plásticas, música y canto, literatura, teatro, a veces cocina, pero no hay clases sobre el perfume y los olores…\n\nCada año la escuela controla nuestra vista, nuestro oído (en las revisiones médicas), nuestro tacto (con las actividades manuales), pero ¿y el olfato?…\n\nAlgunas escuelas se han abierto recientemente al gusto, pero solo se han propuesto unos pocos talleres sobre el olfato… lejos del interés que pueden despertar los demás sentidos.\n\n[[image:perfume-hand]]\n\n## Un sentido subestimado…\n\nY sin embargo, sin olfato la vida puede volverse muy sosa: más olfato significa más sabor, más emociones creadas por olores que nos dan un gran placer interior.\n\n«Ya nada sabe a nada». Eso dicen las personas con anosmia tras un accidente o una enfermedad. No solo pierden muchos placeres y sensaciones, sino que no poder oler ciertos olores también puede provocar accidentes que pueden ser mortales (humo, quemado, gas, alimentos en mal estado…).",
+        "images": {
+          "perfume-hand": {
+            "alt": "Una mano vaporiza un perfume, rodeada de remolinos de colores."
+          }
+        }
+      },
+      "smell": {
+        "title": "El sentido del olfato",
+        "text": "## Las 2 vías del olfato\n\n**La vía ortonasal: por las fosas nasales.** Las moléculas olorosas del aire que respiramos suben por las fosas nasales hasta el epitelio olfativo, donde comienza un relevo de información hacia el cerebro para analizar lo que olemos.\n\n**La vía retronasal: por el fondo de la garganta.** El gusto nos permite distinguir los sabores (dulce, salado, ácido, amargo, umami), así como la temperatura y la textura de lo que nos llevamos a la boca. Los compuestos olorosos de lo que masticamos pasan por el fondo de la garganta (faringe) y suben a la nariz hasta el epitelio olfativo: es la retroolfacción. Cuando tenemos la nariz tapada, cuesta reconocer los aromas de lo que comemos o bebemos.\n\n[[image:olfaction]]\n\n**El epitelio olfativo**, en la parte alta de la cavidad nasal (entre los ojos), también se llama «mucosa olfativa» porque está cubierto de moco (el que nos cae de la nariz cuando estamos resfriados).\n\nContiene **las neuronas olfativas**, cuya función es:\n\n- captar las moléculas olorosas (con sus cilios)\n- reconocer las moléculas olorosas (con sus receptores olfativos)\n- traducir el mensaje químico de las moléculas olorosas en un mensaje nervioso que el cerebro pueda entender\n- enviar estos mensajes al bulbo olfativo del cerebro\n\n¡Hay unos 5 millones de neuronas olfativas en la mucosa olfativa humana!\n\n## El viaje olfativo en el cerebro\n\nEn cuanto los cilios olfativos captan las moléculas olorosas, empieza una carrera de relevos: el mensaje olfativo pasa por varias «manos» antes de poder ser reconocido conscientemente. ¡Esta carrera no dura más de 1 segundo!\n\n**Etapa 1: el bulbo olfativo**\n\n> «Huelo algo…»\n\nLas moléculas olorosas quedan atrapadas en los cilios de la mucosa olfativa. Una vez traducido el mensaje químico en impulso nervioso, este llega al bulbo olfativo, que lee el «código de barras» (impulso nervioso) enviado por las neuronas y crea un documento de identidad olfativo.\n\nDespués, las neuronas del bulbo olfativo envían este «documento de identidad olfativo» a la corteza olfativa…\n\n**Etapa 2: la corteza olfativa**\n\n> «¡Mmmm! ¡Me gusta! Me recuerda a algo… ¡lo tengo en la punta de la lengua!»\n\nForma parte del sistema límbico, sede de las emociones y de los comportamientos instintivos. Es una zona «no consciente»: percibimos algo (sensaciones, emociones) pero todavía no podemos analizarlo.\n\n**Etapa 3: la corteza orbitofrontal**\n\n> «¡¡¡Claro, es eso!!!»\n\nEs la parte del cerebro donde tomamos conciencia de nuestras sensaciones, podemos analizarlas y ponerles nombre.\n\n## La emoción llega antes que el reconocimiento\n\nSe dice que el olfato es un sentido «primario» porque está directamente ligado a las emociones. Y como la nariz es el mismo órgano con el que respiramos y olemos, no podemos escapar de él: ¡si dejamos de respirar, morimos! Nuestro olfato está, por tanto, constantemente estimulado.",
+        "images": {
+          "olfaction": {
+            "alt": "Corte de la cabeza: bulbo olfativo, epitelio olfativo, cilios olfativos, vías ortonasal y retronasal.",
+            "labels": {
+              "bulb": "BULBO OLFATIVO",
+              "epithelium": "EPITELIO OLFATIVO",
+              "cilia": "CILIOS OLFATIVOS",
+              "orthonasal": "VÍA ORTONASAL",
+              "retronasal": "VÍA RETRONASAL"
+            }
+          }
+        }
+      },
+      "history": {
+        "title": "El perfume a través de los tiempos",
+        "text": "El perfume forma parte de la vida humana desde la noche de los tiempos.\n\nLa palabra perfume viene del latín **per fumum** (a través del humo), porque el perfume se utilizó primero quemando incienso, hace casi 7000 años a. C.\n\nDespués llegaron los aceites y ungüentos hechos con flores, plantas aromáticas y resinas, que perfumaban la piel y el cabello, pero que también servían para embalsamar a los muertos y perfumar las estatuas para glorificar a los dioses.\n\n[[image:egypt-1]]\n\nEl principio de la destilación, que permitió obtener aguas de plantas y de flores, se creó hacia el 3500 a. C. por los árabes, que inventaron el alambique. Los grandes exploradores y los cruzados trajeron a Europa nuevas materias primas, que enriquecieron la paleta del perfumista, y el perfume tal como lo conocemos se desarrolló en la Edad Media con el uso del alcohol.\n\nEl papel del perfume ha cambiado con los siglos y ha seguido las tendencias socioculturales, como parte integrante de las costumbres de los pueblos.\n\nTras ser durante mucho tiempo un lujo hecho para la élite en pequeñas cantidades, el perfume se volvió accesible a gran escala con la revolución industrial europea a finales del siglo XIX.\n\nLos avances científicos descubrieron nuevas moléculas, las grandes fábricas permitieron producir fragancias y frascos en mayores cantidades, y la publicidad promocionó los perfumes ante una nueva clientela.\n\n[[image:egypt-2]]\n\nEn los años 80, la globalización extendió el uso del perfume por todo el mundo y permitió descubrir y compartir distintos estilos de fragancia, materias primas y formas de llevar el perfume.\n\nAunque el perfume no se use ni se aprecie de la misma manera de una cultura a otra, está presente en todas partes, en distintas formas, estilos e intensidades.\n\nYa se vea como un aroma personal, un objeto de apego tranquilizador, una forma de destacar, de seducir, de relajarse, de curarse, de rendir culto, o simplemente como parte de un estilo de vida saludable, el perfume siempre ha sido parte integrante de nuestra vida y de nuestra historia.",
+        "images": {
+          "egypt-1": {
+            "alt": "Fresco egipcio: una mujer huele una flor de loto."
+          },
+          "egypt-2": {
+            "alt": "Fresco egipcio: dos mujeres sostienen flores de loto."
+          }
+        }
+      },
+      "construction": {
+        "title": "Cómo se construye un perfume",
+        "text": "Como un compositor que crea primero la música en su mente, el perfumista compone la fragancia con notas (las materias primas/olores). Ensambla estas notas para crear acordes (acordes/facetas). Y de la forma en que se combinan estas facetas nace el estilo (familia olfativa) de la composición.\n\n## Pirámide y facetas olfativas\n\nMientras que un músico compone a partir de una partitura, un perfumista construye los perfumes a partir de un esquema con forma de pirámide. Esta pirámide, llamada **«pirámide olfativa»**, muestra cómo se compone un perfume según la evolución de su olor en el tiempo.\n\nLa forma en que se organiza esta pirámide da relieve a una fragancia y personalidad a un perfume.\n\nIgual que un pintor usa colores más claros para aportar luz y más oscuros para aportar sombra y profundidad, el perfumista usa las distintas intensidades y la persistencia de las materias para dar relieve a los perfumes.\n\nLa pirámide tiene 3 partes: la nota de salida, la nota de corazón y la nota de fondo (ver el capítulo «La pirámide olfativa»).\n\n## Familias olfativas\n\nPara darnos referencias, las fragancias se clasifican en categorías llamadas «familias olfativas».\n\nSiguiendo con la alegoría musical, la familia olfativa podría compararse con el estilo de una pieza. En un instante, nuestro oído distingue la música latina de la música árabe o asiática… Del mismo modo, con un poco de práctica, se reconoce fácilmente un perfume oriental, floral o amaderado…\n\nLas facetas, o subfamilias, pueden compararse con el ritmo de la música. En la música latina, distinguimos una salsa de una samba o de un tango por su ritmo y sus instrumentos. Del mismo modo, un perfume floral puede tener una faceta afrutada: se llama entonces FLORAL afrutado. Si tiene una faceta amaderada, es un FLORAL amaderado.\n\nSegún el ritmo elegido, el compositor crea melodías ensamblando distintas notas, acordes y facetas. Es el toque personal y único de la obra.\n\nExiste una clasificación académica oficial en 7 familias olfativas (la de la Société Française des Parfumeurs), pero hoy hay muchas variantes de esta clasificación original.\n\nLa clasificación siguiente es una versión simplificada en cinco familias. Usa palabras sencillas y evocadoras, fáciles de entender y de imaginar como olores. Según las facetas elegidas para componer el perfume, estas familias pueden describirse con adjetivos.\n\n| Fresco | Floral | Amaderado | Gourmand | Oriental |\n| Chispeante | Fresco | Fresco | Afrutado | Fresco |\n| Natural | Acuático | Seco | Caramelo | Floriental (floral + oriental) |\n| Deportivo | Afrutado | Envolvente | Cremoso | Gourmand |\n| Limpio | Romántico | | | Envolvente |\n| | Sensual | | | |"
+      },
+      "pyramid": {
+        "title": "La pirámide olfativa",
+        "text": "## Nota de salida\n\n- Da la primera impresión del perfume.\n- Estas facetas se perciben desde los primeros instantes y durante unos 30 minutos, y luego se evaporan poco a poco.\n- Son facetas frescas.\n\n## Nota de corazón\n\n- Da al perfume su «estela».\n- Estas facetas se perciben desde los primeros instantes y hasta 3 a 5 horas, según las materias utilizadas.\n- Estas facetas dan cuerpo al perfume.\n\n## Nota de fondo\n\n- Da al perfume profundidad y persistencia.\n- Estas facetas se pueden oler durante días.\n- Son facetas más cálidas.\n\n## Las 12 facetas en la pirámide\n\n[[widget:pyramid]]"
+      },
+      "create": {
+        "title": "¡Crea un perfume!",
+        "text": "1. Elige la familia olfativa (primera columna a la izquierda). P. ej. FLORAL Romántico.\n\n2. Toma el rotulador de la nota dominante (nota de corazón), Floral (rotulador n.º 6). Traza 2 líneas perfumadas en el secante siguiendo las líneas de puntos de los 2 trazos del medio.\n\n3. Elige 2 rotuladores para las notas secundarias (puntos de la fila romántico):\n\n- 1 rotulador para la nota de salida (más fresca: cítrico n.º 1 / verde n.º 2), y traza una línea siguiendo la línea de puntos superior.\n- 1 rotulador para la nota de fondo (p. ej. empolvado n.º 12), y traza una línea siguiendo la línea de puntos inferior.\n\nLos ejemplos siguientes no son exhaustivos, solo guías que tu creatividad puede enriquecer.\n\n**¡Atención!** Cuando traces las líneas perfumadas en los secantes para «crear perfumes», sigue las líneas de puntos. ¡Traza las líneas una debajo de otra! Nunca una encima de otra, para no contaminar los rotuladores con olores que no son los suyos.\n\n## La tabla\n\n★ = nota dominante de la familia. Toca una fila para resaltarla.\n\n[[widget:perfume-table]]"
+      }
     }
   },
   "items": {
