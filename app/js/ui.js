@@ -48,6 +48,64 @@
     var allFull = g.tiles.every(function (x) { return (p.scores[x.id] || 0) >= cap; });
     return !allFull && (p.scores[tile.id] || 0) >= cap;
   }
+  /** The goal line of a mode, from rules.goal ({n} = questions per player or target). */
+  function goalText(rule, rounds) {
+    var end = rule.end || {};
+    var n = end.type === 'rounds' ? (rounds || end.rounds) : end.target;
+    if (rule.goal) return c(rule.goal).replace('{n}', n);
+    return end.type === 'rounds' ? t('roundsHint', { n: n })
+      : end.type === 'allCategoriesReach' ? t('goalHint', { n: n }) : t('freePlayHint');
+  }
+  function levelName(key) { return c(app.content.bank.levels[key].name); }
+
+  /* ---------------- pie gauge ----------------
+   * One slice per quiz category, one ring per level (Amateur in the middle,
+   * Expert outside). rules.gauge "levels": a cell fills once the player has
+   * answered right at that level. rules.gauge "rings": no levels, each right
+   * answer fills the next ring from the centre out (up to capPerTile).
+   */
+  function pt(r, a) { return (r * Math.sin(a)).toFixed(2) + ' ' + (-r * Math.cos(a)).toFixed(2); }
+  function sector(r0, r1, a0, a1) {
+    var big = a1 - a0 > Math.PI ? 1 : 0;
+    return 'M' + pt(r1, a0) + 'A' + r1 + ' ' + r1 + ' 0 ' + big + ' 1 ' + pt(r1, a1) +
+      (r0 > 0 ? 'L' + pt(r0, a1) + 'A' + r0 + ' ' + r0 + ' 0 ' + big + ' 0 ' + pt(r0, a0) : 'L0 0') + 'Z';
+  }
+  /** opts.size (px), opts.focus (tile id to outline), opts.fresh (just-won { tileId, ring } to animate). */
+  function pieGauge(g, p, opts) {
+    opts = opts || {};
+    var mode = g.rules.gauge;
+    if (!mode || g.rules.showScores === false) return '';
+    var tiles = g.tiles.filter(function (x) { return x.countsForGoal; });
+    if (tiles.length < 2) return '';
+    var levels = E.levelKeys(g);
+    var rings = mode === 'rings' ? ((g.rules.scoring || {}).capPerTile || levels.length) : levels.length;
+    var R = 96, step = 2 * Math.PI / tiles.length, out = '', focus = '';
+    tiles.forEach(function (tile, i) {
+      var a0 = i * step, a1 = (i + 1) * step, col = app.content.tileColor(tile), label = app.content.tileLabel(tile, app.L);
+      var total = E.cellCount(p, tile.id);
+      for (var j = 0; j < rings; j++) {
+        var filled = mode === 'rings' ? total > j : E.cellCount(p, tile.id, levels[j]) > 0;
+        var fresh = opts.fresh && opts.fresh.tileId === tile.id && opts.fresh.ring === j;
+        out += '<path d="' + sector(R * j / rings, R * (j + 1) / rings, a0, a1) + '"' + (fresh ? ' class="fresh"' : '') +
+          ' fill="' + (filled ? esc(col) : '#fff') + '"><title>' + esc(label + (mode === 'levels' ? ' · ' + levelName(levels[j]) : ' · ' + (j + 1))) + (filled ? ' ✓' : '') + '</title></path>';
+      }
+      if (opts.focus === tile.id) focus = '<path class="focus" d="' + sector(0, R, a0, a1) + '" style="stroke:' + esc(col) + '"/>';
+    });
+    var size = opts.size || 120;
+    return '<svg class="pie" viewBox="-100 -100 200 200" width="' + size + '" height="' + size + '" role="img" aria-label="' + esc(t('progress')) + '">' +
+      out + focus + '</svg>';
+  }
+  /** The cell that the last right answer filled, if it was empty before. */
+  function freshCell(g, p) {
+    var cur = g.current;
+    if (!cur || cur.outcome !== 'correct' || !cur.level || !g.rules.gauge) return null;
+    if (g.rules.gauge === 'rings') {
+      var n = E.cellCount(p, cur.tileId), cap = (g.rules.scoring || {}).capPerTile || 3;
+      return n <= cap ? { tileId: cur.tileId, ring: n - 1 } : null;
+    }
+    return E.cellCount(p, cur.tileId, cur.level) === 1 ? { tileId: cur.tileId, ring: E.levelKeys(g).indexOf(cur.level) } : null;
+  }
+
   function stopTimer() { if (app.timer) { clearInterval(app.timer); app.timer = null; } }
 
   function setLang(code) {
@@ -159,22 +217,31 @@
     var d = app.draft;
     var rule = ruleById(d.ruleId);
     var cov = app.content.coverage(app.lang, d.deluxe);
+    var perPlayer = (rule.turn || {}).level === 'perPlayer';
+    d.levels = d.levels || [];
     var players = d.players.map(function (name, i) {
+      var lvSel = perPlayer ? '<label class="lvl-pick"><span class="sr">' + esc(t('playerLevel')) + '</span><select data-lvl="' + i + '">' +
+        app.content.levels.map(function (lv) {
+          return '<option value="' + esc(lv.key) + '"' + ((d.levels[i] || 'l1') === lv.key ? ' selected' : '') + '>' + esc(c(lv.name)) + '</option>';
+        }).join('') + '</select></label>' : '';
       return '<div class="player-row"><input type="text" maxlength="24" data-idx="' + i + '" value="' + esc(name) + '" placeholder="' +
-        esc(t('playerPlaceholder', { n: i + 1 })) + '" autocomplete="off">' +
+        esc(t('playerPlaceholder', { n: i + 1 })) + '" autocomplete="off">' + lvSel +
         (d.players.length > 1 ? '<button class="icon" data-action="removePlayer" data-arg="' + i + '" aria-label="' + esc(t('removePlayer')) + '">×</button>' : '') + '</div>';
     }).join('');
     var modes = app.content.rules.map(function (r) {
-      var goal = r.end.type === 'rounds' ? t('roundsHint', { n: r.end.rounds })
-        : r.end.type === 'allCategoriesReach' ? t('goalHint', { n: r.end.target }) : t('freePlayHint');
+      var goal = goalText(r, r.end.adjustable ? (d.rounds || {})[r.id] : null);
       return '<button class="mode' + (r.id === rule.id ? ' selected' : '') + '" data-action="mode" data-arg="' + esc(r.id) + '">' +
         '<strong>' + esc(c(r.name)) + '</strong><span>' + esc(c(r.description)) + '</span><em>' + esc(goal) + '</em></button>';
     }).join('');
     return '<h2>' + esc(t('setupTitle')) + '</h2>' +
       '<section class="card"><p class="hint">' + esc(t('playersHint')) + '</p>' + players +
       (d.players.length < rule.players.max ? '<button class="btn ghost" data-action="addPlayer">+ ' + esc(t('addPlayer')) + '</button>' : '') +
+      (perPlayer ? '<p class="hint">' + esc(t('playerLevelHint')) + '</p>' : '') +
       '</section>' +
       '<h3>' + esc(t('modeLabel')) + '</h3><div class="modes">' + modes + '</div>' +
+      (rule.end.adjustable ? '<section class="card stepper"><strong>' + esc(t('questionsPerPlayer')) + '</strong>' +
+        '<button class="icon" data-action="rounds" data-arg="-1" aria-label="−">−</button><output>' + roundsFor(rule) + '</output>' +
+        '<button class="icon" data-action="rounds" data-arg="1" aria-label="+">+</button></section>' : '') +
       '<section class="card toggles">' +
       '<label class="toggle"><input type="checkbox" id="deluxe"' + (d.deluxe ? ' checked' : '') + '><span><strong>' + esc(t('deluxeLabel')) + '</strong><small>' + esc(t('deluxeHint')) + '</small></span></label>' +
       (cov.done < cov.total ? '<label class="toggle"><input type="checkbox" id="onlyTr"' + (d.onlyTranslated ? ' checked' : '') + '><span><strong>' +
@@ -185,6 +252,12 @@
       '<button class="btn primary" data-action="start">' + esc(t('startGame')) + '</button>';
   }
 
+  /** Questions per player chosen on the setup screen, for modes that allow it (rules.end.adjustable). */
+  function roundsFor(rule) {
+    var a = rule.end.adjustable, n = (app.draft.rounds || {})[rule.id] || rule.end.rounds;
+    return a ? Math.max(a.min || 1, Math.min(a.max || 99, n)) : rule.end.rounds;
+  }
+
   function bindSetup(root) {
     var d = app.draft;
     root.querySelectorAll('.player-row input').forEach(function (inp) {
@@ -193,11 +266,21 @@
         if (e.key === 'Enter') { e.preventDefault(); d.players.push(''); render(); var last = document.querySelectorAll('.player-row input'); last[last.length - 1].focus(); }
       });
     });
+    root.querySelectorAll('select[data-lvl]').forEach(function (sel) {
+      sel.addEventListener('change', function () { d.levels = d.levels || []; d.levels[Number(sel.getAttribute('data-lvl'))] = sel.value; save(); });
+    });
     var dl = $('#deluxe', root); if (dl) dl.addEventListener('change', function () { d.deluxe = dl.checked; save(); render(); });
     var ot = $('#onlyTr', root); if (ot) ot.addEventListener('change', function () { d.onlyTranslated = ot.checked; save(); });
     on(root, {
       addPlayer: function () { d.players.push(''); render(); var l = document.querySelectorAll('.player-row input'); l[l.length - 1].focus(); },
-      removePlayer: function (i) { d.players.splice(Number(i), 1); render(); },
+      removePlayer: function (i) { d.players.splice(Number(i), 1); (d.levels || []).splice(Number(i), 1); render(); },
+      rounds: function (delta) {
+        var rule = ruleById(d.ruleId);
+        d.rounds = d.rounds || {};
+        d.rounds[rule.id] = roundsFor(rule) + Number(delta);
+        d.rounds[rule.id] = roundsFor(rule);
+        save(); render();
+      },
       mode: function (id) { d.ruleId = id; save(); render(); },
       start: startGame
     });
@@ -206,12 +289,14 @@
   function startGame() {
     var d = app.draft;
     var rule = ruleById(d.ruleId);
-    var names = d.players.map(function (s) { return s.trim(); }).filter(Boolean);
+    var perPlayer = (rule.turn || {}).level === 'perPlayer';
+    var names = d.players.map(function (s, i) { return { name: s.trim(), level: perPlayer ? ((d.levels || [])[i] || 'l1') : null }; })
+      .filter(function (o) { return o.name; });
     var errEl = $('#setupError');
     if (names.length < rule.players.min) { errEl.textContent = t('needPlayers', { n: rule.players.min }); return; }
     if (names.length > rule.players.max) { errEl.textContent = t('tooManyPlayers', { n: rule.players.max }); return; }
-    if (!names.length) names = [t('playerPlaceholder', { n: 1 })];
-    var opts = { lang: app.lang, deluxe: d.deluxe, onlyTranslated: !!d.onlyTranslated && app.content.coverage(app.lang, d.deluxe).done < app.content.coverage(app.lang, d.deluxe).total };
+    if (!names.length) names = [{ name: t('playerPlaceholder', { n: 1 }), level: perPlayer ? ((d.levels || [])[0] || 'l1') : null }];
+    var opts = { rounds: rule.end.adjustable ? roundsFor(rule) : null, lang: app.lang, deluxe: d.deluxe, onlyTranslated: !!d.onlyTranslated && app.content.coverage(app.lang, d.deluxe).done < app.content.coverage(app.lang, d.deluxe).total };
     var tiles = app.content.tiles(opts);
     if (!tiles.length) { errEl.textContent = t('noCards'); return; }
     if (rule.players.shuffleOrder) names = E.shuffle(names);
@@ -374,7 +459,8 @@
   /* ---------------- game ---------------- */
   function roundLine(g) {
     var end = g.rules.end || {};
-    return end.type === 'rounds' ? t('roundOf', { n: g.round, total: end.rounds }) : t('round', { n: g.round });
+    if (end.type !== 'rounds') return t('round', { n: g.round });
+    return t(end.label === 'question' ? 'questionOf' : 'roundOf', { n: g.round, total: end.rounds });
   }
 
   function gameScreen() {
@@ -384,9 +470,11 @@
         return '<section class="handoff">' +
           '<p class="kicker">' + esc(roundLine(g)) + '</p>' +
           '<p>' + esc(t('handoffTitle')) + '</p><h1>' + esc(p.name) + '</h1>' +
+          playerStatus(g, p) +
           '<button class="btn primary big" data-action="ready">' + esc(t('handoffReady', { name: p.name })) + '</button></section>';
 
       case 'chooseTile': {
+        if ((g.rules.turn || {}).category === 'random') return '<p class="drawing">' + esc(t('drawing')) + '</p>';
         var target = goalTarget(g.rules);
         var tiles = g.tiles.map(function (tile) {
           var score = p.scores[tile.id] || 0;
@@ -408,15 +496,23 @@
       case 'chooseLevel': {
         var tile = tileObj(g.current.tileId);
         var opts = tableOpts();
+        var trackLevels = g.rules.gauge === 'levels' && tile.countsForGoal;
         var levels = app.content.levels.map(function (lv) {
           var n = app.content.candidates(tile, lv.key, opts).length;
-          return '<button class="level" data-action="level" data-arg="' + esc(lv.key) + '"' + (n ? '' : ' disabled') + '>' +
+          var won = trackLevels && E.cellCount(p, tile.id, lv.key) > 0;
+          return '<button class="level' + (won ? ' won' : '') + '" data-action="level" data-arg="' + esc(lv.key) + '"' + (n ? '' : ' disabled') + '>' +
+            (won ? '<span class="won-tag">' + esc(t('levelWon')) + '</span>' : '') +
             '<span class="mood">' + esc(t('mood_' + lv.key)) + '</span><strong>' + esc(c(lv.name)) + '</strong>' +
             '<em>' + (n ? esc(t('levelPoints', { n: g.levelPoints[lv.key] })) : esc(t('noCardHere'))) + '</em></button>';
         }).join('');
-        return '<p class="kicker" style="color:' + esc(app.content.tileColor(tile)) + '">' + esc(app.content.tileLabel(tile, app.L)) + '</p>' +
+        var drawn = (g.rules.turn || {}).category === 'random';
+        return (drawn
+          ? '<p class="kicker">' + esc(c(g.rules.name)) + ' · ' + esc(roundLine(g)) + '</p><div class="drawn" style="--c:' + esc(app.content.tileColor(tile)) + '">' +
+            pieGauge(g, p, { size: 96, focus: tile.id }) + '<div><small>' + esc(t('cardDrawn', { name: p.name })) + '</small><strong>' +
+            esc(app.content.tileLabel(tile, app.L)) + '</strong></div></div>'
+          : '<p class="kicker" style="color:' + esc(app.content.tileColor(tile)) + '">' + esc(app.content.tileLabel(tile, app.L)) + '</p>') +
           '<h2>' + esc(t('chooseLevel')) + '</h2><div class="levels">' + levels + '</div>' +
-          '<button class="btn ghost" data-action="back">' + esc(t('back')) + '</button>';
+          (drawn ? '' : '<button class="btn ghost" data-action="back">' + esc(t('back')) + '</button>');
       }
 
       case 'draw':
@@ -442,6 +538,7 @@
           ? (cur.points > 0 ? (cur.points === 1 ? t('pointWon') : t('pointsWon', { n: cur.points })) : t('gaugeFull')) : '';
         return '<article class="qcard result is-' + esc(cur.outcome) + '" style="--c:' + esc(app.content.tileColor(tr)) + '">' +
           '<h2>' + esc(t(title)) + '</h2>' + (ptsLine ? '<p class="points">' + esc(ptsLine) + '</p>' : '') +
+          (cur.outcome === 'correct' && tr.countsForGoal ? '<div class="pie-wrap">' + pieGauge(g, p, { size: 110, fresh: freshCell(g, p) }) + '</div>' : '') +
           ct.renderResult({ item: item, L: app.L, content: app.content, current: cur }) +
           '</article><button class="btn primary" data-action="next">' + esc(t('continue')) + '</button>';
       }
@@ -449,6 +546,16 @@
       case 'over': return overScreen();
     }
     return '';
+  }
+
+  /** Under the player's name on the hand-off screen: their pie, level and points. */
+  function playerStatus(g, p) {
+    if (g.rules.showScores === false) return '';
+    var bits = [];
+    if (p.level && (g.rules.turn || {}).level === 'perPlayer') bits.push(t('yourLevel', { level: levelName(p.level) }));
+    if (g.rules.gauge !== 'rings') bits.push(t('pointsTotal', { n: p.total }));
+    var pie = pieGauge(g, p, { size: 120 });
+    return (pie ? '<div class="pie-wrap">' + pie + '</div>' : '') + (bits.length ? '<p class="status">' + esc(bits.join(' · ')) + '</p>' : '');
   }
 
   function bindGame(root) {
@@ -461,8 +568,8 @@
       skip: function () { stopTimer(); dispatch({ type: 'RESOLVE', outcome: 'skipped' }); },
       next: function () { dispatch({ type: 'NEXT' }); },
       playAgain: function () {
-        var names = g.players.map(function (p) { return p.name; });
-        app.draft.players = names; app.draft.ruleId = g.rules.id;
+        var names = g.players.map(function (p) { return { name: p.name, level: p.level }; });
+        app.draft.players = names.map(function (o) { return o.name; }); app.draft.ruleId = g.rules.id;
         var rule = ruleById(g.rules.id);
         if (rule.players.shuffleOrder) names = E.shuffle(names);
         app.game = E.createGame({ rules: rule, players: names, tiles: app.content.tiles(g.options), levelPoints: app.content.levelPoints(), options: g.options, now: Date.now() });
@@ -475,8 +582,11 @@
     // Automatic steps: random choices and drawing a card.
     var t2 = g.rules.turn || {};
     if (g.phase === 'chooseTile' && t2.category === 'random') {
-      var pl = E.currentPlayer(g);
-      var tile = E.randomOf(g.tiles.filter(function (x) { return !isFull(g, pl, x); })); return setTimeout(function () { dispatch({ type: 'CHOOSE_TILE', tileId: tile.id }); }, 0);
+      var pl = E.currentPlayer(g), o = tableOpts();
+      var lv = t2.level === 'perPlayer' ? pl.level : null;
+      var tile = E.pickRandomTile(g, function (x) { return app.content.candidates(x, x.needsLevel ? lv : null, o).length > 0; });
+      if (tile) return setTimeout(function () { dispatch({ type: 'CHOOSE_TILE', tileId: tile.id }); }, 350);
+      $('.drawing', root).textContent = t('noCards');
     }
     if (g.phase === 'chooseLevel' && t2.level === 'random') {
       var tl = tileObj(g.current.tileId), opts = tableOpts();
@@ -528,7 +638,8 @@
     var target = goalTarget(g.rules);
     var best = {};
     g.tiles.forEach(function (tile) { best[tile.id] = Math.max.apply(null, g.players.map(function (p) { return p.scores[tile.id] || 0; })); });
-    return '<ol class="standings">' + E.standings(g).map(function (p) {
+    return '<ol class="standings' + (g.rules.gauge ? ' with-pie' : '') + '">' + E.standings(g).map(function (p) {
+      var pie = pieGauge(g, p, { size: 64 });
       var gauges = g.tiles.map(function (tile) {
         var s = p.scores[tile.id] || 0, col = app.content.tileColor(tile);
         var scale = target && tile.countsForGoal ? target : best[tile.id];
@@ -537,7 +648,7 @@
           '<i style="width:' + pct + '%"></i></span>';
       }).join('');
       return '<li' + (g.winners && g.winners.indexOf(p.id) >= 0 ? ' class="winner"' : '') + '><span class="name">' + esc(p.name) + '</span>' +
-        '<span class="total">' + p.total + '</span><span class="gauges">' + gauges + '</span>' +
+        '<span class="total">' + p.total + '</span>' + (pie ? '<span class="pie-cell">' + pie + '</span>' : '<span class="gauges">' + gauges + '</span>') +
         '<small>' + esc(t('rightAnswers', { n: p.correct })) + ' / ' + p.answered + '</small></li>';
     }).join('') + '</ol>';
   }

@@ -1,6 +1,6 @@
 {
   "id": "master",
-  "order": 3,
+  "order": 1,
   "name": {
     "fr": "Master Parfums",
     "en": "Master Parfums",
@@ -9,11 +9,18 @@
     "de": "Master Parfums"
   },
   "description": {
-    "fr": "Comme au Trivial : une bonne réponse fait rejouer. Le premier à remplir ses 4 jauges (10 points chacune) devient Master Parfums.",
-    "en": "Trivia style: a right answer earns another turn. The first to fill all 4 gauges (10 points each) becomes Master Parfums.",
-    "es": "Como en el Trivial: acertar da otro turno. El primero en llenar sus 4 barras (10 puntos cada una) se convierte en Master Parfums.",
-    "it": "Come nel Trivial: una risposta giusta fa rigiocare. Il primo a riempire i suoi 4 indicatori (10 punti ciascuno) diventa Master Parfums.",
-    "de": "Wie beim Trivia-Spiel: Eine richtige Antwort bringt einen weiteren Zug. Wer zuerst alle 4 Anzeigen füllt (je 10 Punkte), wird Master Parfums."
+    "fr": "La catégorie est tirée au hasard, vous choisissez votre humeur : Amateur (1 pt), Connaisseur (2 pts) ou Expert (3 pts). Le premier à bien répondre dans chaque catégorie à chaque niveau (12 cases) devient Master Parfums.",
+    "en": "The category is drawn at random and you choose your mood: Amateur (1 pt), Connoisseur (2 pts) or Expert (3 pts). The first to answer right in every category at every level (12 slices) becomes Master Parfums.",
+    "es": "La categoría se sortea y tú eliges tu humor: Aficionado (1 pt), Conocedor (2 pts) o Experto (3 pts). El primero en acertar en cada categoría y en cada nivel (12 casillas) se convierte en Master Parfums.",
+    "it": "La categoria è estratta a sorte e scegli il tuo umore: Amatore (1 pt), Intenditore (2 pt) o Esperto (3 pt). Il primo a rispondere giusto in ogni categoria a ogni livello (12 caselle) diventa Master Parfums.",
+    "de": "Die Kategorie wird ausgelost, du wählst deine Laune: Amateur (1 Pkt.), Kenner (2 Pkt.) oder Experte (3 Pkt.). Wer zuerst in jeder Kategorie auf jeder Stufe richtig antwortet (12 Felder), wird Master Parfums."
+  },
+  "goal": {
+    "fr": "Objectif : remplir les 12 cases du camembert.",
+    "en": "Goal: fill all 12 slices of the pie.",
+    "es": "Objetivo: llenar las 12 casillas del quesito.",
+    "it": "Obiettivo: riempire le 12 caselle della torta.",
+    "de": "Ziel: alle 12 Felder des Kuchens füllen."
   },
   "players": {
     "min": 1,
@@ -21,10 +28,12 @@
     "shuffleOrder": true
   },
   "turn": {
-    "category": "choose",
+    "category": "random",
+    "randomFrom": "all",
+    "preferOpen": true,
     "level": "choose",
-    "extraTurnOnCorrect": true,
-    "maxExtraTurns": 2
+    "extraTurnOnCorrect": false,
+    "maxExtraTurns": 0
   },
   "timer": {
     "default": 30,
@@ -39,14 +48,14 @@
     },
     "wrong": 0,
     "timeout": 0,
-    "capPerTile": 10
+    "capPerTile": null
   },
   "deck": {
     "whenEmpty": "reshuffle"
   },
   "end": {
-    "type": "allCategoriesReach",
-    "target": 10
+    "type": "allLevels"
   },
+  "gauge": "levels",
   "showScores": true
 }

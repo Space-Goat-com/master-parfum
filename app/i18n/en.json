@@ -87,9 +87,9 @@
   "freePlayHint": "Free play: end the game whenever you like.",
   "rulesTitle": "How to play",
   "rules1": "Choose a mode, add the players (or teams), and pass the phone around the table. When it's your turn, the app hides the previous answer until you tap “I'm …, let's go”.",
-  "rules2": "Pick a category, then a level: Amateur (+1), Connoisseur (+2) or Expert (+3). Answer before the timer runs out.",
+  "rules2": "Depending on the mode, the category is drawn at random or chosen, and you pick your mood: Amateur (+1), Connoisseur (+2) or Expert (+3). Answer before the timer runs out.",
   "rules3": "With the Deluxe box, two extra tiles appear. Smell challenges are checked by the app when you pick pens; open challenges and perfume creation are judged by the table.",
-  "rules4": "Each mode has its own goal: most points after a number of rounds, or first to fill every gauge. Discovery mode has no timer and no score.",
+  "rules4": "Each mode has its own goal: fill the 12 slices of your pie (Master Parfums), 3 right answers in each category (Classic), or the most points after a number of questions (Sprint). Discovery mode has no timer and no score.",
   "facetsTitle": "The 12 facets",
   "facetsText": "Each scented pen of the Deluxe box carries one olfactory facet.",
   "facetsTap": "Tap a facet to discover it.",
@@ -124,5 +124,15 @@
   "cpFullRule": "Full card rules",
   "cpDone": "I’ve drawn my 4 lines, let’s smell!",
   "cpRecipe": "Your perfume (lines 1 to 4):",
-  "cpJudge": "Let the table smell the blotter. Does the perfume match the family?"
+  "cpJudge": "Let the table smell the blotter. Does the perfume match the family?",
+  "playerLevel": "Level",
+  "playerLevelHint": "Each player plays at their own level for the whole game: Amateur, Connoisseur or Expert.",
+  "questionsPerPlayer": "Questions per player",
+  "drawing": "Drawing a card…",
+  "cardDrawn": "{name}, your card:",
+  "levelWon": "Already won ✓",
+  "progress": "Progress",
+  "yourLevel": "Level: {level}",
+  "pointsTotal": "{n} pts",
+  "questionOf": "Question {n} of {total}"
 }

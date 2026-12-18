@@ -87,9 +87,9 @@
   "freePlayHint": "Juego libre: terminad cuando queráis.",
   "rulesTitle": "Cómo se juega",
   "rules1": "Elige un modo, añade a los jugadores (o equipos) y pasad el móvil por la mesa. En cada turno, la app oculta la respuesta anterior hasta que toques «Soy …, ¡vamos!».",
-  "rules2": "Elige una categoría y luego un nivel: Aficionado (+1), Conocedor (+2) o Experto (+3). Responde antes de que acabe el tiempo.",
+  "rules2": "Según el modo, la categoría se sortea o se elige, y tú eliges tu humor: Aficionado (+1), Conocedor (+2) o Experto (+3). Responde antes de que acabe el tiempo.",
   "rules3": "Con la caja Deluxe aparecen dos casillas más. Los retos olfativos en los que eliges rotuladores los corrige la app; los retos abiertos y la creación de perfume los juzga la mesa.",
-  "rules4": "Cada modo tiene su objetivo: más puntos tras varias rondas, o el primero en llenar todas sus barras. El modo Descubrimiento no tiene cronómetro ni puntos.",
+  "rules4": "Cada modo tiene su objetivo: llenar las 12 casillas de tu quesito (Master Parfums), 3 aciertos por categoría (Clásico) o el máximo de puntos tras un número de preguntas (Sprint). El modo Descubrimiento no tiene cronómetro ni puntos.",
   "facetsTitle": "Las 12 facetas",
   "facetsText": "Cada rotulador perfumado de la caja Deluxe lleva una faceta olfativa.",
   "facetsTap": "Toca una faceta para descubrirla.",
@@ -124,5 +124,15 @@
   "cpFullRule": "Reglas completas de la carta",
   "cpDone": "¡He trazado mis 4 líneas, a oler!",
   "cpRecipe": "Tu perfume (líneas 1 a 4):",
-  "cpJudge": "Deja que la mesa huela el secante. ¿El perfume corresponde a la familia?"
+  "cpJudge": "Deja que la mesa huela el secante. ¿El perfume corresponde a la familia?",
+  "playerLevel": "Nivel",
+  "playerLevelHint": "Cada uno juega a su nivel durante toda la partida: Aficionado, Conocedor o Experto.",
+  "questionsPerPlayer": "Preguntas por jugador",
+  "drawing": "Sacando una carta…",
+  "cardDrawn": "{name}, tu carta:",
+  "levelWon": "Ya ganado ✓",
+  "progress": "Progreso",
+  "yourLevel": "Nivel: {level}",
+  "pointsTotal": "{n} pts",
+  "questionOf": "Pregunta {n} de {total}"
 }

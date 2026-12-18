@@ -87,9 +87,9 @@
   "freePlayHint": "Gioco libero: termina la partita quando vuoi.",
   "rulesTitle": "Come si gioca",
   "rules1": "Scegli una modalità, aggiungi i giocatori (o le squadre) e passa il telefono intorno al tavolo. Quando tocca a te, l'app nasconde la risposta precedente finché non tocchi “Sono …, si parte”.",
-  "rules2": "Scegli una categoria, poi un livello: Amatore (+1), Intenditore (+2) o Esperto (+3). Rispondi prima che scada il tempo.",
+  "rules2": "A seconda della modalità, la categoria è estratta a sorte o scelta, e tu scegli il tuo umore: Amatore (+1), Intenditore (+2) o Esperto (+3). Rispondi prima che scada il tempo.",
   "rules3": "Con la scatola Deluxe compaiono due caselle in più. Le sfide olfattive vengono verificate dall'app quando scegli le penne; le sfide aperte e la creazione di un profumo le giudica il tavolo.",
-  "rules4": "Ogni modalità ha il suo obiettivo: più punti dopo un certo numero di turni, oppure il primo a riempire tutti gli indicatori. La modalità Scoperta non ha né timer né punteggio.",
+  "rules4": "Ogni modalità ha il suo obiettivo: riempire le 12 caselle della tua torta (Master Parfums), 3 risposte giuste per categoria (Classica) o più punti dopo un numero di domande (Sprint). La modalità Scoperta non ha timer né punteggio.",
   "facetsTitle": "Le 12 sfaccettature",
   "facetsText": "Ogni penna profumata della scatola Deluxe porta una sfaccettatura olfattiva.",
   "facetsTap": "Tocca una sfaccettatura per scoprirla.",
@@ -124,5 +124,15 @@
   "cpFullRule": "Regole complete della carta",
   "cpDone": "Ho tracciato le mie 4 linee, annusiamo!",
   "cpRecipe": "Il tuo profumo (linee da 1 a 4):",
-  "cpJudge": "Fai annusare la mouillette al tavolo. Il profumo corrisponde alla famiglia?"
+  "cpJudge": "Fai annusare la mouillette al tavolo. Il profumo corrisponde alla famiglia?",
+  "playerLevel": "Livello",
+  "playerLevelHint": "Ognuno gioca al proprio livello per tutta la partita: Amatore, Intenditore o Esperto.",
+  "questionsPerPlayer": "Domande per giocatore",
+  "drawing": "Si pesca una carta…",
+  "cardDrawn": "{name}, la tua carta:",
+  "levelWon": "Già vinto ✓",
+  "progress": "Progressi",
+  "yourLevel": "Livello: {level}",
+  "pointsTotal": "{n} pt",
+  "questionOf": "Domanda {n} di {total}"
 }

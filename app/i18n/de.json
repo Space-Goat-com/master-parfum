@@ -87,9 +87,9 @@
   "freePlayHint": "Freies Spiel: Beende das Spiel, wann du willst.",
   "rulesTitle": "Spielregeln",
   "rules1": "Wähle einen Modus, füge die Spieler (oder Teams) hinzu und reiche das Handy am Tisch herum. Wenn du dran bist, verbirgt die App die vorige Antwort, bis du auf „Ich bin …, los geht's“ tippst.",
-  "rules2": "Wähle eine Kategorie und dann eine Stufe: Amateur (+1), Kenner (+2) oder Experte (+3). Antworte, bevor die Zeit abläuft.",
+  "rules2": "Je nach Modus wird die Kategorie ausgelost oder gewählt, und du wählst deine Laune: Amateur (+1), Kenner (+2) oder Experte (+3). Antworte, bevor die Zeit abläuft.",
   "rules3": "Mit der Deluxe-Box erscheinen zwei zusätzliche Felder. Duft-Challenges prüft die App, wenn du Stifte auswählst; offene Challenges und die Parfumkreation bewertet der Tisch.",
-  "rules4": "Jeder Modus hat sein eigenes Ziel: die meisten Punkte nach einigen Runden oder als Erster alle Anzeigen füllen. Der Entdeckungsmodus hat weder Timer noch Punkte.",
+  "rules4": "Jeder Modus hat sein Ziel: die 12 Felder deines Kuchens füllen (Master Parfums), 3 richtige Antworten pro Kategorie (Klassisch) oder die meisten Punkte nach einer Anzahl Fragen (Sprint). Der Entdeckungsmodus hat weder Timer noch Punkte.",
   "facetsTitle": "Die 12 Duftfacetten",
   "facetsText": "Jeder Duftstift der Deluxe-Box trägt eine olfaktorische Facette.",
   "facetsTap": "Tippe auf eine Facette, um sie zu entdecken.",
@@ -124,5 +124,15 @@
   "cpFullRule": "Vollständige Kartenregeln",
   "cpDone": "Meine 4 Linien sind gezeichnet, riechen wir!",
   "cpRecipe": "Dein Parfum (Linien 1 bis 4):",
-  "cpJudge": "Lass die Runde am Duftstreifen riechen. Passt das Parfum zur Familie?"
+  "cpJudge": "Lass die Runde am Duftstreifen riechen. Passt das Parfum zur Familie?",
+  "playerLevel": "Stufe",
+  "playerLevelHint": "Jeder spielt das ganze Spiel auf seiner eigenen Stufe: Amateur, Kenner oder Experte.",
+  "questionsPerPlayer": "Fragen pro Person",
+  "drawing": "Eine Karte wird gezogen…",
+  "cardDrawn": "{name}, deine Karte:",
+  "levelWon": "Schon gewonnen ✓",
+  "progress": "Fortschritt",
+  "yourLevel": "Stufe: {level}",
+  "pointsTotal": "{n} Pkt.",
+  "questionOf": "Frage {n} von {total}"
 }

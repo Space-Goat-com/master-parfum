@@ -42,9 +42,9 @@
   ],
   "uiFallbackLanguage": "en",
   "rules": [
+    "rules/master.json",
     "rules/classic.json",
     "rules/sprint.json",
-    "rules/master.json",
     "rules/discovery.json"
   ],
   "decks": {

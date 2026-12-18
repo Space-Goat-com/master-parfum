@@ -12,8 +12,8 @@ One phone, several players or teams, passed around the table. Plain HTML, CSS an
 
 1. **Setup:** names of players or teams (1 to 12), a game mode, and a "I have the Deluxe box" switch.
 2. **Hand-off:** "Pass the phone to Ana". Nothing from the previous turn is visible until Ana taps "I'm Ana, let's go".
-3. **Board:** the 4 quiz categories (plus "À vos nez !" and "Create a perfume" with the Deluxe box), each with the player's gauge.
-4. **Level:** Amateur +1, Connoisseur +2, Expert +3 (the prototype's moods: "Même pas peur !", "Je gère !", "Chiche ?").
+3. **Card:** depending on the mode, the category is drawn at random (Master Parfums, Classic, Sprint) or chosen on the board (Discovery).
+4. **Level:** Amateur +1, Connoisseur +2, Expert +3 (the prototype's moods: "Même pas peur !", "Je gère !", "Chiche ?"). In Classic each player picks their level once, on the setup screen.
 5. **Card** with a timer. The player taps a choice (and can change their mind), then **Validate**. The result says right or wrong, marks the right answer and shows the “Did you know?” fact from the printed answer card. Open questions (riddles such as “Je suis…”, or “name this perfume”) are answered out loud: **Show the answer**, then the table taps Right or Wrong.
 6. **End:** ranking, winner, play again with the same players.
 
@@ -87,7 +87,9 @@ Copy a file in `rules/`, give it a new `id`, and list it in `app.config.json →
 | `players.min` / `max` | number of players or teams |
 | `players.shuffleOrder` | random order of play |
 | `turn.category` | `"choose"` or `"random"` |
-| `turn.level` | `"choose"` or `"random"` |
+| `turn.randomFrom` | with a random category: `"goal"` draws only the 4 quiz categories, `"all"` also the Deluxe cards |
+| `turn.preferOpen` | with a random category: never draw a category the player has already completed |
+| `turn.level` | `"choose"`, `"random"`, or `"perPlayer"` (each player picks a level on the setup screen and keeps it) |
 | `turn.extraTurnOnCorrect`, `maxExtraTurns` | play again after a right answer, up to N times in a row |
 | `timer` | `null` (no timer), a number of seconds, or per level / card type: `{ "l1": 30, "smell_challenge": 60, "default": 45 }` |
 | `scoring.pointsByLevel` | `"fromContent"` (bank: 1/2/3) or `{ "l1": 1, "l2": 3, "l3": 5 }` |
@@ -95,10 +97,20 @@ Copy a file in `rules/`, give it a new `id`, and list it in `app.config.json →
 | `scoring.wrong`, `scoring.timeout` | points for a wrong answer or a timeout (can be negative; scores never go below 0) |
 | `scoring.capPerTile` | maximum points per gauge; a full gauge is closed for that player |
 | `deck.whenEmpty` | `"reshuffle"` to deal cards again once all have been played |
-| `end` | `{ "type": "rounds", "rounds": 5 }`, `{ "type": "allCategoriesReach", "target": 10 }`, `{ "type": "totalReaches", "target": 30 }` or `{ "type": "none" }` |
+| `end` | `{ "type": "rounds", "rounds": 5 }`, `{ "type": "allLevels" }` (a right answer in every category at every level), `{ "type": "allCategoriesReach", "target": 10 }`, `{ "type": "totalReaches", "target": 30 }` or `{ "type": "none" }` |
+| `end.adjustable` | with `rounds`: `{ "min": 1, "max": 20 }` lets players change the number of rounds on the setup screen. `end.label: "question"` says "Question 2 of 3" instead of "Round 2 of 3" |
+| `goal` | the goal line shown under the mode, per language; `{n}` is replaced by the number of rounds or the target |
+| `gauge` | the pie gauge: `"levels"` (one slice per category, one ring per level, a cell fills on the first right answer at that level), `"rings"` (each right answer fills the next ring from the centre, up to `capPerTile`), or leave it out |
 | `showScores` | `false` hides all scores (Discovery mode) |
 
-Modes shipped: **Classic** (choose, 30 s, 5 rounds), **Sprint** (random level, 15 s, 3 rounds), **Master Parfums** (trivia style: replay on a right answer, first to fill 4 gauges of 10 wins), **Discovery** (no timer, no score, end when you like).
+Modes shipped:
+
+- **Master Parfums**: random category, the player chooses the level (1, 2 or 3 points). The first to answer right in each of the 4 categories at each of the 3 levels (12 cells of the pie) wins. Points rank the players if the game is ended early. 30 s.
+- **Classic**: each player picks a level at the start, so players of different ages and levels play together. Random category, the question at the player's level, no extra turn on a right answer. The first with 3 right answers in each of the 4 categories wins. 30 s.
+- **Sprint**: random category (and Deluxe cards), the player chooses the level each time (1, 2 or 3 points). Ends once everyone has answered 3 questions (1 to 20, set on the setup screen). Highest score wins. 15 s.
+- **Discovery**: no timer, no score, choose the category, end when you like.
+
+Every mode with a score shows each player's **pie gauge**: on the hand-off screen, when a card is drawn, after a right answer (the new cell fills in), and in the scores.
 
 ### A new card type
 

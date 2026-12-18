@@ -1,6 +1,6 @@
 {
   "id": "sprint",
-  "order": 2,
+  "order": 3,
   "name": {
     "fr": "Sprint",
     "en": "Sprint",
@@ -9,11 +9,18 @@
     "de": "Sprint"
   },
   "description": {
-    "fr": "Catégorie au choix, niveau tiré au hasard, 15 secondes pour répondre. 3 tours.",
-    "en": "Pick a category, the level is drawn at random, 15 seconds to answer. 3 rounds.",
-    "es": "Elige categoría, el nivel se sortea, 15 segundos para responder. 3 rondas.",
-    "it": "Categoria a scelta, livello estratto a sorte, 15 secondi per rispondere. 3 turni.",
-    "de": "Kategorie frei wählbar, Stufe wird ausgelost, 15 Sekunden zum Antworten. 3 Runden."
+    "fr": "Carte et catégorie au hasard, vous choisissez votre humeur à chaque question : 1 point en Amateur, 2 en Connaisseur, 3 en Expert. 15 secondes pour répondre. La partie s'arrête quand chacun a répondu à ses questions.",
+    "en": "Card and category are drawn at random, you choose your mood for each question: 1 point as Amateur, 2 as Connoisseur, 3 as Expert. 15 seconds to answer. The game ends when everyone has answered their questions.",
+    "es": "Carta y categoría al azar, eliges tu humor en cada pregunta: 1 punto como Aficionado, 2 como Conocedor, 3 como Experto. 15 segundos para responder. La partida acaba cuando todos han respondido sus preguntas.",
+    "it": "Carta e categoria a sorte, scegli il tuo umore a ogni domanda: 1 punto da Amatore, 2 da Intenditore, 3 da Esperto. 15 secondi per rispondere. La partita finisce quando tutti hanno risposto alle loro domande.",
+    "de": "Karte und Kategorie werden ausgelost, du wählst bei jeder Frage deine Laune: 1 Punkt als Amateur, 2 als Kenner, 3 als Experte. 15 Sekunden zum Antworten. Das Spiel endet, wenn alle ihre Fragen beantwortet haben."
+  },
+  "goal": {
+    "fr": "{n} questions par joueur, le plus haut score gagne.",
+    "en": "{n} questions per player, highest score wins.",
+    "es": "{n} preguntas por jugador, gana la puntuación más alta.",
+    "it": "{n} domande per giocatore, vince il punteggio più alto.",
+    "de": "{n} Fragen pro Person, die höchste Punktzahl gewinnt."
   },
   "players": {
     "min": 1,
@@ -21,8 +28,10 @@
     "shuffleOrder": true
   },
   "turn": {
-    "category": "choose",
-    "level": "random",
+    "category": "random",
+    "randomFrom": "all",
+    "preferOpen": false,
+    "level": "choose",
     "extraTurnOnCorrect": false,
     "maxExtraTurns": 0
   },
@@ -46,7 +55,13 @@
   },
   "end": {
     "type": "rounds",
-    "rounds": 3
+    "rounds": 3,
+    "adjustable": {
+      "min": 1,
+      "max": 20
+    },
+    "label": "question"
   },
+  "gauge": "levels",
   "showScores": true
 }
