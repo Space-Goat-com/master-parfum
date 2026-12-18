@@ -171,22 +171,59 @@
     vibrate(s.vibrate);
     var c = engine();
     if (!c) return;
-    if (c.state === 'suspended') c.resume();
+    if (c.state !== 'running') { unlock(); c.resume(); }
     try {
       var t0 = c.currentTime + 0.01 + (delay || 0);
       s.notes.forEach(function (n) { note(n, t0); });
     } catch (e) { /* audio is a bonus, never break the game */ }
   }
 
-  // Unlock audio on the first touch (iOS and Chrome start it suspended).
-  function unlock() {
-    var c = on && engine();
-    if (c && c.state === 'suspended') c.resume();
+  /*
+   * Unlocking. Browsers keep audio off until a tap, and iPhones also mute web
+   * audio when the side switch is on silent. So, on each tap until it works:
+   *  - ask for "playback" audio (Safari 17+), which plays like a video does;
+   *  - on older iPhones, play a tiny silent <audio> clip, which does the same;
+   *  - resume the audio engine and play one silent sample through it.
+   * Only taps, clicks and keys count as a user gesture on iOS (touchstart
+   * and pointerdown do not), so all of them are listened to.
+   */
+  var unlocked = false, htmlAudio = null;
+  function silentWav() {
+    // 0.05 s of silence, 8 kHz mono 8-bit PCM.
+    var n = 400, b = new Uint8Array(44 + n), v = new DataView(b.buffer);
+    var w = function (o, str) { for (var i = 0; i < str.length; i++) b[o + i] = str.charCodeAt(i); };
+    w(0, 'RIFF'); v.setUint32(4, 36 + n, true); w(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true);
+    v.setUint16(22, 1, true); v.setUint32(24, 8000, true); v.setUint32(28, 8000, true); v.setUint16(32, 1, true);
+    v.setUint16(34, 8, true); w(36, 'data'); v.setUint32(40, n, true);
+    for (var i = 0; i < n; i++) b[44 + i] = 128;
+    return URL.createObjectURL(new Blob([b], { type: 'audio/wav' }));
   }
-  ['pointerdown', 'touchstart', 'keydown'].forEach(function (ev) { window.addEventListener(ev, unlock, { capture: true, passive: true }); });
+  function unlock() {
+    if (!on || unlocked) return;
+    try {
+      if (navigator.audioSession) navigator.audioSession.type = 'playback';
+      else if (!htmlAudio && window.Audio && /iP(hone|ad|od)|Macintosh/.test(navigator.userAgent) && 'ontouchend' in document) {
+        htmlAudio = new Audio(silentWav());
+        htmlAudio.setAttribute('playsinline', '');
+        var pr = htmlAudio.play(); if (pr && pr.catch) pr.catch(function () { htmlAudio = null; });
+      }
+    } catch (e) { /* best effort */ }
+    var c = engine();
+    if (!c) return;
+    if (c.state !== 'running') c.resume();
+    try {
+      var src = c.createBufferSource(); src.buffer = c.createBuffer(1, 1, 22050);
+      src.connect(c.destination); src.start(0);
+    } catch (e) { /* ignore */ }
+    if (c.state === 'running') unlocked = true;
+  }
+  ['touchend', 'click', 'keydown', 'pointerup'].forEach(function (ev) { window.addEventListener(ev, unlock, { capture: true, passive: true }); });
+  // Coming back to the app (phone call, other app): the engine may be paused.
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) unlocked = false; });
 
   function setEnabled(v) {
     on = !!v;
+    unlocked = false;
     try { localStorage.setItem(KEY, on ? 'on' : 'off'); } catch (e) { /* private mode */ }
     if (on) play('pick');
   }
