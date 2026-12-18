@@ -8,7 +8,9 @@
  *   - item              bullet list (consecutive lines)
  *   > quote             quotation (for example the brain's "Je sens…")
  *   | a | b | c |       table row; the first row is the header
- *   [[image:key]]       picture listed in the chapter's "images" map
+ *   [[image:key]]       picture listed in the chapter's "images" map; its
+ *                       optional "labels" are written over it, so a diagram's
+ *                       words are translated like any other text
  *   [[widget:name]]     a block drawn by the app (for example the facet pyramid)
  *   **bold**  *italic*  inline emphasis
  *
@@ -25,8 +27,23 @@
   }
 
   /**
+   * A picture, with its labels drawn as text over it. Labels are kept out of
+   * the image file so they can be translated: each one is placed at x/y, in %
+   * of the picture's width and height. align "end" puts the end of the text
+   * at x (a label on the left of a leader line), "start" puts its start there.
+   */
+  function figure(im) {
+    var labels = (im.labels || []).filter(function (l) { return l && l.text; });
+    return '<figure class="b-fig' + (labels.length ? ' labelled' : '') + '"><div class="b-fig-in"><img src="' + esc(im.src) + '" alt="' + esc(im.alt || '') + '" loading="lazy">' +
+      labels.map(function (l) {
+        var side = l.align === 'end' ? 'right:' + (100 - l.x) + '%' : 'left:' + l.x + '%';
+        return '<span class="b-label' + (l.strong ? ' strong' : '') + (l.align === 'end' ? ' end' : '') + '" style="' + side + ';top:' + l.y + '%" aria-hidden="true">' + esc(l.text) + '</span>';
+      }).join('') + '</div></figure>';
+  }
+
+  /**
    * @param {string} text   the markup
-   * @param {function} image  key → { src, alt } or null
+   * @param {function} image  key → { src, alt, labels: [{ x, y, align, strong, text }] } or null
    * @param {object} widgets  name → function returning HTML, for [[widget:name]]
    */
   function render(text, image, widgets) {
@@ -37,7 +54,7 @@
       var first = lines[0], m;
       if ((m = /^\[\[image:([\w-]+)\]\]$/.exec(first)) && lines.length === 1) {
         var im = image && image(m[1]);
-        return im ? '<figure class="b-fig"><img src="' + esc(im.src) + '" alt="' + esc(im.alt || '') + '" loading="lazy"></figure>' : '';
+        return im ? figure(im) : '';
       }
       if ((m = /^\[\[widget:([\w-]+)\]\]$/.exec(first)) && lines.length === 1) {
         return widgets && widgets[m[1]] ? widgets[m[1]]() : '';
@@ -72,5 +89,5 @@
       '<path d="' + band[level] + '" fill="currentColor"/></svg>';
   }
 
-  MP.booklet = { render: render, inline: inline, pyramidIcon: pyramidIcon };
+  MP.booklet = { render: render, figure: figure, inline: inline, pyramidIcon: pyramidIcon };
 })(window.MP = window.MP || {});
