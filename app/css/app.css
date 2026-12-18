@@ -31,6 +31,11 @@ p { margin: .4em 0 .8em; }
 .stripe { height: 5px; border-radius: 5px; margin: 12px 0 8px;
   background: linear-gradient(90deg, #e61370 25%, #3995d1 25% 50%, #f7a709 50% 75%, #96c22c 75%); }
 main { flex: 1; }
+.mode-bar { margin: 0 0 4px; font-size: 13px; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
+.mode-bar strong { color: var(--ink); font-weight: 600; }
+.start-bar { position: sticky; bottom: 0; z-index: 5; margin: 0 -16px; padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+  background: linear-gradient(rgba(255, 250, 243, 0), rgba(255, 250, 243, .96) 30%); }
+.btn.start small { display: block; font-size: 13px; font-weight: normal; opacity: .8; margin-top: 2px; }
 .foot { text-align: center; margin-top: 28px; font-size: 12px; color: var(--muted); }
 .foot img { width: 90px; margin-top: 6px; opacity: .8; }
 

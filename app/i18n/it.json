@@ -135,5 +135,8 @@
   "yourLevel": "Livello: {level}",
   "pointsTotal": "{n} pt",
   "questionOf": "Domanda {n} di {total}",
-  "readAloud": "{reader} legge ad alta voce la domanda e le risposte, {name} risponde."
+  "readAloud": "{reader} legge ad alta voce la domanda e le risposte, {name} risponde.",
+  "playerOne": "1 giocatore",
+  "playersMany": "{n} giocatori",
+  "questionsEach": "{n} domande a testa"
 }
