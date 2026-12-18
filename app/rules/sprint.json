@@ -8,6 +8,13 @@
     "it": "Sprint",
     "de": "Sprint"
   },
+  "short": {
+    "fr": "{n} questions chacun, le plus de points gagne.",
+    "en": "{n} questions each, most points wins.",
+    "es": "{n} preguntas cada uno, gana quien más puntos tenga.",
+    "it": "{n} domande a testa, vince chi fa più punti.",
+    "de": "Je {n} Fragen, die meisten Punkte gewinnen."
+  },
   "description": {
     "fr": "Carte et catégorie au hasard, vous choisissez votre humeur à chaque question : 1 point en Amateur, 2 en Connaisseur, 3 en Expert. 15 secondes pour répondre. La partie s'arrête quand chacun a répondu à ses questions.",
     "en": "Card and category are drawn at random, you choose your mood for each question: 1 point as Amateur, 2 as Connoisseur, 3 as Expert. 15 seconds to answer. The game ends when everyone has answered their questions.",

@@ -19,7 +19,7 @@
   function load() { try { return JSON.parse(localStorage.getItem(storageKey()) || '{}'); } catch (e) { return {}; } }
   function save() {
     try {
-      localStorage.setItem(storageKey(), JSON.stringify({ lang: app.lang, draft: app.draft,
+      localStorage.setItem(storageKey(), JSON.stringify({ lang: app.lang, draft: app.draft, last: app.last,
         game: app.game && app.game.phase !== 'over' ? app.game : null }));
     } catch (e) { /* private mode: play without saving */ }
   }
@@ -193,6 +193,7 @@
       scores: function () { app.overlay = scoresSheet(); render(); },
       menu: function () { app.endArmed = false; app.overlay = menuSheet(); render(); },
       closeOverlay: function () { app.overlay = null; render(); },
+      pickMode: function (id) { app.draft.ruleId = id; app.overlay = null; save(); render(); },
       sound: function (a, el) {
         var v = !MP.sound.enabled();
         MP.sound.setEnabled(v);
@@ -211,8 +212,17 @@
   }
 
   /* ---------------- screens ---------------- */
+  /** The last game's setup, if its mode still exists. */
+  function lastSetup() {
+    var l = app.last;
+    if (!l || !l.players || !l.players.length) return null;
+    var rule = app.content.rules.filter(function (r) { return r.id === l.ruleId; })[0];
+    return rule ? { rule: rule, names: l.players.map(function (p) { return p.name; }).join(', ') } : null;
+  }
+
   function homeScreen() {
     var saved = app.game && app.game.phase !== 'over' ? app.game : null;
+    var last = lastSetup();
     var cov = app.content.coverage(app.lang, true);
     return '<section class="hero">' +
       '<p class="kicker">' + esc(t('tagline')) + '</p>' +
@@ -220,7 +230,9 @@
       '<p>' + esc(t('heroText')) + '</p>' +
       (saved ? '<button class="btn primary" data-action="resume">' + esc(t('resume')) +
         '<small>' + esc(t('resumeHint', { mode: c(saved.rules.name), n: saved.players.length, round: saved.round })) + '</small></button>' : '') +
-      '<button class="btn ' + (saved ? '' : 'primary') + '" data-action="setup">' + esc(t('play')) + '</button>' +
+      (!saved && last ? '<button class="btn primary" data-action="replay">' + esc(t('replay')) +
+        '<small>' + esc(c(last.rule.name) + ' · ' + last.names) + '</small></button>' : '') +
+      '<button class="btn ' + (saved || last ? '' : 'primary') + '" data-action="setup">' + esc(t('play')) + '</button>' +
       '<button class="btn" data-action="howTo">' + esc(t('howToPlay')) + '</button>' +
       '<button class="btn" data-action="booklet">' + esc(t('bookletTitle')) + '</button>' +
       '<button class="btn" data-action="facets">' + esc(t('facets')) + '</button>' +
@@ -243,20 +255,23 @@
         esc(t('playerPlaceholder', { n: i + 1 })) + '" autocomplete="off">' + lvSel +
         (d.players.length > 1 ? '<button class="icon" data-action="removePlayer" data-arg="' + i + '" aria-label="' + esc(t('removePlayer')) + '">×</button>' : '') + '</div>';
     }).join('');
+    // Step 1, the mode: compact tiles (name + a few words); ⓘ opens the full rules.
     var modes = app.content.rules.map(function (r) {
-      var goal = goalText(r, r.end.adjustable ? (d.rounds || {})[r.id] : null);
-      return '<button class="mode' + (r.id === rule.id ? ' selected' : '') + '" data-action="mode" data-arg="' + esc(r.id) + '">' +
-        '<strong>' + esc(c(r.name)) + '</strong><span>' + esc(c(r.description)) + '</span><em>' + esc(goal) + '</em></button>';
+      var sel = r.id === rule.id;
+      return '<div class="mode' + (sel ? ' selected' : '') + '"><button class="mode-pick" data-action="mode" data-arg="' + esc(r.id) + '" aria-pressed="' + sel + '">' +
+        '<strong>' + esc(c(r.name)) + '</strong><span>' + esc(modeShort(r)) + '</span></button>' +
+        '<button class="mode-info" data-action="modeInfo" data-arg="' + esc(r.id) + '" aria-label="' + esc(t('modeRules', { mode: c(r.name) })) + '">i</button></div>';
     }).join('');
+    // Step 2, the players: what is asked depends on the mode.
     return '<h2>' + esc(t('setupTitle')) + '</h2>' +
-      '<section class="card"><p class="hint">' + esc(t('playersHint')) + '</p>' + players +
-      (d.players.length < rule.players.max ? '<button class="btn ghost" data-action="addPlayer">+ ' + esc(t('addPlayer')) + '</button>' : '') +
-      (perPlayer ? '<p class="hint">' + esc(t('playerLevelHint')) + '</p>' : '') +
-      '</section>' +
-      '<h3>' + esc(t('modeLabel')) + '</h3><div class="modes">' + modes + '</div>' +
+      '<h3 class="step"><span>1</span>' + esc(t('modeLabel')) + '</h3><div class="modes">' + modes + '</div>' +
       (rule.end.adjustable ? '<section class="card stepper"><strong>' + esc(t('questionsPerPlayer')) + '</strong>' +
         '<button class="icon" data-action="rounds" data-arg="-1" aria-label="−">−</button><output>' + roundsFor(rule) + '</output>' +
         '<button class="icon" data-action="rounds" data-arg="1" aria-label="+">+</button></section>' : '') +
+      '<h3 class="step"><span>2</span>' + esc(t('playersLabel')) + '</h3>' +
+      '<section class="card"><p class="hint">' + esc(t('playersHint')) + (perPlayer ? ' ' + esc(t('playerLevelHint')) : '') + '</p>' + players +
+      (d.players.length < rule.players.max ? '<button class="btn ghost" data-action="addPlayer">+ ' + esc(t('addPlayer')) + '</button>' : '') +
+      '</section>' +
       '<section class="card toggles">' +
       '<label class="toggle"><input type="checkbox" id="deluxe"' + (d.deluxe ? ' checked' : '') + '><span><strong>' + esc(t('deluxeLabel')) + '</strong><small>' + esc(t('deluxeHint')) + '</small></span></label>' +
       (cov.done < cov.total ? '<label class="toggle"><input type="checkbox" id="onlyTr"' + (d.onlyTranslated ? ' checked' : '') + '><span><strong>' +
@@ -267,6 +282,18 @@
       // Pinned to the bottom of the screen, so it never scrolls away; it recaps the choices.
       '<div class="start-bar"><button class="btn primary start" data-action="start">' + esc(t('startGame')) +
       '<small id="startSummary">' + esc(setupSummary()) + '</small></button></div>';
+  }
+
+  /** The few words on a mode tile: rules.short, {n} = questions per player. */
+  function modeShort(r) {
+    var n = r.end.type === 'rounds' ? (r.end.adjustable ? roundsFor(r) : r.end.rounds) : r.end.target;
+    return (r.short ? c(r.short) : c(r.description)).replace('{n}', n);
+  }
+  function modeSheet(r) {
+    return '<p class="kicker">' + esc(t('modeLabel')) + '</p><h2>' + esc(c(r.name)) + '</h2><p>' + esc(c(r.description)) + '</p>' +
+      '<p class="hint">' + esc(goalText(r, r.end.adjustable ? roundsFor(r) : null)) + '</p>' +
+      '<button class="btn primary" data-action="pickMode" data-arg="' + esc(r.id) + '">' + esc(t('chooseMode', { mode: c(r.name) })) + '</button>' +
+      '<button class="btn ghost" data-action="closeOverlay">' + esc(t('back')) + '</button>';
   }
 
   /** "3 players · Classic · Deluxe" under the start button. */
@@ -312,6 +339,7 @@
         save(); render();
       },
       mode: function (id) { d.ruleId = id; save(); render(); },
+      modeInfo: function (id) { app.overlay = modeSheet(ruleById(id)); render(); },
       start: startGame
     });
   }
@@ -329,11 +357,21 @@
     var opts = { rounds: rule.end.adjustable ? roundsFor(rule) : null, lang: app.lang, deluxe: d.deluxe, onlyTranslated: !!d.onlyTranslated && app.content.coverage(app.lang, d.deluxe).done < app.content.coverage(app.lang, d.deluxe).total };
     var tiles = app.content.tiles(opts);
     if (!tiles.length) { errEl.textContent = t('noCards'); return; }
-    if (rule.players.shuffleOrder) names = E.shuffle(names);
-    app.game = E.createGame({ rules: rule, players: names, tiles: tiles, levelPoints: app.content.levelPoints(), options: opts, now: Date.now() });
+    launch(rule, names, opts);
+  }
+
+  /** Start a game and remember its mode, players and options for "Play again" on the home screen. */
+  function launch(rule, players, opts) {
+    var tiles = app.content.tiles(opts);
+    if (!tiles.length) return false;
+    app.last = { ruleId: rule.id, players: players, options: opts };
+    app.game = E.createGame({ rules: rule, players: rule.players.shuffleOrder ? E.shuffle(players) : players, tiles: tiles,
+      levelPoints: app.content.levelPoints(), options: opts, now: Date.now() });
     app.screen = 'game';
+    app.overlay = null;
     save();
     render();
+    return true;
   }
 
   function rulesScreen() {
@@ -738,6 +776,12 @@
     var main = $('#screen', root);
     on(main, {
       resume: function () { app.screen = 'game'; render(); },
+      replay: function () {
+        var l = app.last, rule = ruleById(l.ruleId);
+        var opts = {}; Object.keys(l.options || {}).forEach(function (k) { opts[k] = l.options[k]; });
+        opts.lang = app.lang;
+        if (!launch(rule, l.players, opts)) { app.screen = 'setup'; render(); }
+      },
       setup: function () { app.screen = 'setup'; render(); },
       facets: function () { location.hash = '#/facets'; },
       booklet: function () { location.hash = '#/booklet'; }
@@ -762,6 +806,7 @@
     MP.content.load(configPath).then(function (content) {
       app.content = content;
       var saved = load();
+      app.last = saved.last || null;
       app.draft = saved.draft || { players: ['', ''], ruleId: content.rules[0].id, deluxe: false, onlyTranslated: false };
       app.game = saved.game && saved.game.v === 1 ? saved.game : null;
       app.lang = pickStartLanguage(saved);

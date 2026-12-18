@@ -17,7 +17,7 @@
   "scores": "Scores",
   "soundOn": "Turn sound on",
   "soundOff": "Turn sound off",
-  "setupTitle": "Who is playing?",
+  "setupTitle": "New game",
   "playersHint": "Players or teams, in any order. Leave a single name to play solo.",
   "playerPlaceholder": "Player or team {n}",
   "addPlayer": "Add a player",
@@ -138,5 +138,9 @@
   "readAloud": "{reader} reads the question and the choices out loud, {name} answers.",
   "playerOne": "1 player",
   "playersMany": "{n} players",
-  "questionsEach": "{n} questions each"
+  "questionsEach": "{n} questions each",
+  "playersLabel": "Who is playing?",
+  "modeRules": "{mode} rules",
+  "chooseMode": "Play {mode}",
+  "replay": "Play again"
 }

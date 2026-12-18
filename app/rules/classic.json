@@ -8,6 +8,13 @@
     "it": "Classica",
     "de": "Klassisch"
   },
+  "short": {
+    "fr": "Chacun son niveau. 3 bonnes réponses par catégorie.",
+    "en": "Everyone at their own level. 3 right answers per category.",
+    "es": "Cada uno a su nivel. 3 aciertos por categoría.",
+    "it": "Ognuno al suo livello. 3 risposte giuste per categoria.",
+    "de": "Jeder auf seiner Stufe. 3 richtige Antworten pro Kategorie."
+  },
   "description": {
     "fr": "Chacun choisit son niveau au début de la partie : petits et grands, novices et experts jouent ensemble. La carte est tirée au hasard et on lit la question de votre niveau. Une bonne réponse ne fait pas rejouer. Le premier à répondre juste 3 fois dans chacune des 4 catégories gagne.",
     "en": "Everyone picks their level at the start, so young and old, beginners and experts play together. The card is drawn at random and you get the question at your level. A right answer does not earn another turn. The first to answer right 3 times in each of the 4 categories wins.",

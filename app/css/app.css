@@ -66,12 +66,17 @@ main { flex: 1; }
 /* setup */
 .player-row { display: flex; gap: 8px; margin: 8px 0; }
 .player-row input { flex: 1; min-width: 0; font: inherit; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; background: #fff; color: var(--ink); }
-.modes { display: grid; gap: 10px; }
-.mode { text-align: left; font: inherit; color: inherit; background: var(--card); border: 2px solid var(--line); border-radius: 16px; padding: 14px 16px; cursor: pointer; }
-.mode strong { display: block; font-size: 17px; }
-.mode span { display: block; font-size: 14px; color: var(--muted); margin: 2px 0 6px; }
-.mode em { font-style: normal; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.modes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.mode { position: relative; background: var(--card); border: 2px solid var(--line); border-radius: 16px; }
+.mode-pick { display: block; width: 100%; height: 100%; text-align: left; font: inherit; color: inherit; background: none; border: 0; padding: 12px 36px 12px 14px; cursor: pointer; border-radius: 14px; }
+.mode-pick strong { display: block; font-size: 16px; line-height: 1.25; }
+.mode-pick span { display: block; font-size: 13px; line-height: 1.35; color: var(--muted); margin-top: 4px; }
+.mode-info { position: absolute; top: 8px; right: 8px; width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--line); background: var(--paper);
+  font: italic 600 14px/1 var(--serif); color: var(--muted); cursor: pointer; padding: 0; }
 .mode.selected { border-color: var(--ink); box-shadow: var(--shadow); }
+.mode.selected .mode-pick strong::before { content: "✓ "; }
+.step { display: flex; align-items: center; gap: 10px; }
+.step span { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--ink); color: #fff; font: 600 14px/1 system-ui, sans-serif; }
 .lvl-pick select { font: inherit; font-size: 14px; height: 100%; border: 1px solid var(--line); border-radius: 12px; padding: 0 8px; background: #fff; color: var(--ink); }
 .stepper { display: flex; align-items: center; gap: 12px; }
 .stepper strong { flex: 1; }

@@ -10,7 +10,7 @@ One phone, several players or teams, passed around the table. Plain HTML, CSS an
 
 ## What a game looks like
 
-1. **Setup:** names of players or teams (1 to 12), a game mode, and a "I have the Deluxe box" switch.
+1. **Setup:** first the game mode (compact tiles, ⓘ for the full rules), then the names of players or teams (1 to 12, with a level each in Classic), then the "I have the Deluxe box" switch. The start button stays pinned at the bottom and recaps the choices. The home screen offers **Play again** with the last mode and players in one tap.
 2. **Hand-off:** nobody reads their own card. The player before in the order holds the phone: "Léo, read the question to Ana". Léo reads the question and the choices out loud and taps Ana's answer. Then Ana takes the phone and reads for the next player. Nothing from the previous turn is visible until the reader taps "Let's go, Ana!".
 3. **Card:** depending on the mode, the category is drawn at random (Master Parfums, Classic, Sprint) or chosen on the board (Discovery).
 4. **Level:** Amateur +1, Connoisseur +2, Expert +3 (the prototype's moods: "Même pas peur !", "Je gère !", "Chiche ?"). In Classic each player picks their level once, on the setup screen.
@@ -99,6 +99,7 @@ Copy a file in `rules/`, give it a new `id`, and list it in `app.config.json →
 | `deck.whenEmpty` | `"reshuffle"` to deal cards again once all have been played |
 | `end` | `{ "type": "rounds", "rounds": 5 }`, `{ "type": "allLevels" }` (a right answer in every category at every level), `{ "type": "allCategoriesReach", "target": 10 }`, `{ "type": "totalReaches", "target": 30 }` or `{ "type": "none" }` |
 | `end.adjustable` | with `rounds`: `{ "min": 1, "max": 20 }` lets players change the number of rounds on the setup screen. `end.label: "question"` says "Question 2 of 3" instead of "Round 2 of 3" |
+| `short` | the few words on the mode's tile on the setup screen, per language; `{n}` is replaced by the number of rounds or the target. The full `description` opens with the ⓘ button |
 | `goal` | the goal line shown under the mode, per language; `{n}` is replaced by the number of rounds or the target |
 | `gauge` | the bottle gauge, one bottle per category in its colour: `"levels"` (bottom third Amateur, middle Connoisseur, top Expert, each filled by a first right answer at that level), `"rings"` (each right answer fills the next third from the bottom, up to `capPerTile`), or leave it out |
 | `showScores` | `false` hides all scores (Discovery mode) |

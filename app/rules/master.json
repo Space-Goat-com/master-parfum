@@ -8,6 +8,13 @@
     "it": "Master Parfums",
     "de": "Master Parfums"
   },
+  "short": {
+    "fr": "Catégorie au hasard, à vous le niveau. Remplissez vos 4 flacons.",
+    "en": "Random category, you pick the level. Fill your 4 bottles.",
+    "es": "Categoría al azar, tú eliges el nivel. Llena tus 4 frascos.",
+    "it": "Categoria a sorte, il livello lo scegli tu. Riempi i tuoi 4 flaconi.",
+    "de": "Zufällige Kategorie, du wählst die Stufe. Fülle deine 4 Flakons."
+  },
   "description": {
     "fr": "La catégorie est tirée au hasard, vous choisissez votre humeur : Amateur (1 pt), Connaisseur (2 pts) ou Expert (3 pts). Le premier à bien répondre dans chaque catégorie à chaque niveau (ses 4 flacons pleins) devient Master Parfums.",
     "en": "The category is drawn at random and you choose your mood: Amateur (1 pt), Connoisseur (2 pts) or Expert (3 pts). The first to answer right in every category at every level (all 4 bottles full) becomes Master Parfums.",

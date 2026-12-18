@@ -8,6 +8,13 @@
     "it": "Scoperta",
     "de": "Entdeckung"
   },
+  "short": {
+    "fr": "Sans chrono ni score, pour apprendre.",
+    "en": "No timer, no score, just learning.",
+    "es": "Sin cronómetro ni puntos, para aprender.",
+    "it": "Niente timer né punti, per imparare.",
+    "de": "Ohne Timer und Punkte, zum Lernen."
+  },
   "description": {
     "fr": "Sans chrono ni score : on joue pour apprendre, à son rythme. Idéal en formation.",
     "en": "No timer, no score: play to learn at your own pace. Great for training sessions.",
