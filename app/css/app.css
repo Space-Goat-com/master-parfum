@@ -256,6 +256,7 @@ a.facet:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .chapter ul, .facet-page ul { padding-left: 1.2em; }
 .b-fig { margin: 14px 0; }
 .b-fig img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 10px; }
+.b-fig-portrait img { width: 150px; }
 .b-fig-in { position: relative; }
 /* Diagram labels are text over the picture (translated), sized with the picture. */
 .b-fig.labelled .b-fig-in { width: 100%; container-type: inline-size; }

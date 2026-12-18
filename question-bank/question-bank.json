@@ -469,11 +469,20 @@
       {
         "id": "foreword",
         "pages": "4–5",
+        "images": {
+          "anne-laure": {
+            "src": "media/booklet/anne-laure.jpg",
+            "layout": "portrait",
+            "alt": {
+              "fr": "Anne-Laure Hennequin, créatrice de Master Parfums, tenant un éventail de cartes du jeu."
+            }
+          }
+        },
         "title": {
           "fr": "Avant-propos"
         },
         "text": {
-          "fr": "**Redonner au 5ème sens ses lettres de noblesse et plonger dans l’univers du parfum en s’amusant, tel est le but de Master Parfums® : des jeux éducatifs pour tous qui « vous mettent au parfum » tout en stimulant l’odorat et la créativité.**\n\nNous vivons dans un monde sur-parfumé et paradoxalement, l’odorat est le sens le plus sous-utilisé. Pourtant, le parfum, invisible et source d’irrépressibles émotions, intrigue.\n\nOr, les consommateurs noyés sous un flot de nouveautés qui leur paraissent toutes semblables sont aujourd’hui en perte de repères.\n\nEt la formation de ces nombreuses nouveautés auprès des conseillères prend la priorité sur ce qui devrait être la base de leur expertise : la culture du parfum. Ces constats expliquent en partie la montée de la parfumerie alternative dite niche ou confidentielle…\n\nPassionnée de parfums depuis l’enfance, et riche d’une solide expérience de 20 ans dans la formation internationale dans de grandes sociétés de parfumerie, j’aime jongler avec brio et passion avec le monde du parfum, sa culture, ses marques.\n\nAlors je me suis dit, puisque la culture du parfum peine à pénétrer les parfumeries, pourquoi ne pas la livrer directement aux amateurs ?\n\nJe me suis sentie investie d’une mission : simplifier l’éducation du parfum afin d’en promouvoir la culture auprès de tous.\n\nC’est ainsi que j’ai décidé de créer une collection de jeux éducatifs pour les amateurs du parfum, qu’ils soient néophytes ou connaisseurs, passionnés ou pas encore.\n\nIls permettront aux premiers d’apprendre sur la culture du parfum et aux autres de tester leurs connaissances, et peut-être même de les approfondir.\n\nAlors, je vous mets au parfum ? !…\n\n*Anne-Laure Hennequin*"
+          "fr": "**Redonner au 5ème sens ses lettres de noblesse et plonger dans l’univers du parfum en s’amusant, tel est le but de Master Parfums® : des jeux éducatifs pour tous qui « vous mettent au parfum » tout en stimulant l’odorat et la créativité.**\n\n[[image:anne-laure]]\n\nNous vivons dans un monde sur-parfumé et paradoxalement, l’odorat est le sens le plus sous-utilisé. Pourtant, le parfum, invisible et source d’irrépressibles émotions, intrigue.\n\nOr, les consommateurs noyés sous un flot de nouveautés qui leur paraissent toutes semblables sont aujourd’hui en perte de repères.\n\nEt la formation de ces nombreuses nouveautés auprès des conseillères prend la priorité sur ce qui devrait être la base de leur expertise : la culture du parfum. Ces constats expliquent en partie la montée de la parfumerie alternative dite niche ou confidentielle…\n\nPassionnée de parfums depuis l’enfance, et riche d’une solide expérience de 20 ans dans la formation internationale dans de grandes sociétés de parfumerie, j’aime jongler avec brio et passion avec le monde du parfum, sa culture, ses marques.\n\nAlors je me suis dit, puisque la culture du parfum peine à pénétrer les parfumeries, pourquoi ne pas la livrer directement aux amateurs ?\n\nJe me suis sentie investie d’une mission : simplifier l’éducation du parfum afin d’en promouvoir la culture auprès de tous.\n\nC’est ainsi que j’ai décidé de créer une collection de jeux éducatifs pour les amateurs du parfum, qu’ils soient néophytes ou connaisseurs, passionnés ou pas encore.\n\nIls permettront aux premiers d’apprendre sur la culture du parfum et aux autres de tester leurs connaissances, et peut-être même de les approfondir.\n\nAlors, je vous mets au parfum ? !…\n\n*Anne-Laure Hennequin*"
         }
       },
       {

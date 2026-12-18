@@ -497,7 +497,7 @@
     var imgs = ch.images || {};
     var image = function (k) {
       var im = imgs[k];
-      return im ? { src: media(im.src), alt: c(im.alt), labels: (im.labels || []).map(function (l) {
+      return im ? { src: media(im.src), alt: c(im.alt), layout: im.layout, labels: (im.labels || []).map(function (l) {
         return { x: l.x, y: l.y, align: l.align, strong: l.strong, text: c(l.text) };
       }) } : null;
     };

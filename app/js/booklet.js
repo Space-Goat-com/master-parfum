@@ -34,7 +34,7 @@
    */
   function figure(im) {
     var labels = (im.labels || []).filter(function (l) { return l && l.text; });
-    return '<figure class="b-fig' + (labels.length ? ' labelled' : '') + '"><div class="b-fig-in"><img src="' + esc(im.src) + '" alt="' + esc(im.alt || '') + '" loading="lazy">' +
+    return '<figure class="b-fig' + (labels.length ? ' labelled' : '') + (im.layout ? ' b-fig-' + esc(im.layout) : '') + '"><div class="b-fig-in"><img src="' + esc(im.src) + '" alt="' + esc(im.alt || '') + '" loading="lazy">' +
       labels.map(function (l) {
         var side = l.align === 'end' ? 'right:' + (100 - l.x) + '%' : 'left:' + l.x + '%';
         return '<span class="b-label' + (l.strong ? ' strong' : '') + (l.align === 'end' ? ' end' : '') + '" style="' + side + ';top:' + l.y + '%" aria-hidden="true">' + esc(l.text) + '</span>';
@@ -43,7 +43,7 @@
 
   /**
    * @param {string} text   the markup
-   * @param {function} image  key → { src, alt, labels: [{ x, y, align, strong, text }] } or null
+   * @param {function} image  key → { src, alt, layout, labels: [{ x, y, align, strong, text }] } or null
    * @param {object} widgets  name → function returning HTML, for [[widget:name]]
    */
   function render(text, image, widgets) {
