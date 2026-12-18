@@ -15,6 +15,8 @@
   "back": "Indietro",
   "home": "Home",
   "scores": "Punteggi",
+  "soundOn": "Attiva l'audio",
+  "soundOff": "Disattiva l'audio",
   "setupTitle": "Chi gioca?",
   "playersHint": "Giocatori o squadre, in qualsiasi ordine. Lascia un solo nome per giocare da solo.",
   "playerPlaceholder": "Giocatore o squadra {n}",
