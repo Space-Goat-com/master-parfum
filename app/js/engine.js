@@ -18,10 +18,13 @@
   /**
    * Create a new game.
    * opts.rules    rule-set object (from rules/*.json)
-   * opts.players  array of display names, already in play order
+   * opts.players  array of display names, or of { name, level } when each player
+   *               plays at a fixed level (rules.turn.level "perPlayer"), in play order
    * opts.tiles    array of { id, kind: 'category'|'cardType', needsLevel, countsForGoal }
    * opts.levelPoints  { l1: 1, l2: 2, l3: 3 } from the content bank
-   * opts.options  free-form table options (language, deluxe, ...), stored as is
+   * opts.options  free-form table options (language, deluxe, ...), stored as is.
+   *               options.rounds overrides rules.end.rounds when the rule allows it
+   *               (rules.end.adjustable).
    */
   function createGame(opts) {
     var rules = clone(opts.rules);
@@ -29,14 +32,21 @@
     if (rules.scoring && rules.scoring.pointsByLevel && typeof rules.scoring.pointsByLevel === 'object') {
       Object.keys(rules.scoring.pointsByLevel).forEach(function (k) { levelPoints[k] = rules.scoring.pointsByLevel[k]; });
     }
+    var end = rules.end || {};
+    var opt = opts.options || {};
+    if (end.type === 'rounds' && end.adjustable && opt.rounds) {
+      end.rounds = Math.max(end.adjustable.min || 1, Math.min(end.adjustable.max || 99, Number(opt.rounds) || end.rounds));
+    }
     return {
       v: 1,
       rules: rules,
       options: clone(opts.options || {}),
       tiles: clone(opts.tiles),
       levelPoints: levelPoints,
-      players: opts.players.map(function (name, i) {
-        return { id: 'p' + (i + 1), name: name, scores: {}, total: 0, correct: 0, answered: 0 };
+      players: opts.players.map(function (pl, i) {
+        var o = typeof pl === 'string' ? { name: pl } : pl;
+        // scores: points per tile. cells: right answers per tile and level, for the pie gauge.
+        return { id: 'p' + (i + 1), name: o.name, level: o.level || null, scores: {}, cells: {}, total: 0, correct: 0, answered: 0 };
       }),
       turn: 0,
       round: 1,
@@ -68,8 +78,35 @@
     return ctp[current.itemType] != null ? ctp[current.itemType] : 1;
   }
 
+  function levelKeys(state) { return Object.keys(state.levelPoints).sort(); }
+
+  /** Right answers of a player on a tile, at one level (or all levels when level is omitted). */
+  function cellCount(player, tileId, level) {
+    var c = (player.cells || {})[tileId] || {};
+    if (level) return c[level] || 0;
+    return Object.keys(c).reduce(function (n, k) { return n + c[k]; }, 0);
+  }
+
+  /**
+   * True when a player has nothing left to win on a tile:
+   * - end "allLevels": a right answer at every level of that category;
+   * - otherwise, the tile's gauge is full (rules.scoring.capPerTile).
+   */
+  function tileComplete(state, player, tile) {
+    var end = state.rules.end || {};
+    if (end.type === 'allLevels') {
+      return !!tile.countsForGoal && levelKeys(state).every(function (lv) { return cellCount(player, tile.id, lv) > 0; });
+    }
+    var cap = state.rules.scoring && state.rules.scoring.capPerTile;
+    return cap != null && (player.scores[tile.id] || 0) >= cap;
+  }
+
   function goalReached(state, player) {
     var end = state.rules.end || { type: 'none' };
+    if (end.type === 'allLevels') {
+      var goal = state.tiles.filter(function (t) { return t.countsForGoal; });
+      return goal.length > 0 && goal.every(function (t) { return tileComplete(state, player, t); });
+    }
     if (end.type === 'allCategoriesReach') {
       var goalTiles = state.tiles.filter(function (t) { return t.countsForGoal; });
       return goalTiles.length > 0 && goalTiles.every(function (t) { return (player.scores[t.id] || 0) >= end.target; });
@@ -111,6 +148,11 @@
         if (!tile) return prev;
         state.current = { tileId: tile.id, level: null, itemId: null, itemType: null, outcome: null, points: 0 };
         state.phase = tile.needsLevel ? 'chooseLevel' : 'draw';
+        // Each player plays at the level they picked at the start of the game.
+        if (tile.needsLevel && (state.rules.turn || {}).level === 'perPlayer' && p.level && state.levelPoints[p.level]) {
+          state.current.level = p.level;
+          state.phase = 'draw';
+        }
         return state;
       }
 
@@ -150,7 +192,14 @@
         p.scores[tid] = after;
         p.total += gained;
         if (outcome !== 'skipped') p.answered += 1;
-        if (outcome === 'correct') p.correct += 1;
+        if (outcome === 'correct') {
+          p.correct += 1;
+          if (state.current.level) {
+            p.cells = p.cells || {};
+            var cell = p.cells[tid] = p.cells[tid] || {};
+            cell[state.current.level] = (cell[state.current.level] || 0) + 1;
+          }
+        }
         state.current.outcome = outcome;
         state.current.points = gained;
         state.current.answer = action.answer == null ? null : action.answer;
@@ -222,6 +271,22 @@
     return { itemId: it.id, itemType: it.type, reshuffled: reshuffled };
   }
 
+  /**
+   * Draw a tile at random for the current player (rules.turn.category "random").
+   * rules.turn.randomFrom "goal" draws only quiz categories, otherwise every tile.
+   * rules.turn.preferOpen skips the tiles the player has already completed.
+   * playable(tile) lets the caller leave out tiles with no card to play.
+   */
+  function pickRandomTile(state, playable, rng) {
+    var t = state.rules.turn || {}, p = currentPlayer(state);
+    var list = state.tiles.filter(function (x) { return (t.randomFrom !== 'goal' || x.countsForGoal) && (!playable || playable(x)); });
+    if (t.preferOpen) {
+      var open = list.filter(function (x) { return !tileComplete(state, p, x); });
+      if (open.length) list = open;
+    }
+    return list.length ? randomOf(list, rng) : null;
+  }
+
   /** Seconds allowed for the current card, or null for no timer. */
   function timerFor(state) {
     var t = state.rules.timer;
@@ -241,6 +306,10 @@
     tileById: tileById,
     standings: standings,
     goalReached: goalReached,
+    tileComplete: tileComplete,
+    cellCount: cellCount,
+    levelKeys: levelKeys,
+    pickRandomTile: pickRandomTile,
     pickItem: pickItem,
     timerFor: timerFor,
     randomOf: randomOf,

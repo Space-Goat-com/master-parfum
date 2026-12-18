@@ -67,6 +67,11 @@ main { flex: 1; }
 .mode span { display: block; font-size: 14px; color: var(--muted); margin: 2px 0 6px; }
 .mode em { font-style: normal; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
 .mode.selected { border-color: var(--ink); box-shadow: var(--shadow); }
+.lvl-pick select { font: inherit; font-size: 14px; height: 100%; border: 1px solid var(--line); border-radius: 12px; padding: 0 8px; background: #fff; color: var(--ink); }
+.stepper { display: flex; align-items: center; gap: 12px; }
+.stepper strong { flex: 1; }
+.stepper .icon { height: 44px; }
+.stepper output { min-width: 2ch; text-align: center; font-size: 22px; font-weight: 700; }
 .toggle { display: flex; gap: 12px; align-items: flex-start; padding: 8px 0; cursor: pointer; }
 .toggle input { width: 22px; height: 22px; margin-top: 2px; accent-color: var(--ink); flex: none; }
 .toggle small { display: block; color: var(--muted); font-size: 13px; }
@@ -87,10 +92,29 @@ main { flex: 1; }
 .level strong { grid-area: name; font-weight: normal; color: var(--muted); font-size: 14px; }
 .level em { grid-area: pts; align-self: center; font-style: normal; font-weight: 600; }
 .level:disabled { opacity: .4; cursor: default; }
+.level { grid-template-areas: "tag pts" "mood pts" "name pts"; }
+.level .won-tag { grid-area: tag; font-size: 12px; font-weight: 600; color: #4c7d2a; }
+.level.won { background: #f6f3ee; }
+.level.won .mood { color: var(--muted); }
 
 /* handoff */
 .handoff, .over { text-align: center; padding: 32px 20px; }
 .handoff h1 { margin: .1em 0 .6em; word-break: break-word; }
+
+/* pie gauge: one slice per category, one ring per level */
+.pie path { stroke: var(--ink); stroke-width: 1.4; stroke-linejoin: round; transition: fill .4s; }
+.pie path.focus { fill: none; stroke-width: 5; }
+.pie path.fresh { animation: pie-pop .9s ease-out both; transform-origin: 0 0; }
+@keyframes pie-pop { 0% { fill: #fff; } 40% { transform: scale(1.06); } 100% { transform: scale(1); } }
+.pie-wrap { display: flex; justify-content: center; margin: 8px 0; }
+.status { color: var(--muted); margin: 0 0 16px; }
+.drawing { text-align: center; color: var(--muted); padding: 40px 0; font-family: var(--serif); font-size: 20px; }
+.drawn { display: flex; align-items: center; gap: 16px; background: var(--card); border-radius: var(--radius); padding: 14px 16px; box-shadow: var(--shadow);
+  border-left: 6px solid var(--c); margin: 8px 0 4px; }
+.drawn small { display: block; color: var(--muted); }
+.drawn strong { font-family: var(--serif); font-size: 22px; line-height: 1.2; }
+.standings.with-pie li { grid-template-columns: 28px 1fr auto 64px; grid-template-areas: "n name total pie" "n meta meta pie"; align-items: center; }
+.standings .pie-cell { grid-area: pie; display: flex; }
 
 /* question card */
 .qcard { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); border-top: 8px solid var(--c); padding: 18px; margin: 10px 0; }
@@ -157,7 +181,7 @@ main { flex: 1; }
 .sheet { position: fixed; left: 50%; bottom: 0; transform: translateX(-50%); width: min(560px, 100%); max-height: 85vh; overflow: auto; z-index: 11;
   background: var(--paper); border-radius: 22px 22px 0 0; padding: 20px 16px calc(20px + env(safe-area-inset-bottom)); box-shadow: 0 -8px 30px rgba(0,0,0,.2); }
 
-@media (prefers-reduced-motion: reduce) { .timer i { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .timer i { transition: none; } .pie path.fresh { animation: none; } }
 @media (max-width: 360px) { .tiles { grid-template-columns: 1fr; } .logo img { height: 52px; } }
 
 /* Quiz hint (for example "S_A_ _M_R") and open-question answer */

@@ -1,6 +1,6 @@
 {
   "id": "classic",
-  "order": 1,
+  "order": 2,
   "name": {
     "fr": "Classique",
     "en": "Classic",
@@ -9,11 +9,18 @@
     "de": "Klassisch"
   },
   "description": {
-    "fr": "Chacun choisit sa catégorie et son niveau. 5 tours, le plus haut score gagne.",
-    "en": "Everyone picks a category and a level. 5 rounds, highest score wins.",
-    "es": "Cada uno elige categoría y nivel. 5 rondas, gana la puntuación más alta.",
-    "it": "Ognuno sceglie categoria e livello. 5 turni, vince il punteggio più alto.",
-    "de": "Jeder wählt Kategorie und Stufe. 5 Runden, die höchste Punktzahl gewinnt."
+    "fr": "Chacun choisit son niveau au début de la partie : petits et grands, novices et experts jouent ensemble. La carte est tirée au hasard et on lit la question de votre niveau. Une bonne réponse ne fait pas rejouer. Le premier à répondre juste 3 fois dans chacune des 4 catégories gagne.",
+    "en": "Everyone picks their level at the start, so young and old, beginners and experts play together. The card is drawn at random and you get the question at your level. A right answer does not earn another turn. The first to answer right 3 times in each of the 4 categories wins.",
+    "es": "Cada uno elige su nivel al empezar: pequeños y mayores, novatos y expertos juegan juntos. La carta se sortea y se lee la pregunta de tu nivel. Acertar no da otro turno. Gana el primero en acertar 3 veces en cada una de las 4 categorías.",
+    "it": "Ognuno sceglie il proprio livello all'inizio: piccoli e grandi, principianti ed esperti giocano insieme. La carta è estratta a sorte e si legge la domanda del tuo livello. Una risposta giusta non fa rigiocare. Vince il primo che risponde giusto 3 volte in ciascuna delle 4 categorie.",
+    "de": "Jeder wählt zu Beginn seine Stufe: Klein und Groß, Neulinge und Profis spielen zusammen. Die Karte wird ausgelost, gelesen wird die Frage deiner Stufe. Eine richtige Antwort bringt keinen weiteren Zug. Wer zuerst in jeder der 4 Kategorien 3-mal richtig antwortet, gewinnt."
+  },
+  "goal": {
+    "fr": "Objectif : 3 bonnes réponses dans chaque catégorie.",
+    "en": "Goal: 3 right answers in each category.",
+    "es": "Objetivo: 3 aciertos en cada categoría.",
+    "it": "Obiettivo: 3 risposte giuste in ogni categoria.",
+    "de": "Ziel: 3 richtige Antworten in jeder Kategorie."
   },
   "players": {
     "min": 1,
@@ -21,35 +28,39 @@
     "shuffleOrder": true
   },
   "turn": {
-    "category": "choose",
-    "level": "choose",
+    "category": "random",
+    "randomFrom": "goal",
+    "preferOpen": true,
+    "level": "perPlayer",
     "extraTurnOnCorrect": false,
     "maxExtraTurns": 0
   },
   "timer": {
-    "l1": 30,
-    "l2": 30,
-    "l3": 30,
+    "default": 30,
     "smell_challenge": 60,
-    "create_perfume": 180,
-    "default": 45
+    "create_perfume": 180
   },
   "scoring": {
-    "pointsByLevel": "fromContent",
+    "pointsByLevel": {
+      "l1": 1,
+      "l2": 1,
+      "l3": 1
+    },
     "cardTypePoints": {
       "smell_challenge": 2,
       "create_perfume": 3
     },
     "wrong": 0,
     "timeout": 0,
-    "capPerTile": null
+    "capPerTile": 3
   },
   "deck": {
     "whenEmpty": "reshuffle"
   },
   "end": {
-    "type": "rounds",
-    "rounds": 5
+    "type": "allCategoriesReach",
+    "target": 3
   },
+  "gauge": "rings",
   "showScores": true
 }
