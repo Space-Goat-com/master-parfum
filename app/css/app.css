@@ -101,12 +101,19 @@ main { flex: 1; }
 .handoff, .over { text-align: center; padding: 32px 20px; }
 .handoff h1 { margin: .1em 0 .6em; word-break: break-word; }
 
-/* pie gauge: one slice per category, one ring per level */
-.pie path { stroke: var(--ink); stroke-width: 1.4; stroke-linejoin: round; transition: fill .4s; }
-.pie path.focus { fill: none; stroke-width: 5; }
-.pie path.fresh { animation: pie-pop .9s ease-out both; transform-origin: 0 0; }
-@keyframes pie-pop { 0% { fill: #fff; } 40% { transform: scale(1.06); } 100% { transform: scale(1); } }
-.pie-wrap { display: flex; justify-content: center; margin: 8px 0; }
+/* bottle gauge: one bottle per category, filled one third at a time */
+.bottles { display: inline-flex; gap: calc(var(--s, 48px) * .18); align-items: flex-end; }
+.bottle { position: relative; display: inline-block; width: var(--s, 48px); aspect-ratio: 240 / 224; flex: none;
+  -webkit-mask: url(../assets/bottle.png) center / 100% 100% no-repeat; mask: url(../assets/bottle.png) center / 100% 100% no-repeat; }
+.bottle i { position: absolute; left: 0; right: 0; display: block; background: var(--c); }
+.bottle .b-empty { inset: 0; opacity: .25; }
+.bottle .b-third { height: 33.5%; }
+.bottle .t0 { bottom: 0; }
+.bottle .t1 { bottom: 33.3%; }
+.bottle .t2 { bottom: 66.6%; }
+.bottle .fresh { animation: bottle-fill 1s .2s ease-out both; transform-origin: 50% 100%; }
+@keyframes bottle-fill { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+.gauge-wrap { display: flex; justify-content: center; margin: 10px 0; }
 .status { color: var(--muted); margin: 0 0 16px; }
 .read-aloud { margin: 8px 0 0; font-style: italic; font-size: 13px; color: var(--muted); }
 .drawing { text-align: center; color: var(--muted); padding: 40px 0; font-family: var(--serif); font-size: 20px; }
@@ -114,8 +121,8 @@ main { flex: 1; }
   border-left: 6px solid var(--c); margin: 8px 0 4px; }
 .drawn small { display: block; color: var(--muted); }
 .drawn strong { font-family: var(--serif); font-size: 22px; line-height: 1.2; }
-.standings.with-pie li { grid-template-columns: 28px 1fr auto 64px; grid-template-areas: "n name total pie" "n meta meta pie"; align-items: center; }
-.standings .pie-cell { grid-area: pie; display: flex; }
+.standings.with-bottles li { grid-template-areas: "n name total" "n bottles bottles" "n meta meta"; }
+.standings .bottles-cell { grid-area: bottles; display: flex; }
 
 /* question card */
 .qcard { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); border-top: 8px solid var(--c); padding: 18px; margin: 10px 0; }
@@ -182,7 +189,7 @@ main { flex: 1; }
 .sheet { position: fixed; left: 50%; bottom: 0; transform: translateX(-50%); width: min(560px, 100%); max-height: 85vh; overflow: auto; z-index: 11;
   background: var(--paper); border-radius: 22px 22px 0 0; padding: 20px 16px calc(20px + env(safe-area-inset-bottom)); box-shadow: 0 -8px 30px rgba(0,0,0,.2); }
 
-@media (prefers-reduced-motion: reduce) { .timer i { transition: none; } .pie path.fresh { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .timer i { transition: none; } .bottle .fresh { animation: none; } }
 @media (max-width: 360px) { .tiles { grid-template-columns: 1fr; } .logo img { height: 52px; } }
 
 /* Quiz hint (for example "S_A_ _M_R") and open-question answer */
