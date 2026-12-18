@@ -58,50 +58,52 @@
   }
   function levelName(key) { return c(app.content.bank.levels[key].name); }
 
-  /* ---------------- pie gauge ----------------
-   * One slice per quiz category, one ring per level (Amateur in the middle,
-   * Expert outside). rules.gauge "levels": a cell fills once the player has
-   * answered right at that level. rules.gauge "rings": no levels, each right
-   * answer fills the next ring from the centre out (up to capPerTile).
+  /* ---------------- bottle gauge ----------------
+   * One perfume bottle (the Master Parfums logo) per quiz category, in the
+   * category's colour. It starts pale and fills one third at a time.
+   * rules.gauge "levels": bottom third = Amateur, middle = Connoisseur,
+   * top = Expert, each filled by a first right answer at that level.
+   * rules.gauge "rings": each right answer fills the next third from the
+   * bottom (up to capPerTile).
    */
-  function pt(r, a) { return (r * Math.sin(a)).toFixed(2) + ' ' + (-r * Math.cos(a)).toFixed(2); }
-  function sector(r0, r1, a0, a1) {
-    var big = a1 - a0 > Math.PI ? 1 : 0;
-    return 'M' + pt(r1, a0) + 'A' + r1 + ' ' + r1 + ' 0 ' + big + ' 1 ' + pt(r1, a1) +
-      (r0 > 0 ? 'L' + pt(r0, a1) + 'A' + r0 + ' ' + r0 + ' 0 ' + big + ' 0 ' + pt(r0, a0) : 'L0 0') + 'Z';
-  }
-  /** opts.size (px), opts.focus (tile id to outline), opts.fresh (just-won { tileId, ring } to animate). */
-  function pieGauge(g, p, opts) {
-    opts = opts || {};
-    var mode = g.rules.gauge;
-    if (!mode || g.rules.showScores === false) return '';
-    var tiles = g.tiles.filter(function (x) { return x.countsForGoal; });
-    if (tiles.length < 2) return '';
+  function gaugeThirds(g, p, tile) {
     var levels = E.levelKeys(g);
-    var rings = mode === 'rings' ? ((g.rules.scoring || {}).capPerTile || levels.length) : levels.length;
-    var R = 96, step = 2 * Math.PI / tiles.length, out = '', focus = '';
-    tiles.forEach(function (tile, i) {
-      var a0 = i * step, a1 = (i + 1) * step, col = app.content.tileColor(tile), label = app.content.tileLabel(tile, app.L);
-      var total = E.cellCount(p, tile.id);
-      for (var j = 0; j < rings; j++) {
-        var filled = mode === 'rings' ? total > j : E.cellCount(p, tile.id, levels[j]) > 0;
-        var fresh = opts.fresh && opts.fresh.tileId === tile.id && opts.fresh.ring === j;
-        out += '<path d="' + sector(R * j / rings, R * (j + 1) / rings, a0, a1) + '"' + (fresh ? ' class="fresh"' : '') +
-          ' fill="' + (filled ? esc(col) : '#fff') + '"><title>' + esc(label + (mode === 'levels' ? ' · ' + levelName(levels[j]) : ' · ' + (j + 1))) + (filled ? ' ✓' : '') + '</title></path>';
-      }
-      if (opts.focus === tile.id) focus = '<path class="focus" d="' + sector(0, R, a0, a1) + '" style="stroke:' + esc(col) + '"/>';
-    });
-    var size = opts.size || 120;
-    return '<svg class="pie" viewBox="-100 -100 200 200" width="' + size + '" height="' + size + '" role="img" aria-label="' + esc(t('progress')) + '">' +
-      out + focus + '</svg>';
+    if (g.rules.gauge === 'rings') {
+      var n = E.cellCount(p, tile.id), cap = (g.rules.scoring || {}).capPerTile || 3;
+      return [0, 1, 2].map(function (k) { return n * 3 / cap > k; });
+    }
+    return levels.slice(0, 3).map(function (lv) { return E.cellCount(p, tile.id, lv) > 0; });
   }
-  /** The cell that the last right answer filled, if it was empty before. */
+  function bottle(g, p, tile, opts) {
+    opts = opts || {};
+    var col = app.content.tileColor(tile), label = app.content.tileLabel(tile, app.L), levels = E.levelKeys(g);
+    var thirds = gaugeThirds(g, p, tile), n = thirds.filter(Boolean).length;
+    var title = label + ' · ' + (g.rules.gauge === 'levels'
+      ? levels.slice(0, 3).filter(function (lv, k) { return thirds[k]; }).map(levelName).join(', ') || '0/3'
+      : n + '/3');
+    return '<span class="bottle' + (opts.focus ? ' focus' : '') + '" style="--c:' + esc(col) + ';--s:' + (opts.size || 48) + 'px" role="img" aria-label="' + esc(title) + '" title="' + esc(title) + '">' +
+      '<i class="b-empty"></i>' + thirds.map(function (on, k) {
+        var fresh = opts.fresh && opts.fresh.tileId === tile.id && opts.fresh.ring === k;
+        return on ? '<i class="b-third t' + k + (fresh ? ' fresh' : '') + '"></i>' : '';
+      }).join('') + '</span>';
+  }
+  /** opts.size (px), opts.only (one tile id), opts.focus (tile id to stress), opts.fresh (just-won { tileId, ring }). */
+  function bottlesGauge(g, p, opts) {
+    opts = opts || {};
+    if (!g.rules.gauge || g.rules.showScores === false) return '';
+    var tiles = g.tiles.filter(function (x) { return x.countsForGoal && (!opts.only || x.id === opts.only); });
+    if (!tiles.length) return '';
+    return '<span class="bottles" aria-label="' + esc(t('progress')) + '">' + tiles.map(function (tile) {
+      return bottle(g, p, tile, { size: opts.size, focus: opts.focus === tile.id, fresh: opts.fresh });
+    }).join('') + '</span>';
+  }
+  /** The third that the last right answer filled, if it was empty before. */
   function freshCell(g, p) {
     var cur = g.current;
     if (!cur || cur.outcome !== 'correct' || !cur.level || !g.rules.gauge) return null;
     if (g.rules.gauge === 'rings') {
       var n = E.cellCount(p, cur.tileId), cap = (g.rules.scoring || {}).capPerTile || 3;
-      return n <= cap ? { tileId: cur.tileId, ring: n - 1 } : null;
+      return n <= cap ? { tileId: cur.tileId, ring: Math.ceil(n * 3 / cap) - 1 } : null;
     }
     return E.cellCount(p, cur.tileId, cur.level) === 1 ? { tileId: cur.tileId, ring: E.levelKeys(g).indexOf(cur.level) } : null;
   }
@@ -511,7 +513,7 @@
         var drawn = (g.rules.turn || {}).category === 'random';
         return (drawn
           ? '<p class="kicker">' + esc(c(g.rules.name)) + ' · ' + esc(roundLine(g)) + '</p><div class="drawn" style="--c:' + esc(app.content.tileColor(tile)) + '">' +
-            pieGauge(g, p, { size: 96, focus: tile.id }) + '<div><small>' + esc(t('cardDrawn', { name: p.name })) + '</small><strong>' +
+            bottlesGauge(g, p, { size: 72, only: tile.id }) + '<div><small>' + esc(t('cardDrawn', { name: p.name })) + '</small><strong>' +
             esc(app.content.tileLabel(tile, app.L)) + '</strong></div></div>'
           : '<p class="kicker" style="color:' + esc(app.content.tileColor(tile)) + '">' + esc(app.content.tileLabel(tile, app.L)) + '</p>') +
           '<h2>' + esc(t('chooseLevel')) + '</h2><div class="levels">' + levels + '</div>' +
@@ -542,7 +544,7 @@
           ? (cur.points > 0 ? (cur.points === 1 ? t('pointWon') : t('pointsWon', { n: cur.points })) : t('gaugeFull')) : '';
         return '<article class="qcard result is-' + esc(cur.outcome) + '" style="--c:' + esc(app.content.tileColor(tr)) + '">' +
           '<h2>' + esc(t(title)) + '</h2>' + (ptsLine ? '<p class="points">' + esc(ptsLine) + '</p>' : '') +
-          (cur.outcome === 'correct' && tr.countsForGoal ? '<div class="pie-wrap">' + pieGauge(g, p, { size: 110, fresh: freshCell(g, p) }) + '</div>' : '') +
+          (cur.outcome === 'correct' && tr.countsForGoal ? '<div class="gauge-wrap">' + bottlesGauge(g, p, { size: 96, only: cur.tileId, fresh: freshCell(g, p) }) + '</div>' : '') +
           ct.renderResult({ item: item, L: app.L, content: app.content, current: cur }) +
           '</article><button class="btn primary" data-action="next">' + esc(t('continue')) + '</button>';
       }
@@ -559,14 +561,14 @@
    */
   function readerOf(g) { return g.players[(g.turn + g.players.length - 1) % g.players.length]; }
 
-  /** Under the player's name on the hand-off screen: their pie, level and points. */
+  /** Under the player's name on the hand-off screen: their 4 bottles, level and points. */
   function playerStatus(g, p) {
     if (g.rules.showScores === false) return '';
     var bits = [];
     if (p.level && (g.rules.turn || {}).level === 'perPlayer') bits.push(t('yourLevel', { level: levelName(p.level) }));
     if (g.rules.gauge !== 'rings') bits.push(t('pointsTotal', { n: p.total }));
-    var pie = pieGauge(g, p, { size: 120 });
-    return (pie ? '<div class="pie-wrap">' + pie + '</div>' : '') + (bits.length ? '<p class="status">' + esc(bits.join(' · ')) + '</p>' : '');
+    var gauge = bottlesGauge(g, p, { size: 60 });
+    return (gauge ? '<div class="gauge-wrap">' + gauge + '</div>' : '') + (bits.length ? '<p class="status">' + esc(bits.join(' · ')) + '</p>' : '');
   }
 
   function bindGame(root) {
@@ -653,8 +655,8 @@
     var target = goalTarget(g.rules);
     var best = {};
     g.tiles.forEach(function (tile) { best[tile.id] = Math.max.apply(null, g.players.map(function (p) { return p.scores[tile.id] || 0; })); });
-    return '<ol class="standings' + (g.rules.gauge ? ' with-pie' : '') + '">' + E.standings(g).map(function (p) {
-      var pie = pieGauge(g, p, { size: 64 });
+    return '<ol class="standings' + (g.rules.gauge ? ' with-bottles' : '') + '">' + E.standings(g).map(function (p) {
+      var bottles = bottlesGauge(g, p, { size: 30 });
       var gauges = g.tiles.map(function (tile) {
         var s = p.scores[tile.id] || 0, col = app.content.tileColor(tile);
         var scale = target && tile.countsForGoal ? target : best[tile.id];
@@ -663,7 +665,7 @@
           '<i style="width:' + pct + '%"></i></span>';
       }).join('');
       return '<li' + (g.winners && g.winners.indexOf(p.id) >= 0 ? ' class="winner"' : '') + '><span class="name">' + esc(p.name) + '</span>' +
-        '<span class="total">' + p.total + '</span>' + (pie ? '<span class="pie-cell">' + pie + '</span>' : '<span class="gauges">' + gauges + '</span>') +
+        '<span class="total">' + p.total + '</span>' + (bottles ? '<span class="bottles-cell">' + bottles + '</span>' : '<span class="gauges">' + gauges + '</span>') +
         '<small>' + esc(t('rightAnswers', { n: p.correct })) + ' / ' + p.answered + '</small></li>';
     }).join('') + '</ol>';
   }

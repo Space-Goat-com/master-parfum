@@ -100,17 +100,17 @@ Copy a file in `rules/`, give it a new `id`, and list it in `app.config.json →
 | `end` | `{ "type": "rounds", "rounds": 5 }`, `{ "type": "allLevels" }` (a right answer in every category at every level), `{ "type": "allCategoriesReach", "target": 10 }`, `{ "type": "totalReaches", "target": 30 }` or `{ "type": "none" }` |
 | `end.adjustable` | with `rounds`: `{ "min": 1, "max": 20 }` lets players change the number of rounds on the setup screen. `end.label: "question"` says "Question 2 of 3" instead of "Round 2 of 3" |
 | `goal` | the goal line shown under the mode, per language; `{n}` is replaced by the number of rounds or the target |
-| `gauge` | the pie gauge: `"levels"` (one slice per category, one ring per level, a cell fills on the first right answer at that level), `"rings"` (each right answer fills the next ring from the centre, up to `capPerTile`), or leave it out |
+| `gauge` | the bottle gauge, one bottle per category in its colour: `"levels"` (bottom third Amateur, middle Connoisseur, top Expert, each filled by a first right answer at that level), `"rings"` (each right answer fills the next third from the bottom, up to `capPerTile`), or leave it out |
 | `showScores` | `false` hides all scores (Discovery mode) |
 
 Modes shipped:
 
-- **Master Parfums**: random category, the player chooses the level (1, 2 or 3 points). The first to answer right in each of the 4 categories at each of the 3 levels (12 cells of the pie) wins. Points rank the players if the game is ended early. 30 s.
+- **Master Parfums**: random category, the player chooses the level (1, 2 or 3 points). The first to answer right in each of the 4 categories at each of the 3 levels (4 full bottles) wins. Points rank the players if the game is ended early. 30 s.
 - **Classic**: each player picks a level at the start, so players of different ages and levels play together. Random category, the question at the player's level, no extra turn on a right answer. The first with 3 right answers in each of the 4 categories wins. 30 s.
 - **Sprint**: random category (and Deluxe cards), the player chooses the level each time (1, 2 or 3 points). Ends once everyone has answered 3 questions (1 to 20, set on the setup screen). Highest score wins. 15 s.
 - **Discovery**: no timer, no score, choose the category, end when you like.
 
-Every mode with a score shows each player's **pie gauge**: on the hand-off screen, when a card is drawn, after a right answer (the new cell fills in), and in the scores.
+Every mode with a score shows each player's **4 bottles** (the Master Parfums logo, one per category colour). They start pale and fill one third at a time: on the hand-off screen, when a card is drawn, after a right answer (the new third pours in), and in the scores. The mask is `assets/bottle.png`, made from the logo without its centre label.
 
 ### A new card type
 

@@ -9,18 +9,18 @@
     "de": "Master Parfums"
   },
   "description": {
-    "fr": "La catégorie est tirée au hasard, vous choisissez votre humeur : Amateur (1 pt), Connaisseur (2 pts) ou Expert (3 pts). Le premier à bien répondre dans chaque catégorie à chaque niveau (12 cases) devient Master Parfums.",
-    "en": "The category is drawn at random and you choose your mood: Amateur (1 pt), Connoisseur (2 pts) or Expert (3 pts). The first to answer right in every category at every level (12 slices) becomes Master Parfums.",
-    "es": "La categoría se sortea y tú eliges tu humor: Aficionado (1 pt), Conocedor (2 pts) o Experto (3 pts). El primero en acertar en cada categoría y en cada nivel (12 casillas) se convierte en Master Parfums.",
-    "it": "La categoria è estratta a sorte e scegli il tuo umore: Amatore (1 pt), Intenditore (2 pt) o Esperto (3 pt). Il primo a rispondere giusto in ogni categoria a ogni livello (12 caselle) diventa Master Parfums.",
-    "de": "Die Kategorie wird ausgelost, du wählst deine Laune: Amateur (1 Pkt.), Kenner (2 Pkt.) oder Experte (3 Pkt.). Wer zuerst in jeder Kategorie auf jeder Stufe richtig antwortet (12 Felder), wird Master Parfums."
+    "fr": "La catégorie est tirée au hasard, vous choisissez votre humeur : Amateur (1 pt), Connaisseur (2 pts) ou Expert (3 pts). Le premier à bien répondre dans chaque catégorie à chaque niveau (ses 4 flacons pleins) devient Master Parfums.",
+    "en": "The category is drawn at random and you choose your mood: Amateur (1 pt), Connoisseur (2 pts) or Expert (3 pts). The first to answer right in every category at every level (all 4 bottles full) becomes Master Parfums.",
+    "es": "La categoría se sortea y tú eliges tu humor: Aficionado (1 pt), Conocedor (2 pts) o Experto (3 pts). El primero en acertar en cada categoría y en cada nivel (sus 4 frascos llenos) se convierte en Master Parfums.",
+    "it": "La categoria è estratta a sorte e scegli il tuo umore: Amatore (1 pt), Intenditore (2 pt) o Esperto (3 pt). Il primo a rispondere giusto in ogni categoria a ogni livello (i 4 flaconi pieni) diventa Master Parfums.",
+    "de": "Die Kategorie wird ausgelost, du wählst deine Laune: Amateur (1 Pkt.), Kenner (2 Pkt.) oder Experte (3 Pkt.). Wer zuerst in jeder Kategorie auf jeder Stufe richtig antwortet (alle 4 Flakons voll), wird Master Parfums."
   },
   "goal": {
-    "fr": "Objectif : remplir les 12 cases du camembert.",
-    "en": "Goal: fill all 12 slices of the pie.",
-    "es": "Objetivo: llenar las 12 casillas del quesito.",
-    "it": "Obiettivo: riempire le 12 caselle della torta.",
-    "de": "Ziel: alle 12 Felder des Kuchens füllen."
+    "fr": "Objectif : remplir vos 4 flacons, un tiers par niveau.",
+    "en": "Goal: fill your 4 bottles, one third per level.",
+    "es": "Objetivo: llenar tus 4 frascos, un tercio por nivel.",
+    "it": "Obiettivo: riempire i tuoi 4 flaconi, un terzo per livello.",
+    "de": "Ziel: deine 4 Flakons füllen, ein Drittel pro Stufe."
   },
   "players": {
     "min": 1,
