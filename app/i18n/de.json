@@ -32,8 +32,8 @@
   "needPlayers": "Füge mindestens {n} Spieler hinzu.",
   "tooManyPlayers": "Dieser Modus erlaubt höchstens {n} Spieler.",
   "noCards": "Mit diesen Einstellungen ist keine Karte spielbar.",
-  "handoffTitle": "Gib das Handy weiter an",
-  "handoffReady": "Ich bin {name}, los geht's",
+  "handoffTitle": "{reader}, lies die Frage vor für",
+  "handoffReady": "Los geht's, {name}!",
   "round": "Runde {n}",
   "roundOf": "Runde {n} von {total}",
   "yourTurn": "Du bist dran, {name}!",
@@ -86,7 +86,7 @@
   "roundsHint": "{n} Runden",
   "freePlayHint": "Freies Spiel: Beende das Spiel, wann du willst.",
   "rulesTitle": "Spielregeln",
-  "rules1": "Wähle einen Modus, füge die Spieler (oder Teams) hinzu und reiche das Handy am Tisch herum. Wenn du dran bist, verbirgt die App die vorige Antwort, bis du auf „Ich bin …, los geht's“ tippst.",
+  "rules1": "Wähle einen Modus und füge die Spieler (oder Teams) hinzu. Niemand liest die eigene Karte: Der vorige Spieler liest die Frage und die Antworten laut vor und tippt die Antwort desjenigen an, der dran ist. Wer gespielt hat, nimmt das Handy und liest die Frage für den nächsten Spieler vor.",
   "rules2": "Je nach Modus wird die Kategorie ausgelost oder gewählt, und du wählst deine Laune: Amateur (+1), Kenner (+2) oder Experte (+3). Antworte, bevor die Zeit abläuft.",
   "rules3": "Mit der Deluxe-Box erscheinen zwei zusätzliche Felder. Duft-Challenges prüft die App, wenn du Stifte auswählst; offene Challenges und die Parfumkreation bewertet der Tisch.",
   "rules4": "Jeder Modus hat sein Ziel: die 12 Felder deines Kuchens füllen (Master Parfums), 3 richtige Antworten pro Kategorie (Klassisch) oder die meisten Punkte nach einer Anzahl Fragen (Sprint). Der Entdeckungsmodus hat weder Timer noch Punkte.",
@@ -134,5 +134,6 @@
   "progress": "Fortschritt",
   "yourLevel": "Stufe: {level}",
   "pointsTotal": "{n} Pkt.",
-  "questionOf": "Frage {n} von {total}"
+  "questionOf": "Frage {n} von {total}",
+  "readAloud": "{reader} liest Frage und Antworten laut vor, {name} antwortet."
 }

@@ -108,6 +108,7 @@ main { flex: 1; }
 @keyframes pie-pop { 0% { fill: #fff; } 40% { transform: scale(1.06); } 100% { transform: scale(1); } }
 .pie-wrap { display: flex; justify-content: center; margin: 8px 0; }
 .status { color: var(--muted); margin: 0 0 16px; }
+.read-aloud { margin: 8px 0 0; font-style: italic; font-size: 13px; color: var(--muted); }
 .drawing { text-align: center; color: var(--muted); padding: 40px 0; font-family: var(--serif); font-size: 20px; }
 .drawn { display: flex; align-items: center; gap: 16px; background: var(--card); border-radius: var(--radius); padding: 14px 16px; box-shadow: var(--shadow);
   border-left: 6px solid var(--c); margin: 8px 0 4px; }

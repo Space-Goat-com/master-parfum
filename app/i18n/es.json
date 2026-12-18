@@ -32,8 +32,8 @@
   "needPlayers": "Añade al menos {n} jugador.",
   "tooManyPlayers": "Este modo admite {n} jugadores como máximo.",
   "noCards": "No hay ninguna carta jugable con estos ajustes.",
-  "handoffTitle": "Pasa el móvil a",
-  "handoffReady": "Soy {name}, ¡vamos!",
+  "handoffTitle": "{reader}, lee la pregunta a",
+  "handoffReady": "¡Vamos, {name}!",
   "round": "Ronda {n}",
   "roundOf": "Ronda {n} de {total}",
   "yourTurn": "¡Te toca, {name}!",
@@ -86,7 +86,7 @@
   "roundsHint": "{n} rondas",
   "freePlayHint": "Juego libre: terminad cuando queráis.",
   "rulesTitle": "Cómo se juega",
-  "rules1": "Elige un modo, añade a los jugadores (o equipos) y pasad el móvil por la mesa. En cada turno, la app oculta la respuesta anterior hasta que toques «Soy …, ¡vamos!».",
+  "rules1": "Elige un modo y añade a los jugadores (o equipos). No lees tu propia carta: el jugador anterior lee en voz alta la pregunta y las respuestas a quien le toca, y marca su respuesta. Cuando hayas jugado, tomas el móvil y lees la pregunta al siguiente jugador.",
   "rules2": "Según el modo, la categoría se sortea o se elige, y tú eliges tu humor: Aficionado (+1), Conocedor (+2) o Experto (+3). Responde antes de que acabe el tiempo.",
   "rules3": "Con la caja Deluxe aparecen dos casillas más. Los retos olfativos en los que eliges rotuladores los corrige la app; los retos abiertos y la creación de perfume los juzga la mesa.",
   "rules4": "Cada modo tiene su objetivo: llenar las 12 casillas de tu quesito (Master Parfums), 3 aciertos por categoría (Clásico) o el máximo de puntos tras un número de preguntas (Sprint). El modo Descubrimiento no tiene cronómetro ni puntos.",
@@ -134,5 +134,6 @@
   "progress": "Progreso",
   "yourLevel": "Nivel: {level}",
   "pointsTotal": "{n} pts",
-  "questionOf": "Pregunta {n} de {total}"
+  "questionOf": "Pregunta {n} de {total}",
+  "readAloud": "{reader} lee en voz alta la pregunta y las respuestas, {name} responde."
 }

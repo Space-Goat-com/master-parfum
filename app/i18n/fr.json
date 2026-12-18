@@ -32,8 +32,8 @@
   "needPlayers": "Ajoutez au moins {n} joueur.",
   "tooManyPlayers": "Ce mode accepte {n} joueurs au maximum.",
   "noCards": "Aucune carte ne peut être jouée avec ces réglages.",
-  "handoffTitle": "Passez le téléphone à",
-  "handoffReady": "Je suis {name}, c’est parti",
+  "handoffTitle": "{reader}, lisez la question à",
+  "handoffReady": "C’est parti pour {name}",
   "round": "Tour {n}",
   "roundOf": "Tour {n} sur {total}",
   "yourTurn": "À toi, {name} !",
@@ -86,7 +86,7 @@
   "roundsHint": "{n} tours",
   "freePlayHint": "Jeu libre : terminez quand vous voulez.",
   "rulesTitle": "Règles du jeu",
-  "rules1": "Choisissez un mode, ajoutez les joueurs (ou les équipes) et faites passer le téléphone. À chaque tour, l’application cache la réponse précédente jusqu’à ce que vous touchiez « Je suis …, c’est parti ».",
+  "rules1": "Choisissez un mode et ajoutez les joueurs (ou les équipes). Personne ne lit sa propre carte : c’est le joueur précédent qui lit la question et les réponses à voix haute à celui dont c’est le tour, et touche sa réponse. Après avoir joué, vous prenez le téléphone et lisez la question au joueur suivant.",
   "rules2": "Selon le mode, la catégorie est tirée au hasard ou choisie, et vous choisissez votre humeur : Amateur (+1), Connaisseur (+2) ou Expert (+3). Répondez avant la fin du chrono.",
   "rules3": "Avec le coffret Deluxe, deux cases s’ajoutent. Les défis olfactifs avec choix de crayons sont vérifiés par l’application ; les défis ouverts et la création de parfum sont jugés par la table.",
   "rules4": "Chaque mode a son objectif : remplir les 12 cases de votre camembert (Master Parfums), 3 bonnes réponses par catégorie (Classique) ou le plus de points après un nombre de questions (Sprint). Le mode Découverte n'a ni chrono ni score.",
@@ -134,5 +134,6 @@
   "progress": "Progression",
   "yourLevel": "Niveau : {level}",
   "pointsTotal": "{n} pts",
-  "questionOf": "Question {n} sur {total}"
+  "questionOf": "Question {n} sur {total}",
+  "readAloud": "{reader} lit la question et les réponses à voix haute, {name} répond."
 }
