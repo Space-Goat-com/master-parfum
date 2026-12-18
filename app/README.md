@@ -30,6 +30,7 @@ app/
   js/engine.js             game rules as a pure reducer: (state, action) → state. No DOM.
   js/cardtypes.js          how each card type is displayed and checked
   js/content.js            loads the bank, merges translations, picks the text language
+  js/booklet.js            renders booklet texts (paragraphs, headings, lists, tables, pictures)
   js/ui.js                 screens, timer, saving
   i18n/<lang>.json         interface strings (buttons, titles) per language
   content/translations/<lang>.json   card text per language, layered over the question bank
@@ -98,7 +99,7 @@ Register it in a new script with `MP.cardTypes.register({ id, isPlayable, isTran
 - **120 quiz questions are playable**: 4 categories × 10 printed cards × 3 levels, with the questions from the card fronts and the answers and fun facts from the answer cards.
 - The English, Spanish, Italian and German texts (cards and interface) are **machine drafts** and need a native speaker's review before release. The back-office is the place to do it.
 - Deluxe: 15 of the 21 smell challenges are checked by the app (pick the right pen). The other 6, and Create a perfume, are judged by the table, because their answers are in the booklet. Some cards still say "see booklet p.xx". The mystery and temporary anosmia cards are still missing their card faces.
-- **The 12 facets** (home → “Les 12 facettes”): tap a facet to read its page (pen number, booklet page, typical notes, description), with previous/next to browse. The texts are provisional, written for the app (flag `description_draft`), until the booklet pages 24–35 are available; paste the booklet text in the back-office tab “Facets (pens)” and untick “Provisional text”.
+- **The booklet** (home → “Le livret”): the first chapters of the printed booklet (foreword, the 5th sense, the sense of smell, perfume through the ages, how a perfume is built, the olfactory pyramid, pages 4–15) and **the 12 facets**, one page per pen (booklet pages 24–35) with its photo, pyramid level, ingredients, use and words to describe it. Each page has its own address (`#/booklet/smell`, `#/facets/citrus`), so the phone's Back button works. Texts are in the bank (`booklet.chapters`, `facets`) in French, with an English translation; Spanish, Italian and German fall back to English until translated in the back-office (tabs “Facets (pens)” and “Booklet chapters”). Pictures are in `question-bank/media/booklet/`. Chapter texts use a small markup described in `js/booklet.js`.
 - Card photos are cropped from the print files into `question-bank/media/`.
 
 ## Later

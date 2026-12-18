@@ -10,7 +10,7 @@
 
   var app = {
     content: null, L: null, lang: 'en',
-    screen: 'loading', game: null, overlay: null,
+    screen: 'loading', game: null, overlay: null, facetKey: null, chapterId: null,
     draft: null, timer: null, cardHandle: null, endArmed: false
   };
 
@@ -87,10 +87,10 @@
     var sel = $('#lang', root);
     if (sel) sel.addEventListener('change', function () { setLang(sel.value); });
     on(root, {
-      home: function () { app.overlay = null; app.facetKey = null; app.screen = 'home'; render(); },
+      home: function () { app.overlay = null; app.screen = 'home'; render(); },
       scores: function () { app.overlay = scoresSheet(); render(); },
       menu: function () { app.endArmed = false; app.overlay = menuSheet(); render(); },
-      closeOverlay: function () { app.overlay = null; app.facetKey = null; render(); },
+      closeOverlay: function () { app.overlay = null; render(); },
       endGame: function (a, el) {
         if (!app.endArmed) { app.endArmed = true; el.textContent = t('endGameConfirm'); el.classList.add('armed'); return; }
         app.endArmed = false; app.overlay = null; stopTimer(); dispatch({ type: 'END_GAME' });
@@ -111,6 +111,7 @@
         '<small>' + esc(t('resumeHint', { mode: c(saved.rules.name), n: saved.players.length, round: saved.round })) + '</small></button>' : '') +
       '<button class="btn ' + (saved ? '' : 'primary') + '" data-action="setup">' + esc(t('play')) + '</button>' +
       '<button class="btn" data-action="howTo">' + esc(t('howToPlay')) + '</button>' +
+      '<button class="btn" data-action="booklet">' + esc(t('bookletTitle')) + '</button>' +
       '<button class="btn" data-action="facets">' + esc(t('facets')) + '</button>' +
       '</section>' +
       (cov.done < cov.total ? '<p class="note">' + esc(t('coverage', { done: cov.done, total: cov.total, lang: langLabel(app.lang) })) + '</p>' : '');
@@ -190,40 +191,106 @@
       '<button class="btn" data-action="home">' + esc(t('back')) + '</button>';
   }
 
+  /* ---------------- booklet: the 12 facets and the first chapters ----------------
+   * These screens have their own address (#/facets/citrus, #/booklet/smell), so the
+   * phone's Back button works and a page can be shared or bookmarked.
+   */
+  var BOOK_SCREENS = { facets: 1, facet: 1, booklet: 1, chapter: 1 };
+
   function sortedFacetKeys() {
     var f = app.content.bank.facets;
     return Object.keys(f).sort(function (a, b) { return f[a].pen - f[b].pen; });
   }
+  function chapters() { return ((app.content.bank.booklet || {}).chapters) || []; }
+  function chapterById(id) { return chapters().filter(function (ch) { return ch.id === id; })[0]; }
+  function facetColor(k) { return (app.content.config.facetColors || {})[k] || '#999'; }
+  function media(path) { return app.content.mediaUrl(path); }
+  function crumb(href, label) { return '<a class="crumb" href="' + href + '">‹ ' + esc(label) + '</a>'; }
 
   function facetsScreen() {
-    var f = app.content.bank.facets, colors = app.content.config.facetColors || {};
-    return '<h2>' + esc(t('facetsTitle')) + '</h2><p>' + esc(t('facetsText')) + ' ' + esc(t('facetsTap')) + '</p><div class="facets">' +
+    var f = app.content.bank.facets;
+    return crumb('#/booklet', t('bookletTitle')) +
+      '<h2>' + esc(t('facetsTitle')) + '</h2><p>' + esc(t('facetsText')) + ' ' + esc(t('facetsTap')) + '</p><div class="facets">' +
       sortedFacetKeys().map(function (k) {
-        return '<button class="facet" data-action="facet" data-arg="' + esc(k) + '"><span class="pen-dot" style="--c:' + esc(colors[k] || '#999') + '">' + f[k].pen + '</span>' +
-          '<span class="facet-name">' + esc(c(f[k].name)) + '</span><span class="chev" aria-hidden="true">›</span></button>';
-      }).join('') + '</div><button class="btn" data-action="home">' + esc(t('back')) + '</button>';
+        return '<a class="facet" href="#/facets/' + esc(k) + '" style="--c:' + esc(facetColor(k)) + '">' +
+          (f[k].image ? '<img class="facet-thumb" src="' + esc(media(f[k].image)) + '" alt="" loading="lazy">' : '') +
+          '<span class="facet-label"><span class="pen-dot">' + f[k].pen + '</span><span class="facet-name">' + esc(c(f[k].name)) + '</span></span></a>';
+      }).join('') + '</div>' +
+      '<a class="btn" href="#/booklet/pyramid">' + esc(t('seePyramid')) + '</a>' +
+      '<button class="btn ghost" data-action="home">' + esc(t('home')) + '</button>';
   }
 
-  /** Detail of one facet (the booklet page), shown in the bottom sheet. */
-  function facetSheet(key) {
-    var f = app.content.bank.facets[key], keys = sortedFacetKeys(), i = keys.indexOf(key);
-    var col = (app.content.config.facetColors || {})[key] || '#999';
+  function section(label, text) {
+    return text ? '<section class="f-sec"><h3>' + esc(label) + '</h3>' + MP.booklet.render(text) + '</section>' : '';
+  }
+
+  /** One facet = one page of the booklet (p.24 to 35). */
+  function facetScreen() {
+    var key = app.facetKey, f = app.content.bank.facets[key], keys = sortedFacetKeys(), i = keys.indexOf(key);
     var prev = keys[(i + keys.length - 1) % keys.length], next = keys[(i + 1) % keys.length];
-    var paras = String(c(f.description) || '').split(/\n\s*\n/).filter(function (x) { return x.trim(); });
-    var nav = function (k, cls, arrow) {
+    var nav = function (k, cls) {
       var o = app.content.bank.facets[k];
-      return '<button class="btn ghost ' + cls + '" data-action="facet" data-arg="' + esc(k) + '">' +
-        (cls === 'prev' ? arrow + ' ' : '') + '<span class="pen-dot" style="--c:' + esc((app.content.config.facetColors || {})[k] || '#999') + '">' + o.pen + '</span> ' +
-        esc(c(o.name)) + (cls === 'next' ? ' ' + arrow : '') + '</button>';
+      return '<a class="btn ghost ' + cls + '" href="#/facets/' + esc(k) + '">' + (cls === 'prev' ? '‹ ' : '') +
+        '<span class="pen-dot" style="--c:' + esc(facetColor(k)) + '">' + o.pen + '</span> ' + esc(c(o.name)) + (cls === 'next' ? ' ›' : '') + '</a>';
     };
-    return '<article class="facet-detail" style="--c:' + esc(col) + '">' +
-      '<header><span class="pen-dot big" style="--c:' + esc(col) + '">' + f.pen + '</span><div>' +
+    var level = f.pyramid ? { top: 'noteTop', heart: 'noteHeart', base: 'noteBase' }[f.pyramid] : null;
+    return '<article class="facet-page" style="--c:' + esc(facetColor(key)) + '">' + crumb('#/facets', t('facetsTitle')) +
       '<p class="kicker">' + esc(t('penLabel', { n: f.pen })) + (f.bookletPage ? ' · ' + esc(t('bookletPage', { n: f.bookletPage })) : '') + '</p>' +
-      '<h2>' + esc(t('facetLabel', { name: c(f.name) })) + '</h2></div></header>' +
-      (f.keyNotes ? '<p class="key-notes"><strong>' + esc(t('keyNotes')) + '</strong> ' + esc(c(f.keyNotes)) + '</p>' : '') +
-      (paras.length ? paras.map(function (x) { return '<p>' + MP.util.escBr(x.trim()) + '</p>'; }).join('') : '<p class="hint">' + esc(t('facetNoText')) + '</p>') +
-      '</article><div class="facet-nav">' + nav(prev, 'prev', '‹') + nav(next, 'next', '›') + '</div>' +
-      '<button class="btn" data-action="closeOverlay">' + esc(t('back')) + '</button>';
+      '<h1 class="facet-title"><span class="pen-dot big">' + f.pen + '</span>' + esc(c(f.title) || t('facetLabel', { name: c(f.name) })) + '</h1>' +
+      (f.lead ? '<p class="lead">' + MP.booklet.inline(c(f.lead)) + '</p>' : '') +
+      (f.image ? '<figure class="f-photo"><img src="' + esc(media(f.image)) + '" alt="' + esc(c(f.name)) + '"></figure>' : '') +
+      (level ? '<a class="chip level" href="#/booklet/pyramid">▲ ' + esc(t(level)) + '</a>' : '') +
+      (f.intro ? MP.booklet.render(c(f.intro)) : '') +
+      section(t('ingredients'), c(f.ingredients)) +
+      section(t('usage'), c(f.usage)) +
+      (f.words ? '<section class="f-sec words"><h3>' + esc(t('wordsForIt')) + '</h3><p>' + MP.booklet.inline(c(f.words)) + '</p></section>' : '') +
+      (f.footnote ? '<p class="footnote">* ' + MP.booklet.inline(c(f.footnote)) + '</p>' : '') +
+      (!f.lead && !f.usage ? '<p class="hint">' + esc(t('facetNoText')) + '</p>' : '') +
+      '</article><div class="pager">' + nav(prev, 'prev') + nav(next, 'next') + '</div>' +
+      '<a class="btn" href="#/facets">' + esc(t('facetsTitle')) + '</a>';
+  }
+
+  function bookletScreen() {
+    return '<h2>' + esc(t('bookletTitle')) + '</h2><p>' + esc(t('bookletText')) + '</p>' +
+      '<ol class="toc">' + chapters().map(function (ch) {
+        return '<li><a href="#/booklet/' + esc(ch.id) + '"><span>' + esc(c(ch.title)) + '</span><small>' + esc(t('bookletPage', { n: ch.pages })) + '</small></a></li>';
+      }).join('') +
+      '<li class="toc-facets"><a href="#/facets"><span>' + esc(t('facetsTitle')) + '</span><small>' + esc(t('bookletPage', { n: '24–35' })) + '</small></a></li></ol>' +
+      '<button class="btn ghost" data-action="home">' + esc(t('home')) + '</button>';
+  }
+
+  function chapterScreen() {
+    var list = chapters(), ch = chapterById(app.chapterId), i = list.indexOf(ch);
+    var imgs = ch.images || {};
+    var image = function (k) { var im = imgs[k]; return im ? { src: media(im.src), alt: c(im.alt) } : null; };
+    var prev = list[i - 1], next = list[i + 1];
+    return '<article class="chapter">' + crumb('#/booklet', t('bookletTitle')) +
+      '<p class="kicker">' + esc(t('bookletPage', { n: ch.pages })) + '</p><h1>' + esc(c(ch.title)) + '</h1>' +
+      MP.booklet.render(c(ch.text), image) + '</article>' +
+      '<div class="pager">' + (prev ? '<a class="btn ghost prev" href="#/booklet/' + esc(prev.id) + '">‹ ' + esc(c(prev.title)) + '</a>' : '<span></span>') +
+      (next ? '<a class="btn ghost next" href="#/booklet/' + esc(next.id) + '">' + esc(c(next.title)) + ' ›</a>'
+        : '<a class="btn ghost next" href="#/facets">' + esc(t('facetsTitle')) + ' ›</a>') + '</div>' +
+      '<a class="btn" href="#/booklet">' + esc(t('bookletTitle')) + '</a>';
+  }
+
+  /** Reads the address (#/facets/citrus…) and shows the matching booklet screen. */
+  function route() {
+    var m = /^#\/(facets|booklet)(?:\/([\w-]+))?$/.exec(location.hash || '');
+    if (!m) {
+      if (BOOK_SCREENS[app.screen]) { app.screen = 'home'; render(); }
+      return;
+    }
+    if (m[1] === 'facets') {
+      if (m[2] && app.content.bank.facets[m[2]]) { app.screen = 'facet'; app.facetKey = m[2]; }
+      else app.screen = 'facets';
+    } else if (m[2] && chapterById(m[2])) { app.screen = 'chapter'; app.chapterId = m[2]; }
+    else app.screen = 'booklet';
+    app.overlay = null;
+    render();
+  }
+  /** Leaving the booklet: drop its address so a reload does not reopen it. */
+  function clearBookletHash() {
+    if (/^#\/(facets|booklet)/.test(location.hash) && history.replaceState) history.replaceState(null, '', location.pathname + location.search);
   }
 
   /* ---------------- game ---------------- */
@@ -425,8 +492,9 @@
     var root = document.getElementById('app');
     if (app.screen === 'loading' || app.screen === 'error') return;
     if (app.screen === 'game' && !app.game) app.screen = 'home';
-    if (app.screen === 'facets' && app.facetKey) app.overlay = facetSheet(app.facetKey);
-    var inner = { home: homeScreen, setup: setupScreen, rules: rulesScreen, facets: facetsScreen, game: gameScreen }[app.screen]();
+    if (!BOOK_SCREENS[app.screen]) clearBookletHash();
+    var inner = { home: homeScreen, setup: setupScreen, rules: rulesScreen, facets: facetsScreen, facet: facetScreen,
+      booklet: bookletScreen, chapter: chapterScreen, game: gameScreen }[app.screen]();
     root.innerHTML = shell(inner, { cls: 'screen-' + app.screen + (app.game ? ' phase-' + app.game.phase : '') });
     window.scrollTo(0, 0);
     bindShell(root);
@@ -434,11 +502,9 @@
     on(main, {
       resume: function () { app.screen = 'game'; render(); },
       setup: function () { app.screen = 'setup'; render(); },
-      facets: function () { app.screen = 'facets'; render(); }
+      facets: function () { location.hash = '#/facets'; },
+      booklet: function () { location.hash = '#/booklet'; }
     });
-    if (app.screen === 'facets') {
-      on(root, { facet: function (k) { if (app.content.bank.facets[k]) { app.facetKey = k; render(); } } });
-    }
     if (app.screen === 'setup') bindSetup(main);
     if (app.screen === 'game') bindGame(main);
   }
@@ -462,7 +528,8 @@
       app.L = content.localizer(app.lang);
       document.documentElement.lang = app.lang;
       app.screen = 'home';
-      render();
+      window.addEventListener('hashchange', route);
+      if (/^#\/(facets|booklet)/.test(location.hash)) route(); else render();
     }).catch(function (e) {
       console.error(e);
       app.screen = 'error';

@@ -32,64 +32,40 @@
   },
   "facets": {
     "citrus": {
-      "name": "Zitrus",
-      "keyNotes": "Zitrone, Bergamotte, Orange, Mandarine, Grapefruit, Limette",
-      "description": "Die Zitrusfacette, auch hesperidisch genannt, vereint die kaltgepressten Essenzen aus der Schale von Zitrusfrüchten. Spritzig, hell und frisch gibt sie den ersten Schwung.\n\nSehr flüchtig zeigt sie sich vor allem in der Kopfnote: der erste Eindruck eines Parfums, typisch für Eaux de Cologne und frische Düfte."
+      "name": "Zitrus"
     },
     "green": {
-      "name": "Grün",
-      "keyNotes": "Frisch gemähtes Gras, Galbanum, Veilchenblatt, Cassisknospe, zerriebene Blätter",
-      "description": "Die grüne Facette erinnert an lebendige Natur: frisch gemähtes Gras, Stängel und Blätter, die man zwischen den Fingern zerreibt. Sie ist lebhaft, manchmal leicht bitter.\n\nMan findet sie vor allem in Kopf- und Herznote, wo sie einem Parfum Frische und Natürlichkeit verleiht."
+      "name": "Grün"
     },
     "aquatic": {
-      "name": "Aquatisch",
-      "keyNotes": "Gischt, Meeresluft, Algen, frisches Wasser, ozonische Noten",
-      "description": "Die aquatische (oder marine) Facette erinnert an einen Spaziergang am Meer: jodhaltige Luft, Gischt, die Kühle des Wassers. Als Essenz gibt es sie in der Natur nicht: synthetische Moleküle bilden sie nach.\n\nSie entstand in den 1990er-Jahren und vermittelt Sauberkeit, Weite und Freiheit."
+      "name": "Aquatisch"
     },
     "aromatic": {
-      "name": "Aromatisch",
-      "keyNotes": "Lavendel, Rosmarin, Thymian, Muskatellersalbei, Minze, Basilikum, Lorbeer",
-      "description": "Die aromatische Facette vereint Würz- und Heilpflanzen aus dem mittelalterlichen Kräutergarten und der Garrigue: Lavendel, Rosmarin, Thymian, Salbei…\n\nFrisch und krautig, oft mit Sauberkeit verbunden, prägt sie viele Herrendüfte (Fougère) und Eaux de Cologne."
+      "name": "Aromatisch"
     },
     "spicy": {
-      "name": "Würzig",
-      "keyNotes": "Pfeffer, Zimt, Gewürznelke, Kardamom, Ingwer, Muskatnuss",
-      "description": "Die würzige Facette stammt von den Gewürzen der alten Handelswege nach Indien. Sie kann frisch und pfeffrig sein (Pfeffer, Ingwer, Kardamom) oder warm und umhüllend (Zimt, Nelke, Muskat).\n\nIn kleinen Dosen belebt sie einen Akkord und verleiht Charakter und Sinnlichkeit."
+      "name": "Würzig"
     },
     "floral": {
-      "name": "Blumig",
-      "keyNotes": "Rose, Pfingstrose, Jasmin, Orangenblüte, Tuberose, Maiglöckchen",
-      "description": "Die blumige Facette ist das Herz der Parfümerie: Rose, Jasmin, Pfingstrose, Orangenblüte… Ein romantischer Strauß oder ein ganzer Rosengarten.\n\nSie zeigt sich vor allem in der Herznote, der dominanten Note, die einem Parfum seine Persönlichkeit gibt. Sie ist die am häufigsten verwendete Duftfamilie."
+      "name": "Blumig"
     },
     "fruity": {
-      "name": "Fruchtig",
-      "keyNotes": "Erdbeere, Himbeere, Pfirsich, Apfel, Birne, Cassis, rote Beeren",
-      "description": "Die fruchtige Facette erinnert an saftige, köstliche Früchte: Erdbeere, Himbeere, Pfirsich, Apfel, Birne… Außer Zitrusfrüchten liefern Früchte keine Essenz: Ihre Düfte werden mit Akkorden und Molekülen nachgebildet.\n\nFröhlich und farbenfroh bringt sie Heiterkeit und Jugend in ein Parfum."
+      "name": "Fruchtig"
     },
     "woody": {
-      "name": "Holzig",
-      "keyNotes": "Zeder, Sandelholz, Vetiver, Patschuli, Guajakholz",
-      "description": "Die holzige Facette vereint Hölzer und Wurzeln: trockene Zeder, cremiges Sandelholz, erdiges und rauchiges Vetiver, dunkles Patschuli.\n\nWarm und langanhaltend bildet sie oft die Basisnote: Sie bleibt lange auf der Haut und gibt dem Parfum Haltbarkeit und Tiefe."
+      "name": "Holzig"
     },
     "mystic": {
-      "name": "Mystisch",
-      "keyNotes": "Weihrauch, Myrrhe, Olibanum, Benzoe, rauchige Noten",
-      "description": "Die mystische Facette ist die der heiligen Harze: Weihrauch, Myrrhe, Olibanum. Seit der Antike werden sie in Tempeln verbrannt, um mit den Göttern zu sprechen; das Wort Parfum kommt sogar vom lateinischen per fumum, „durch den Rauch“.\n\nRauchig, harzig und tief verleiht sie einem Parfum eine spirituelle und geheimnisvolle Dimension."
+      "name": "Mystisch"
     },
     "amber": {
-      "name": "Amber",
-      "keyNotes": "Vanille, Benzoe, Labdanum, Tonkabohne, Balsame, Harze",
-      "description": "Die Amber- (oder orientalische) Facette erinnert an die typischen Noten des Nahen Ostens: warm, süß, pudrig und umhüllend. Der klassische Amberakkord verbindet Vanille, Balsame und Labdanum.\n\nSehr haftfest sitzt sie in der Basisnote und verleiht Sinnlichkeit und Geheimnis, besonders Abenddüften."
+      "name": "Amber"
     },
     "gourmand": {
-      "name": "Gourmand",
-      "keyNotes": "Karamell, gebrannter Zucker, Zuckerwatte, Praliné, Schokolade, Kuchen",
-      "description": "Die Gourmand-Facette macht Lust zum Hineinbeißen: Karamell, gebrannter Zucker, Zuckerwatte, Kuchen, Praliné… Sie erinnert an Süßigkeiten aus der Kindheit und an die Konditorei.\n\nSie entstand in den 1990er-Jahren, ist rund und tröstlich und sitzt oft in der Basisnote."
+      "name": "Gourmand"
     },
     "powdery": {
-      "name": "Pudrig",
-      "keyNotes": "Iris, Veilchen, Heliotrop, weißer Moschus, Reispuder",
-      "description": "Die pudrige Facette erinnert an Reispuder, Schminke von früher und die Weichheit sauberer Haut. Iris, Veilchen und Heliotrop sind ihre typischen Noten.\n\nZart, elegant und beruhigend mildert sie einen blumigen Akkord und lässt das Parfum länger auf der Haut haften."
+      "name": "Pudrig"
     }
   },
   "perfumeFamilies": {

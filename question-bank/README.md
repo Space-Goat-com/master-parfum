@@ -23,7 +23,10 @@ Quiz formats: 86 multiple choice, 23 true/false, 1 yes/no, 10 open (riddles such
   "languages": ["fr"],            // every language that has at least partial text
   "levels":      { "l1": { "order": 1, "points": 1, "name": { "fr": "Amateur" } }, ... },
   "categories":  { "history" | "palette" | "backstage" | "brands": { "order", "color", "name" } },
-  "facets":      { "citrus": { "pen": 1, "bookletPage": 24, "name": {...}, "keyNotes": {...}, "description": {...}, "flags": [] }, ... },   // the 12 scented pens
+  "facets":      { "citrus": { "pen": 1, "bookletPage": 24, "pyramid": "top", "image": "media/booklet/facets/citrus.jpg",
+                   "name", "title", "lead", "intro", "ingredients", "usage", "words", "footnote": {...} }, ... },   // the 12 scented pens = booklet p.24–35
+  "booklet":     { "chapters": [ { "id": "smell", "pages": "8–9", "title": {...}, "text": {...},
+                   "images": { "olfaction": { "src": "media/booklet/olfaction.png", "alt": {...} } } }, ... ] },   // booklet p.4–15
   "perfumeFamilies": { "fresh" | "floral" | "woody" | "gourmand" | "oriental": { "name" } },
   "cardTypes":   { "quiz" | "smell_challenge" | "create_perfume" | "mystery" | "anosmia": {...} },
   "flagDefinitions": { "<flag>": "what it means" },

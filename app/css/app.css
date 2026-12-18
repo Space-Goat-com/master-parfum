@@ -169,17 +169,43 @@ main { flex: 1; }
 .btn.validate:disabled { opacity: .45; }
 [hidden] { display: none !important; }
 
-/* facet list and facet detail (booklet page) */
-button.facet { font: inherit; color: inherit; border: 0; text-align: left; cursor: pointer; width: 100%; }
-button.facet:active { transform: scale(.98); }
-button.facet:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
-.facet .facet-name { flex: 1; }
-.facet .chev { color: var(--muted); font-size: 20px; line-height: 1; }
-.facet-detail header { display: flex; align-items: center; gap: 14px; border-bottom: 4px solid var(--c); padding-bottom: 10px; margin-bottom: 12px; }
-.facet-detail header h2 { margin: 0; }
-.facet-detail header .kicker { margin: 0; }
-.pen-dot.big { width: 52px; height: 52px; font-size: 22px; }
-.facet-detail .key-notes { background: #f8f3ec; border-radius: 14px; padding: 10px 14px; }
-.facet-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 14px; }
-.facet-nav .btn { margin: 0; display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 14px; }
-.facet-nav .pen-dot { width: 22px; height: 22px; font-size: 11px; }
+/* booklet: facet list, facet pages, chapters */
+a.btn { display: block; text-align: center; text-decoration: none; color: inherit; }
+.crumb { display: inline-block; color: var(--muted); text-decoration: none; font-size: 14px; margin: 4px 0 6px; }
+.facets { margin-bottom: 14px; }
+a.facet { position: relative; display: block; padding: 0; overflow: hidden; color: inherit; text-decoration: none; border-bottom: 4px solid var(--c); }
+a.facet:active { transform: scale(.98); }
+a.facet:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.facet-thumb { display: block; width: 100%; aspect-ratio: 2.35 / 1; object-fit: cover; }
+.facet-label { display: flex; align-items: center; gap: 8px; padding: 8px 10px; }
+.facet .pen-dot { width: 26px; height: 26px; font-size: 12px; }
+.facet-name { font-weight: 600; }
+.facet-page .kicker, .chapter .kicker { margin-bottom: 0; }
+.facet-title { display: flex; align-items: center; gap: 12px; color: var(--c); font-size: clamp(28px, 8vw, 38px); margin-top: .1em; }
+.pen-dot.big { width: 46px; height: 46px; font-size: 20px; }
+.lead { font-weight: 600; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 10px 0; }
+.f-photo { margin: 14px -16px; }
+.f-photo img { display: block; width: 100%; height: auto; }
+.chip.level { display: inline-block; text-decoration: none; min-height: 0; border-color: var(--c); margin-bottom: 6px; }
+.f-sec h3 { font-family: inherit; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--c); margin: 1.1em 0 .2em; }
+.f-sec.words p { font-style: italic; }
+.footnote { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 8px; margin-top: 18px; }
+.pager { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 18px 0 8px; }
+.pager .btn { margin: 0; display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 14px; }
+.pager .pen-dot { width: 22px; height: 22px; font-size: 11px; }
+.chapter h1 { font-size: clamp(28px, 8vw, 38px); }
+.chapter h3 { color: #c2408a; font-family: inherit; font-weight: 400; text-transform: uppercase; font-size: 18px; letter-spacing: .02em; }
+.chapter blockquote { margin: .4em 0 .6em; padding: 2px 0 2px 12px; border-left: 3px solid #e7a5c9; color: #c2408a; font-style: italic; }
+.chapter ul, .facet-page ul { padding-left: 1.2em; }
+.b-fig { margin: 14px 0; }
+.b-fig img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 10px; }
+.b-table { overflow-x: auto; margin: 12px 0; }
+.b-table table { border-collapse: collapse; width: 100%; table-layout: fixed; font-size: 12px; text-align: center; overflow-wrap: anywhere; }
+.b-table th { text-transform: uppercase; font-size: 10.5px; letter-spacing: .04em; border-bottom: 1px solid var(--ink); border-top: 1px solid var(--ink); padding: 6px 4px; }
+.b-table td { padding: 3px 2px; vertical-align: top; color: var(--muted); }
+.toc { list-style: none; padding: 0; counter-reset: ch; }
+.toc li { margin: 8px 0; }
+.toc a { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; background: var(--card); border-radius: 14px; padding: 14px 16px; box-shadow: var(--shadow);
+  color: inherit; text-decoration: none; font-family: var(--serif); font-size: 18px; }
+.toc small { font-family: system-ui, sans-serif; color: var(--muted); font-size: 12px; white-space: nowrap; }
+.toc-facets a { border-left: 6px solid #e2c043; }
