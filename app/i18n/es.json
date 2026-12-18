@@ -73,7 +73,7 @@
   "perfumeDone": "Mi perfume está listo",
   "suggestedPens": "Rotuladores sugeridos:",
   "gameOverTitle": "Fin de la partida",
-  "winnerOne": "¡{name} es Master Parfum!",
+  "winnerOne": "¡{name} es Master Parfums!",
   "winnerMany": "Empate: {names}",
   "noWinner": "¡Gracias por jugar!",
   "playAgain": "Jugar otra vez, mismos jugadores",
@@ -107,5 +107,5 @@
   "loading": "Cargando…",
   "loadError": "No se ha podido cargar el contenido del juego.",
   "loadErrorHint": "Si has abierto el archivo directamente, usa la versión de un solo archivo o sirve la carpeta por http.",
-  "footer": "Master Parfum · edición digital"
+  "footer": "Master Parfums · edición digital"
 }

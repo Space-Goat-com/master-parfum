@@ -73,7 +73,7 @@
   "perfumeDone": "My perfume is ready",
   "suggestedPens": "Suggested pens:",
   "gameOverTitle": "Game over",
-  "winnerOne": "{name} is Master Parfum!",
+  "winnerOne": "{name} is Master Parfums!",
   "winnerMany": "Tie: {names}",
   "noWinner": "Thanks for playing!",
   "playAgain": "Play again, same players",
@@ -107,5 +107,5 @@
   "loading": "Loading…",
   "loadError": "The game content could not be loaded.",
   "loadErrorHint": "If you opened the file directly, use the single-file version or serve the folder over http.",
-  "footer": "Master Parfum · digital edition"
+  "footer": "Master Parfums · digital edition"
 }
