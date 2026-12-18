@@ -495,7 +495,7 @@
   function chapterScreen() {
     var list = chapters(), ch = chapterById(app.chapterId), i = list.indexOf(ch);
     var imgs = ch.images || {};
-    var image = function (k) { var im = imgs[k]; return im ? { src: media(im.src), alt: c(im.alt) } : null; };
+    var image = function (k) { var im = imgs[k]; return im ? { src: media(im.src), alt: c(im.alt), layout: im.layout } : null; };
     var prev = list[i - 1], next = list[i + 1];
     return '<article class="chapter">' + crumb('#/booklet', t('bookletTitle')) +
       '<p class="kicker">' + esc(t('bookletPage', { n: ch.pages })) + '</p><h1>' + esc(c(ch.title)) + '</h1>' +

@@ -37,7 +37,7 @@
       var first = lines[0], m;
       if ((m = /^\[\[image:([\w-]+)\]\]$/.exec(first)) && lines.length === 1) {
         var im = image && image(m[1]);
-        return im ? '<figure class="b-fig"><img src="' + esc(im.src) + '" alt="' + esc(im.alt || '') + '" loading="lazy"></figure>' : '';
+        return im ? '<figure class="b-fig' + (im.layout ? ' b-fig-' + esc(im.layout) : '') + '"><img src="' + esc(im.src) + '" alt="' + esc(im.alt || '') + '" loading="lazy"></figure>' : '';
       }
       if ((m = /^\[\[widget:([\w-]+)\]\]$/.exec(first)) && lines.length === 1) {
         return widgets && widgets[m[1]] ? widgets[m[1]]() : '';

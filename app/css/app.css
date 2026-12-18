@@ -256,6 +256,7 @@ a.facet:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .chapter ul, .facet-page ul { padding-left: 1.2em; }
 .b-fig { margin: 14px 0; }
 .b-fig img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 10px; }
+.b-fig-portrait img { width: 150px; }
 .b-table { overflow-x: auto; margin: 12px 0; }
 .b-table table { border-collapse: collapse; width: 100%; table-layout: fixed; font-size: 12px; text-align: center; overflow-wrap: anywhere; }
 .b-table th { text-transform: uppercase; font-size: 10.5px; letter-spacing: .04em; border-bottom: 1px solid var(--ink); border-top: 1px solid var(--ink); padding: 6px 4px; }
