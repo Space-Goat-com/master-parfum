@@ -1,5 +1,8 @@
 {
-  "_meta": { "language": "de", "note": "UI strings only. Card content lives in the question bank and content/translations. Machine draft, needs review by a native speaker." },
+  "_meta": {
+    "language": "de",
+    "note": "UI strings only. Card content lives in the question bank and content/translations. Machine draft, needs review by a native speaker."
+  },
   "tagline": "Das Duftspiel · digitale Ausgabe",
   "heroTitle": "Spielen. Riechen. Kreieren.",
   "heroText": "Entdecke die Welt des Parfums und teste dein Wissen, allein oder mit einem Handy, das am Tisch herumgereicht wird.",
@@ -87,6 +90,12 @@
   "rules4": "Jeder Modus hat sein eigenes Ziel: die meisten Punkte nach einigen Runden oder als Erster alle Anzeigen füllen. Der Entdeckungsmodus hat weder Timer noch Punkte.",
   "facetsTitle": "Die 12 Duftfacetten",
   "facetsText": "Jeder Duftstift der Deluxe-Box trägt eine olfaktorische Facette.",
+  "facetsTap": "Tippe auf eine Facette, um sie zu entdecken.",
+  "penLabel": "Stift {n}",
+  "bookletPage": "Booklet S. {n}",
+  "facetLabel": "Facette {name}",
+  "keyNotes": "Typische Noten:",
+  "facetNoText": "Der Text zu dieser Facette ist noch nicht verfügbar.",
   "loading": "Wird geladen…",
   "loadError": "Der Spielinhalt konnte nicht geladen werden.",
   "loadErrorHint": "Wenn du die Datei direkt geöffnet hast, nutze die Einzeldatei-Version oder stelle den Ordner über http bereit.",

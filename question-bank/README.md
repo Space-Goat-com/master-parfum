@@ -23,7 +23,7 @@ Quiz formats: 86 multiple choice, 23 true/false, 1 yes/no, 10 open (riddles such
   "languages": ["fr"],            // every language that has at least partial text
   "levels":      { "l1": { "order": 1, "points": 1, "name": { "fr": "Amateur" } }, ... },
   "categories":  { "history" | "palette" | "backstage" | "brands": { "order", "color", "name" } },
-  "facets":      { "citrus": { "pen": 1, "name": {...} }, ... },   // the 12 scented pens
+  "facets":      { "citrus": { "pen": 1, "bookletPage": 24, "name": {...}, "keyNotes": {...}, "description": {...}, "flags": [] }, ... },   // the 12 scented pens
   "perfumeFamilies": { "fresh" | "floral" | "woody" | "gourmand" | "oriental": { "name" } },
   "cardTypes":   { "quiz" | "smell_challenge" | "create_perfume" | "mystery" | "anosmia": {...} },
   "flagDefinitions": { "<flag>": "what it means" },

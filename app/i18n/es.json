@@ -1,5 +1,8 @@
 {
-  "_meta": { "language": "es", "note": "Solo textos de la interfaz. El contenido de las cartas está en el banco de preguntas y en content/translations." },
+  "_meta": {
+    "language": "es",
+    "note": "Solo textos de la interfaz. El contenido de las cartas está en el banco de preguntas y en content/translations."
+  },
   "tagline": "El juego olfativo · edición digital",
   "heroTitle": "Jugar. Oler. Crear.",
   "heroText": "Explora el universo del perfume y pon a prueba tus conocimientos, solo o pasando un móvil por la mesa.",
@@ -87,6 +90,12 @@
   "rules4": "Cada modo tiene su objetivo: más puntos tras varias rondas, o el primero en llenar todas sus barras. El modo Descubrimiento no tiene cronómetro ni puntos.",
   "facetsTitle": "Las 12 facetas",
   "facetsText": "Cada rotulador perfumado de la caja Deluxe lleva una faceta olfativa.",
+  "facetsTap": "Toca una faceta para descubrirla.",
+  "penLabel": "Rotulador {n}",
+  "bookletPage": "Folleto p. {n}",
+  "facetLabel": "Faceta {name}",
+  "keyNotes": "Notas típicas:",
+  "facetNoText": "El texto de esta faceta aún no está disponible.",
   "loading": "Cargando…",
   "loadError": "No se ha podido cargar el contenido del juego.",
   "loadErrorHint": "Si has abierto el archivo directamente, usa la versión de un solo archivo o sirve la carpeta por http.",

@@ -1,5 +1,8 @@
 {
-  "_meta": { "language": "it", "note": "UI strings only. Card content lives in the question bank and content/translations. Machine draft, needs review by a native speaker." },
+  "_meta": {
+    "language": "it",
+    "note": "UI strings only. Card content lives in the question bank and content/translations. Machine draft, needs review by a native speaker."
+  },
   "tagline": "Il gioco olfattivo · edizione digitale",
   "heroTitle": "Gioca. Annusa. Crea.",
   "heroText": "Esplora il mondo del profumo e metti alla prova le tue conoscenze, da solo o passando un telefono intorno al tavolo.",
@@ -87,6 +90,12 @@
   "rules4": "Ogni modalità ha il suo obiettivo: più punti dopo un certo numero di turni, oppure il primo a riempire tutti gli indicatori. La modalità Scoperta non ha né timer né punteggio.",
   "facetsTitle": "Le 12 sfaccettature",
   "facetsText": "Ogni penna profumata della scatola Deluxe porta una sfaccettatura olfattiva.",
+  "facetsTap": "Tocca una sfaccettatura per scoprirla.",
+  "penLabel": "Penna {n}",
+  "bookletPage": "Libretto p. {n}",
+  "facetLabel": "Sfaccettatura {name}",
+  "keyNotes": "Note tipiche:",
+  "facetNoText": "Il testo di questa sfaccettatura non è ancora disponibile.",
   "loading": "Caricamento…",
   "loadError": "Impossibile caricare il contenuto del gioco.",
   "loadErrorHint": "Se hai aperto il file direttamente, usa la versione in un solo file o servi la cartella via http.",

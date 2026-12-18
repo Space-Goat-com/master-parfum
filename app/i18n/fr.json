@@ -1,5 +1,8 @@
 {
-  "_meta": { "language": "fr", "note": "Textes de l'interface uniquement. Le contenu des cartes est dans la banque de questions et content/translations." },
+  "_meta": {
+    "language": "fr",
+    "note": "Textes de l'interface uniquement. Le contenu des cartes est dans la banque de questions et content/translations."
+  },
   "tagline": "Le jeu olfactif · version digitale",
   "heroTitle": "Jouer. Sentir. Créer.",
   "heroText": "Explorez l’univers du parfum et mettez vos connaissances à l’épreuve, seul ou en faisant passer un téléphone autour de la table.",
@@ -87,6 +90,12 @@
   "rules4": "Chaque mode a son objectif : le plus de points après un nombre de tours, ou le premier à remplir toutes ses jauges. Le mode Découverte n’a ni chrono ni score.",
   "facetsTitle": "Les 12 facettes",
   "facetsText": "Chaque crayon parfumé du coffret Deluxe porte une facette olfactive.",
+  "facetsTap": "Touchez une facette pour la découvrir.",
+  "penLabel": "Crayon {n}",
+  "bookletPage": "Livret p. {n}",
+  "facetLabel": "Facette {name}",
+  "keyNotes": "Notes typiques :",
+  "facetNoText": "Le texte de cette facette n’est pas encore disponible.",
   "loading": "Chargement…",
   "loadError": "Le contenu du jeu n’a pas pu être chargé.",
   "loadErrorHint": "Si vous avez ouvert le fichier directement, utilisez la version en un seul fichier ou servez le dossier en http.",

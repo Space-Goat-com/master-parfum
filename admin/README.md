@@ -16,6 +16,8 @@ No server and no account: it reads the same files as the game and gives them bac
 2. **Preview in game** opens the game with your draft (`app/?preview=1`, a “PREVIEW” mark shows in the footer). Nothing is published.
 3. **Export zip** downloads `question-bank/question-bank.json`, `app/content/translations/*.json`, `app/i18n/*.json` and `app/app.config.json`, laid out like the repository. Unzip at the repository root, run `python3 app/tools/build_standalone.py`, commit and push.
 
+**Facets (pens)** edits the 12 facets that players open from the “12 facets” screen: name, typical notes, the booklet page text and its page number.
+
 **Checks** lists questions without a right answer, choices without text, and the translation coverage per language. **Languages** adds a language (it then appears as a column everywhere).
 
 ## How the files map

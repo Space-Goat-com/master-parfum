@@ -65,75 +65,195 @@
   "facets": {
     "citrus": {
       "pen": 1,
+      "bookletPage": 24,
       "name": {
         "fr": "Agrumes"
-      }
+      },
+      "keyNotes": {
+        "fr": "Citron, bergamote, orange, mandarine, pamplemousse, citron vert"
+      },
+      "description": {
+        "fr": "La facette agrumes, aussi appelée hespéridée, réunit les essences pressées à froid du zeste des agrumes. Pétillante, lumineuse et fraîche, elle donne l’élan du départ.\n\nTrès volatile, elle s’exprime surtout en note de tête : c’est la première impression d’un parfum, celle des eaux de Cologne et des parfums frais."
+      },
+      "flags": [
+        "description_draft"
+      ]
     },
     "green": {
       "pen": 2,
+      "bookletPage": 25,
       "name": {
         "fr": "Verte"
-      }
+      },
+      "keyNotes": {
+        "fr": "Herbe coupée, galbanum, feuille de violette, bourgeon de cassis, feuilles froissées"
+      },
+      "description": {
+        "fr": "La facette verte évoque la nature vivante : l’herbe fraîchement coupée, les tiges et les feuilles froissées entre les doigts. Elle est vive, parfois un peu amère.\n\nOn la trouve surtout en note de tête et de cœur, pour donner de la fraîcheur et du naturel à un parfum."
+      },
+      "flags": [
+        "description_draft"
+      ]
     },
     "aquatic": {
       "pen": 3,
+      "bookletPage": 26,
       "name": {
         "fr": "Aquatique"
-      }
+      },
+      "keyNotes": {
+        "fr": "Embruns, air marin, algues, eau fraîche, notes ozoniques"
+      },
+      "description": {
+        "fr": "La facette aquatique (ou marine) rappelle une promenade en bord de mer : l’air iodé, les embruns, la fraîcheur de l’eau. Elle n’existe pas dans la nature sous forme d’essence : ce sont des molécules de synthèse qui la recréent.\n\nApparue dans les années 1990, elle donne une sensation de propreté, d’espace et de liberté."
+      },
+      "flags": [
+        "description_draft"
+      ]
     },
     "aromatic": {
       "pen": 4,
+      "bookletPage": 27,
       "name": {
         "fr": "Aromatique"
-      }
+      },
+      "keyNotes": {
+        "fr": "Lavande, romarin, thym, sauge sclarée, menthe, basilic, laurier"
+      },
+      "description": {
+        "fr": "La facette aromatique rassemble les plantes aromatiques et médicinales, celles du jardin des simples médiéval et de la garrigue : lavande, romarin, thym, sauge…\n\nFraîche et herbacée, souvent associée à une idée de propreté, elle est très présente dans les parfums masculins (les fougères) et les eaux de Cologne."
+      },
+      "flags": [
+        "description_draft"
+      ]
     },
     "spicy": {
       "pen": 5,
+      "bookletPage": 28,
       "name": {
         "fr": "Épicée"
-      }
+      },
+      "keyNotes": {
+        "fr": "Poivre, cannelle, clou de girofle, cardamome, gingembre, muscade"
+      },
+      "description": {
+        "fr": "La facette épicée vient des épices de la route des Indes. Elle peut être fraîche et piquante (poivre, gingembre, cardamome) ou chaude et enveloppante (cannelle, girofle, muscade).\n\nUtilisée par petites touches, elle réveille un accord, donne du caractère et de la sensualité."
+      },
+      "flags": [
+        "description_draft"
+      ]
     },
     "floral": {
       "pen": 6,
+      "bookletPage": 29,
       "name": {
         "fr": "Florale"
-      }
+      },
+      "keyNotes": {
+        "fr": "Rose, pivoine, jasmin, fleur d’oranger, tubéreuse, muguet"
+      },
+      "description": {
+        "fr": "La facette florale est le cœur de la parfumerie : rose, jasmin, pivoine, fleur d’oranger… Un seul bouquet romantique ou une roseraie entière.\n\nElle s’exprime surtout en note de cœur, la note dominante qui donne sa personnalité au parfum. C’est la famille la plus représentée en parfumerie."
+      },
+      "flags": [
+        "description_draft"
+      ]
     },
     "fruity": {
       "pen": 7,
+      "bookletPage": 30,
       "name": {
         "fr": "Fruitée"
-      }
+      },
+      "keyNotes": {
+        "fr": "Fraise, framboise, pêche, pomme, poire, cassis, fruits rouges"
+      },
+      "description": {
+        "fr": "La facette fruitée évoque des fruits juteux et gourmands : fraise, framboise, pêche, pomme, poire… À part les agrumes, les fruits ne donnent pas d’essence : leurs odeurs sont recréées par des accords et des molécules.\n\nJoyeuse et colorée, elle apporte de la gaieté et de la jeunesse à un parfum."
+      },
+      "flags": [
+        "description_draft"
+      ]
     },
     "woody": {
       "pen": 8,
+      "bookletPage": 31,
       "name": {
         "fr": "Boisée"
-      }
+      },
+      "keyNotes": {
+        "fr": "Cèdre, santal, vétiver, patchouli, bois de gaïac"
+      },
+      "description": {
+        "fr": "La facette boisée rassemble les bois et les racines : cèdre sec, santal crémeux, vétiver terreux et fumé, patchouli sombre.\n\nChaude et durable, elle forme souvent la note de fond : c’est elle qui reste longtemps sur la peau et qui donne sa tenue et sa profondeur au parfum."
+      },
+      "flags": [
+        "description_draft"
+      ]
     },
     "mystic": {
       "pen": 9,
+      "bookletPage": 32,
       "name": {
         "fr": "Mystique"
-      }
+      },
+      "keyNotes": {
+        "fr": "Encens, myrrhe, oliban, benjoin, notes fumées"
+      },
+      "description": {
+        "fr": "La facette mystique est celle des résines sacrées : encens, myrrhe, oliban. Depuis l’Antiquité, on les brûle dans les temples pour parler aux dieux ; le mot parfum vient d’ailleurs du latin per fumum, « par la fumée ».\n\nFumée, résineuse et profonde, elle donne une dimension spirituelle et mystérieuse à un parfum."
+      },
+      "flags": [
+        "description_draft"
+      ]
     },
     "amber": {
       "pen": 10,
+      "bookletPage": 33,
       "name": {
         "fr": "Ambrée"
-      }
+      },
+      "keyNotes": {
+        "fr": "Vanille, benjoin, ciste-labdanum, tonka, baumes, résines"
+      },
+      "description": {
+        "fr": "La facette ambrée (ou orientale) évoque les notes typiques du Moyen-Orient : chaudes, sucrées, poudrées et enveloppantes. L’accord ambré traditionnel associe vanille, baumes et labdanum.\n\nTrès tenace, elle se place en note de fond et donne de la sensualité et du mystère, notamment aux parfums du soir."
+      },
+      "flags": [
+        "description_draft"
+      ]
     },
     "gourmand": {
       "pen": 11,
+      "bookletPage": 34,
       "name": {
         "fr": "Gourmande"
-      }
+      },
+      "keyNotes": {
+        "fr": "Caramel, sucre brûlé, barbe à papa, praliné, chocolat, gâteau"
+      },
+      "description": {
+        "fr": "La facette gourmande donne envie de croquer : caramel, sucre brûlé, barbe à papa, gâteau, praliné… Elle rappelle les douceurs de l’enfance et la pâtisserie.\n\nApparue dans les années 1990, elle est ronde et réconfortante, et se place souvent en note de fond."
+      },
+      "flags": [
+        "description_draft"
+      ]
     },
     "powdery": {
       "pen": 12,
+      "bookletPage": 35,
       "name": {
         "fr": "Poudrée"
-      }
+      },
+      "keyNotes": {
+        "fr": "Iris, violette, héliotrope, musc blanc, poudre de riz"
+      },
+      "description": {
+        "fr": "La facette poudrée rappelle la poudre de riz, le maquillage d’autrefois et la douceur d’une peau propre. Iris, violette et héliotrope en sont les notes typiques.\n\nTendre, élégante et rassurante, elle adoucit un accord floral et prolonge le parfum sur la peau."
+      },
+      "flags": [
+        "description_draft"
+      ]
     }
   },
   "perfumeFamilies": {
@@ -225,7 +345,8 @@
     "source_typo": "Possible typo in the printed French text, kept verbatim.",
     "duplicate_text": "Same text as another card in the printed deck.",
     "card_number_provisional": "Printed card number unknown; id may change once FACE files are matched.",
-    "adapted_for_app": "The printed card was reshaped to be playable on screen (for example a list turned into choices). Same content."
+    "adapted_for_app": "The printed card was reshaped to be playable on screen (for example a list turned into choices). Same content.",
+    "description_draft": "Facet text written for the app while waiting for the printed booklet. Replace it with the booklet page (bookletPage) once available."
   },
   "items": {
     "quiz-history-01-l1": {

@@ -98,6 +98,7 @@ Register it in a new script with `MP.cardTypes.register({ id, isPlayable, isTran
 - **120 quiz questions are playable**: 4 categories × 10 printed cards × 3 levels, with the questions from the card fronts and the answers and fun facts from the answer cards.
 - The English, Spanish, Italian and German texts (cards and interface) are **machine drafts** and need a native speaker's review before release. The back-office is the place to do it.
 - Deluxe: 15 of the 21 smell challenges are checked by the app (pick the right pen). The other 6, and Create a perfume, are judged by the table, because their answers are in the booklet. Some cards still say "see booklet p.xx". The mystery and temporary anosmia cards are still missing their card faces.
+- **The 12 facets** (home → “Les 12 facettes”): tap a facet to read its page (pen number, booklet page, typical notes, description), with previous/next to browse. The texts are provisional, written for the app (flag `description_draft`), until the booklet pages 24–35 are available; paste the booklet text in the back-office tab “Facets (pens)” and untick “Provisional text”.
 - Card photos are cropped from the print files into `question-bank/media/`.
 
 ## Later
